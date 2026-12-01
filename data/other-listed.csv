@@ -139,7 +139,7 @@ AFIX,Allspring Broad Market Core Bond ETF,Allspring Broad Market Core Bond ETF,P
 AFK,VanEck Africa Index ETF,VanEck Africa Index ETF,P,AFK,Y,100.0,N,AFK
 AFL,AFLAC Incorporated Common Stock,AFLAC Incorporated Common Stock,N,AFL,N,100.0,N,AFL
 AFLG,First Trust Active Factor Large Cap ETF,First Trust Active Factor Large Cap ETF,P,AFLG,Y,100.0,N,AFLG
-AFLR,Aligned Pathway Flourishing ETF,Aligned Pathway Flourishing ETF,P,SOVF,Y,100.0,N,SOVF
+AFLR,Aligned Pathway Flourishing ETF,Aligned Pathway Flourishing ETF,P,AFLR,Y,100.0,N,AFLR
 AFMC,First Trust Active Factor Mid Cap ETF,First Trust Active Factor Mid Cap ETF,P,AFMC,Y,100.0,N,AFMC
 AFSM,First Trust Active Factor Small Cap ETF,First Trust Active Factor Small Cap ETF,P,AFSM,Y,100.0,N,AFSM
 AG,First Majestic Silver Corp. Ordinary Shares (Canada),First Majestic Silver Corp. Ordinary Shares (Canada),N,AG,N,100.0,N,AG
@@ -2518,7 +2518,7 @@ FLO,"Flowers Foods, Inc. Common Stock","Flowers Foods, Inc. Common Stock",N,FLO,
 FLOC,Flowco Holdings Inc. Class A Common Stock,Flowco Holdings Inc. Class A Common Stock,N,FLOC,N,100.0,N,FLOC
 FLOT,iShares Floating Rate Bond ETF,iShares Floating Rate Bond ETF,Z,FLOT,Y,100.0,N,FLOT
 FLOW,Global X U.S. Cash Flow Kings 100 ETF,Global X U.S. Cash Flow Kings 100 ETF,P,FLOW,Y,100.0,N,FLOW
-FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Franklin U.S. Large Cap Multifactor Index ETF,Z,FLQL,Y,100.0,N,FLQL
+FLQL,Franklin Core U.S. Enhanced Equity ETF,Franklin Core U.S. Enhanced Equity ETF,Z,FLQL,Y,100.0,N,FLQL
 FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Franklin U.S. Mid Cap Multifactor Index ETF,Z,FLQM,Y,100.0,N,FLQM
 FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Franklin U.S. Small Cap Multifactor Index ETF,Z,FLQS,Y,100.0,N,FLQS
 FLR,Fluor Corporation Common Stock,Fluor Corporation Common Stock,N,FLR,N,100.0,N,FLR
@@ -3267,7 +3267,6 @@ HYTI,FT Vest High Yield & Target Income ETF,FT Vest High Yield & Target Income E
 HYTR,Counterpoint High Yield Trend ETF,Counterpoint High Yield Trend ETF,N,HYTR,Y,100.0,N,HYTR
 HYUP,Xtrackers High Beta High Yield Bond ETF,Xtrackers High Beta High Yield Bond ETF,P,HYUP,Y,100.0,N,HYUP
 HZN,Bright Horizon Energy Corporation Common Stock,Bright Horizon Energy Corporation Common Stock,N,HZN,N,100.0,N,HZN
-HZO,"MarineMax, Inc.  (FL) Common Stock","MarineMax, Inc.  (FL) Common Stock",N,HZO,N,100.0,N,HZO
 IACL,GraniteShares US 100 Autocallable Income ETF,GraniteShares US 100 Autocallable Income ETF,Z,IACL,Y,100.0,N,IACL
 IAF,"abrdn Australia Equity Fund, Inc. Common Stock","abrdn Australia Equity Fund, Inc. Common Stock",A,IAF,N,100.0,N,IAF
 IAG,Iamgold Corporation Ordinary Shares,Iamgold Corporation Ordinary Shares,N,IAG,N,100.0,N,IAG
@@ -7031,8 +7030,6 @@ VABS,Virtus Newfleet ABS/MBS ETF,Virtus Newfleet ABS/MBS ETF,P,VABS,Y,100.0,N,VA
 VAC,Marriott Vacations Worldwide Corporation Common Stock,Marriott Vacations Worldwide Corporation Common Stock,N,VAC,N,100.0,N,VAC
 VAIC,VegaShares US Equity Autocallable Conservative Income ETF,VegaShares US Equity Autocallable Conservative Income ETF,P,VAIC,Y,100.0,N,VAIC
 VAIE,VegaShares US Equity Autocallable Income ETF,VegaShares US Equity Autocallable Income ETF,P,VAIE,Y,100.0,N,VAIE
-VAL,Valaris Limited Common Shares,Valaris Limited Common Shares,N,VAL,N,100.0,N,VAL
-VAL.W,Valaris Limited Warrants,Valaris Limited Warrants,N,VAL.WS,N,100.0,N,VAL+
 VALE,VALE S.A.  American Depositary Shares Each Representing one common share,VALE S.A.  American Depositary Shares Each Representing one common share,N,VALE,N,100.0,N,VALE
 VALQ,American Century U.S. Quality Value ETF,American Century U.S. Quality Value ETF,P,VALQ,Y,100.0,N,VALQ
 VAMO,Cambria Value and Momentum ETF,Cambria Value and Momentum ETF,Z,VAMO,Y,100.0,N,VAMO
