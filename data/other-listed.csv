@@ -120,7 +120,6 @@ AEO,"American Eagle Outfitters, Inc. Common Stock","American Eagle Outfitters, I
 AEON,"AEON Biopharma, Inc. Class A Common Stock","AEON Biopharma, Inc. Class A Common Stock",A,AEON,N,100.0,N,AEON
 AER,AerCap Holdings N.V. Ordinary Shares,AerCap Holdings N.V. Ordinary Shares,N,AER,N,100.0,N,AER
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)","Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",N,AERO,N,100.0,N,AERO
-AES,The AES Corporation Common Stock,The AES Corporation Common Stock,N,AES,N,100.0,N,AES
 AESB,Harbor AlphaEdge Small Cap Core ETF,Harbor AlphaEdge Small Cap Core ETF,P,AESB,Y,100.0,N,AESB
 AESG,Harbor AlphaEdge Small Cap Growth ETF,Harbor AlphaEdge Small Cap Growth ETF,P,AESG,Y,100.0,N,AESG
 AESI,Atlas Energy Solutions Inc. Common Stock,Atlas Energy Solutions Inc. Common Stock,N,AESI,N,100.0,N,AESI
@@ -1410,6 +1409,7 @@ CPNJ,Calamos Nasdaq ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,P,
 CPNM,Calamos Nasdaq,Calamos Nasdaq-100 Structured Alt Protection ETF - March,P,CPNM,Y,100.0,N,CPNM
 CPNQ,Calamos Nasdaq,Calamos Nasdaq-100 Structured Alt Protection ETF December,P,CPNQ,Y,100.0,N,CPNQ
 CPNS,Calamos Nasdaq,Calamos Nasdaq-100 Structured Alt Protection ETF  September,P,CPNS,Y,100.0,N,CPNS
+CPQL,Counterpoint Quantitative Large Equity ETF,Counterpoint Quantitative Large Equity ETF,P,CPQL,Y,100.0,N,CPQL
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF ,Calamos Russell 2000 Structured Alt Protection ETF - April,P,CPRA,Y,100.0,N,CPRA
 CPRI,Capri Holdings Limited Ordinary Shares,Capri Holdings Limited Ordinary Shares,N,CPRI,N,100.0,N,CPRI
 CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,Calamos Russell 2000 Structured Alt Protection ETF  July,P,CPRJ,Y,100.0,N,CPRJ
@@ -1750,6 +1750,7 @@ DIG,ProShares Ultra Energy,ProShares Ultra Energy,P,DIG,Y,100.0,N,DIG
 DIHP,Dimensional International High Profitability ETF,Dimensional International High Profitability ETF,Z,DIHP,Y,100.0,N,DIHP
 DIM,WisdomTree International MidCap Dividend Fund,WisdomTree International MidCap Dividend Fund,P,DIM,Y,100.0,N,DIM
 DIN,"Dine Brands Global, Inc. Common Stock","Dine Brands Global, Inc. Common Stock",N,DIN,N,100.0,N,DIN
+DINK,Roundhill S&P 500 Defensive Income ETF,Roundhill S&P 500 Defensive Income ETF,Z,DINK,Y,100.0,N,DINK
 DINO,HF Sinclair Corporation Common Stock,HF Sinclair Corporation Common Stock,N,DINO,N,100.0,N,DINO
 DINT,Davis Select International ETF,Davis Select International ETF,Z,DINT,Y,100.0,N,DINT
 DIPR,Corgi Space & Satellite Communications ETF,Corgi Space & Satellite Communications ETF,Z,DIPR,Y,100.0,N,DIPR
@@ -1842,6 +1843,7 @@ DRAM,Roundhill Memory ETF,Roundhill Memory ETF,Z,DRAM,Y,100.0,N,DRAM
 DRAY,YieldMax DKNG Option Income Strategy ETF,YieldMax DKNG Option Income Strategy ETF,P,DRAY,Y,100.0,N,DRAY
 DRD,DRDGOLD Limited American Depositary Shares,DRDGOLD Limited American Depositary Shares,N,DRD,N,100.0,N,DRD
 DRES,GMO Domestic Resilience ETF,GMO Domestic Resilience ETF,P,DRES,Y,100.0,N,DRES
+DRFT,The Sector Rotation Long/Short ETF,The Sector Rotation Long/Short ETF,P,DRFT,Y,100.0,N,DRFT
 DRGN,Themes China Generative Artificial Intelligence ETF,Themes China Generative Artificial Intelligence ETF,Z,DRGN,Y,100.0,N,DRGN
 DRI,"Darden Restaurants, Inc. Common Stock","Darden Restaurants, Inc. Common Stock",N,DRI,N,100.0,N,DRI
 DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,P,DRIP,Y,100.0,N,DRIP
@@ -2987,10 +2989,12 @@ GSBD,"Goldman Sachs BDC, Inc. Common Stock","Goldman Sachs BDC, Inc. Common Stoc
 GSC,Goldman Sachs Small Cap Equity ETF,Goldman Sachs Small Cap Equity ETF,P,GSC,Y,100.0,N,GSC
 GSCZ,Goldman Sachs Securitized Income ETF,Goldman Sachs Securitized Income ETF,P,GSCZ,Y,100.0,N,GSCZ
 GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,Goldman Sachs MarketBeta Emerging Markets Equity ETF,Z,GSEE,Y,100.0,N,GSEE
+GSEF,GuideStone Funds Equity Index ETF,GuideStone Funds Equity Index ETF,P,GSEF,Y,100.0,N,GSEF
 GSEP,FT Vest U.S. Equity Moderate Buffer ETF ,FT Vest U.S. Equity Moderate Buffer ETF - September,Z,GSEP,Y,100.0,N,GSEP
 GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,Goldman Sachs ActiveBeta Europe Equity ETF,P,GSEU,Y,100.0,N,GSEU
 GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,Z,GSEW,Y,100.0,N,GSEW
 GSG,iShares GSCI Commodity,iShares GSCI Commodity-Indexed Trust Fund,P,GSG,Y,100.0,N,GSG
+GSGF,GuideStone Funds Growth Equity Index ETF,GuideStone Funds Growth Equity Index ETF,P,GSGF,Y,100.0,N,GSGF
 GSID,Goldman Sachs MarketBeta International Equity ETF,Goldman Sachs MarketBeta International Equity ETF,Z,GSID,Y,100.0,N,GSID
 GSIE,Goldman Sachs ActiveBeta International Equity ETF,Goldman Sachs ActiveBeta International Equity ETF,P,GSIE,Y,100.0,N,GSIE
 GSJY,Goldman Sachs ActiveBeta Japan Equity ETF,Goldman Sachs ActiveBeta Japan Equity ETF,P,GSJY,Y,100.0,N,GSJY
@@ -3005,7 +3009,9 @@ GSSC,GS ActiveBeta U.S. Small Cap Equity ETF,GS ActiveBeta U.S. Small Cap Equity
 GSST,Goldman Sachs Ultra Short Bond ETF,Goldman Sachs Ultra Short Bond ETF,Z,GSST,Y,100.0,N,GSST
 GSUI,Grayscale Sui Staking ETF,Grayscale Sui Staking ETF,P,GSUI,Y,100.0,N,GSUI
 GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,Goldman Sachs MarketBeta U.S. Equity ETF,Z,GSUS,Y,100.0,N,GSUS
+GSVF,GuideStone Funds Value Equity Index ETF,GuideStone Funds Value Equity Index ETF,P,GSVF,Y,100.0,N,GSVF
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,Goldman Sachs ActiveBeta World Equity ETF,Z,GSWO,Y,100.0,N,GSWO
+GSXF,GuideStone Funds International Equity Index ETF,GuideStone Funds International Equity Index ETF,P,GSXF,Y,100.0,N,GSXF
 GSY,Invesco Ultra Short Duration ETF,Invesco Ultra Short Duration ETF,P,GSY,Y,100.0,N,GSY
 GTE,Gran Tierra Energy Inc. Common Stock,Gran Tierra Energy Inc. Common Stock,A,GTE,N,100.0,N,GTE
 GTEK,Goldman Sachs Future Tech Leaders Equity ETF,Goldman Sachs Future Tech Leaders Equity ETF,P,GTEK,Y,100.0,N,GTEK
@@ -3315,7 +3321,6 @@ IBIM,iShares iBonds Oct 2036 Term TIPS ETF,iShares iBonds Oct 2036 Term TIPS ETF
 IBLC,iShares Blockchain and Tech ETF,iShares Blockchain and Tech ETF,P,IBLC,Y,100.0,N,IBLC
 IBLY,FT Vest Equity Target Income Plus 0,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,Z,IBLY,Y,100.0,N,IBLY
 IBM,International Business Machines Corporation Common Stock,International Business Machines Corporation Common Stock,N,IBM,N,100.0,N,IBM
-IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,iShares iBonds Dec 2026 Term Muni Bond ETF,Z,IBMO,Y,100.0,N,IBMO
 IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,iShares iBonds Dec 2027 Term Muni Bond ETF,Z,IBMP,Y,100.0,N,IBMP
 IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,iShares iBonds Dec 2028 Term Muni Bond ETF,Z,IBMQ,Y,100.0,N,IBMQ
 IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,iShares iBonds Dec 2029 Term Muni Bond ETF,Z,IBMR,Y,100.0,N,IBMR
@@ -3771,7 +3776,7 @@ JPM$J,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th inte
 JPM$K,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non","J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non-Cumulative Preferred Stock, Series JJ",N,JPMpK,N,100.0,N,JPM-K
 JPM$L,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non","J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non-Cumulative Preferred Stock, Series LL",N,JPMpL,N,100.0,N,JPM-L
 JPM$M,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non","J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non-Cumulative Preferred Stock, Series MM",N,JPMpM,N,100.0,N,JPM-M
-JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,JPMorgan USD Emerging Markets Sovereign Bond ETF,P,JPMB,Y,100.0,N,JPMB
+JPMB,JPMorgan Active USD Emerging Markets Bond ETF,JPMorgan Active USD Emerging Markets Bond ETF,P,JPMB,Y,100.0,N,JPMB
 JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,P,JPME,Y,100.0,N,JPME
 JPND,MicroSectors ,MicroSectors -3x Short Japan ETNs,Z,JPND,Y,100.0,N,JPND
 JPNU,MicroSectors 3x Long Japan ETNs,MicroSectors 3x Long Japan ETNs,Z,JPNU,Y,100.0,N,JPNU
@@ -4667,7 +4672,6 @@ NFLW,Roundhill NFLX WeeklyPay ETF,Roundhill NFLX WeeklyPay ETF,Z,NFLW,Y,100.0,N,
 NFLY,YieldMax NFLX Option Income Strategy ETF,YieldMax NFLX Option Income Strategy ETF,P,NFLY,Y,100.0,N,NFLY
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,Northern Trust STOXX Global Broad Infrastructure ETF,P,NFRA,Y,100.0,N,NFRA
 NFX,Corgi NFLX 2x Daily ETF,Corgi NFLX 2x Daily ETF,Z,NFX,Y,100.0,N,NFX
-NG,Novagold Resources Inc.,Novagold Resources Inc.,A,NG,N,100.0,N,NG
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares","National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",N,NGG,N,100.0,N,NGG
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,Nuveen Global Infrastructure Fund: ETF Class Shares,P,NGIF,Y,100.0,N,NGIF
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,N,NGL,N,100.0,N,NGL
@@ -4723,7 +4727,6 @@ NMR,Nomura Holdings Inc ADR American Depositary Shares,Nomura Holdings Inc ADR A
 NMS,Nuveen Minnesota Quality Municipal Income Fund ,Nuveen Minnesota Quality Municipal Income Fund ,N,NMS,N,100.0,N,NMS
 NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,N,NMT,N,100.0,N,NMT
 NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share","Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",N,NMZ,N,100.0,N,NMZ
-NMZ.R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights","Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",N,NMZr,N,100.0,N,NMZ^
 NNI,"Nelnet, Inc. Common Stock","Nelnet, Inc. Common Stock",N,NNI,N,100.0,N,NNI
 NNN,"NNN REIT, Inc. Common Stock","NNN REIT, Inc. Common Stock",N,NNN,N,100.0,N,NNN
 NNOV,Innovator Growth,Innovator Growth-100 Power Buffer ETF - November,Z,NNOV,Y,100.0,N,NNOV
@@ -5088,7 +5091,6 @@ PBP,Invesco S&P 500 BuyWrite ETF,Invesco S&P 500 BuyWrite ETF,Z,PBP,Y,100.0,N,PB
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,Petroleo Brasileiro S.A. Petrobras ADS,N,PBR,N,100.0,N,PBR
 PBR.A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,N,PBR.A,N,100.0,N,PBR.A
 PBSE,PGIM S&P 500 Buffer 20 ETF ,PGIM S&P 500 Buffer 20 ETF - September,Z,PBSE,Y,100.0,N,PBSE
-PBT,Permian Basin Royalty Trust Common Stock,Permian Basin Royalty Trust Common Stock,N,PBT,N,100.0,N,PBT
 PBTP,Invesco 0,Invesco 0-5 Yr US TIPS ETF,Z,PBTP,Y,100.0,N,PBTP
 PBUS,Invesco MSCI USA ETF,Invesco MSCI USA ETF,Z,PBUS,Y,100.0,N,PBUS
 PBW,Invesco WilderHill Clean Energy ETF,Invesco WilderHill Clean Energy ETF,P,PBW,Y,100.0,N,PBW
@@ -6369,7 +6371,6 @@ SSMR,Sunshine Silver Mining & Refining Company Common Stock,Sunshine Silver Mini
 SSO,ProShares Ultra S&P500,ProShares Ultra S&P500,P,SSO,Y,100.0,N,SSO
 SSPC,Leverage Shares 2X Short SPCX Daily ETF,Leverage Shares 2X Short SPCX Daily ETF,Z,SSPC,Y,100.0,N,SSPC
 SSPY,Stratified LargeCap Index ETF,Stratified LargeCap Index ETF,P,SSPY,Y,100.0,N,SSPY
-SST,"System1, Inc. Class A Common Stock","System1, Inc. Class A Common Stock",N,SST,N,100.0,N,SST
 SSTK,"Shutterstock, Inc. Common Stock","Shutterstock, Inc. Common Stock",N,SSTK,N,100.0,N,SSTK
 SSUS,Day Hagan Smart Sector ETF,Day Hagan Smart Sector ETF,P,SSUS,Y,100.0,N,SSUS
 SSXU,Day Hagan Smart Sector International ETF,Day Hagan Smart Sector International ETF,P,SSXU,Y,100.0,N,SSXU
