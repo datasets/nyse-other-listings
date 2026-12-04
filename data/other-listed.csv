@@ -606,7 +606,6 @@ BAY,Corgi Bay Area Based ETF,Corgi Bay Area Based ETF,Z,BAY,Y,100.0,N,BAY
 BB,BlackBerry Limited Common Stock,BlackBerry Limited Common Stock,N,BB,N,100.0,N,BB
 BBAG,JPMorgan BetaBuilders U.S. Aggregate Bond ETF,JPMorgan BetaBuilders U.S. Aggregate Bond ETF,Z,BBAG,Y,100.0,N,BBAG
 BBAI,"BigBear.ai, Inc. Common Stock","BigBear.ai, Inc. Common Stock",N,BBAI,N,100.0,N,BBAI
-BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share","BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",N,BBAI.WS,N,100.0,N,BBAI+
 BBAR,Banco BBVA Argentina S.A. ADS,Banco BBVA Argentina S.A. ADS,N,BBAR,N,100.0,N,BBAR
 BBAX,JPMorgan BetaBuilders Developed Asia Pacific,JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF,Z,BBAX,Y,100.0,N,BBAX
 BBBB,Corgi FTSE BBB Rated Corporate Bond ETF,Corgi FTSE BBB Rated Corporate Bond ETF,Z,BBBB,Y,100.0,N,BBBB
@@ -1404,6 +1403,7 @@ CPHI,"China Pharma Holdings, Inc. Common Stock","China Pharma Holdings, Inc. Com
 CPII,American Beacon Ionic Inflation Protection ETF,American Beacon Ionic Inflation Protection ETF,P,CPII,Y,100.0,N,CPII
 CPK,Chesapeake Utilities Corporation Common Stock,Chesapeake Utilities Corporation Common Stock,N,CPK,N,100.0,N,CPK
 CPLB,NYLIM MacKay Core Plus Bond ETF,NYLIM MacKay Core Plus Bond ETF,P,CPLB,Y,100.0,N,CPLB
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,WisdomTree Efficient Copper Plus Copper Miners Fund,Z,CPMN,Y,100.0,N,CPMN
 CPNG,"Coupang, Inc. Class A Common Stock","Coupang, Inc. Class A Common Stock",N,CPNG,N,100.0,N,CPNG
 CPNJ,Calamos Nasdaq ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,P,CPNJ,Y,100.0,N,CPNJ
 CPNM,Calamos Nasdaq,Calamos Nasdaq-100 Structured Alt Protection ETF - March,P,CPNM,Y,100.0,N,CPNM
@@ -2949,8 +2949,6 @@ GPGI,"GPGI, Inc. Class A Common Stock","GPGI, Inc. Class A Common Stock",N,GPGI,
 GPI,"Group 1 Automotive, Inc. Common Stock","Group 1 Automotive, Inc. Common Stock",N,GPI,N,40.0,N,GPI
 GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077","Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",N,GPJA,N,100.0,N,GPJA
 GPK,Graphic Packaging Holding Company,Graphic Packaging Holding Company,N,GPK,N,100.0,N,GPK
-GPMT,Granite Point Mortgage Trust Inc. Common Stock,Granite Point Mortgage Trust Inc. Common Stock,N,GPMT,N,100.0,N,GPMT
-GPMT$A,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,N,GPMTpA,N,100.0,N,GPMT-A
 GPN,Global Payments Inc. Common Stock,Global Payments Inc. Common Stock,N,GPN,N,100.0,N,GPN
 GPOR,Gulfport Energy Corporation Common Shares,Gulfport Energy Corporation Common Shares,N,GPOR,N,100.0,N,GPOR
 GPRK,Geopark Ltd Common Shares,Geopark Ltd Common Shares,N,GPRK,N,100.0,N,GPRK
@@ -3274,6 +3272,7 @@ HYSD,Columbia Short Duration High Yield ETF,Columbia Short Duration High Yield E
 HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock","Blackrock Corporate High Yield Fund, Inc. Common Stock",N,HYT,N,100.0,N,HYT
 HYTI,FT Vest High Yield & Target Income ETF,FT Vest High Yield & Target Income ETF,P,HYTI,Y,100.0,N,HYTI
 HYTR,Counterpoint High Yield Trend ETF,Counterpoint High Yield Trend ETF,N,HYTR,Y,100.0,N,HYTR
+HYUG,Leverage Shares Hyundai Group ETF,Leverage Shares Hyundai Group ETF,Z,HYUG,Y,100.0,N,HYUG
 HYUP,Xtrackers High Beta High Yield Bond ETF,Xtrackers High Beta High Yield Bond ETF,P,HYUP,Y,100.0,N,HYUP
 HZN,Bright Horizon Energy Corporation Common Stock,Bright Horizon Energy Corporation Common Stock,N,HZN,N,100.0,N,HZN
 IACL,GraniteShares US 100 Autocallable Income ETF,GraniteShares US 100 Autocallable Income ETF,Z,IACL,Y,100.0,N,IACL
@@ -3846,9 +3845,6 @@ KBH,KB Home Common Stock,KB Home Common Stock,N,KBH,N,100.0,N,KBH
 KBR,"KBR, Inc. Common Stock","KBR, Inc. Common Stock",N,KBR,N,100.0,N,KBR
 KBTY,Guinness Atkinson K,Guinness Atkinson K-Beauty ETF,P,KBTY,Y,100.0,N,KBTY
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,P,KBUF,Y,100.0,N,KBUF
-KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three","Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",N,KCA.U,N,100.0,N,KCA=
-KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one","Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",N,KCAC.U,N,100.0,N,KCAC=
-KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50","Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",N,KCAC.WS,N,100.0,N,KCAC+
 KCCA,KraneShares California Carbon Allowance Strategy ETF,KraneShares California Carbon Allowance Strategy ETF,P,KCCA,Y,100.0,N,KCCA
 KCE,State Street SPDR S&P Capital Markets ETF,State Street SPDR S&P Capital Markets ETF,P,KCE,Y,100.0,N,KCE
 KCHP,KICK Korea Semiconductor Index ETF,KICK Korea Semiconductor Index ETF,P,KCHP,Y,100.0,N,KCHP
@@ -4795,6 +4791,8 @@ NSRX,Nasus Pharma Ltd. Ordinary Shares,Nasus Pharma Ltd. Ordinary Shares,A,NSRX,
 NSTR,"NorthStar Earth & Space Enterprises, Inc. Common Shares","NorthStar Earth & Space Enterprises, Inc. Common Shares",A,NSTR,N,100.0,N,NSTR
 NSTR.W,"NorthStar Earth & Space Enterprises, Inc. Warrants","NorthStar Earth & Space Enterprises, Inc. Warrants",A,NSTR.WS,N,100.0,N,NSTR+
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,N,NTB,N,100.0,N,NTB
+NTH,"Nth Cycle Holdings, Inc. Common Stock","Nth Cycle Holdings, Inc. Common Stock",N,NTH,N,100.0,N,NTH
+NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50","Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",N,NTH.WS,N,100.0,N,NTH+
 NTIP,Network,"Network-1 Technologies, Inc. Common Stock",A,NTIP,N,100.0,N,NTIP
 NTR,Nutrien Ltd. Common Shares,Nutrien Ltd. Common Shares,N,NTR,N,100.0,N,NTR
 NTRL,First Trust Equity Market Neutral ETF,First Trust Equity Market Neutral ETF,P,NTRL,Y,100.0,N,NTRL
@@ -5880,6 +5878,7 @@ SAMO,Samos Energy Acquisition Corporation Class A Ordinary Shares,Samos Energy A
 SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one","Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant",N,SAMO.U,N,100.0,N,SAMO=
 SAMO.W,"Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share","Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",N,SAMO.WS,N,100.0,N,SAMO+
 SAMT,Strategas Macro Thematic Opportunities ETF,Strategas Macro Thematic Opportunities ETF,P,SAMT,Y,100.0,N,SAMT
+SAMU,Leverage Shares Samsung Group ETF,Leverage Shares Samsung Group ETF,Z,SAMU,Y,100.0,N,SAMU
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)","Banco Santander, S.A. Sponsored ADR (Spain)",N,SAN,N,100.0,N,SAN
 SAP,SAP  SE ADS,SAP  SE ADS,N,SAP,N,100.0,N,SAP
 SAPH,SAP SE ADRhedged,SAP SE ADRhedged,P,SAPH,Y,100.0,N,SAPH
@@ -6094,7 +6093,6 @@ SIMX,Corgi SIMO 2x Daily ETF,Corgi SIMO 2x Daily ETF,Z,SIMX,Y,100.0,N,SIMX
 SIND,Sinda Ltd. Common Stock,Sinda Ltd. Common Stock,N,SIND,N,100.0,N,SIND
 SIO,Touchstone Strategic Income ETF,Touchstone Strategic Income ETF,P,SIO,Y,100.0,N,SIO
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,VistaShares Target 15 S&P 100 Distribution ETF,P,SIOO,Y,100.0,N,SIOO
-SITC,SITE Centers Corp. Common Stock,SITE Centers Corp. Common Stock,N,SITC,N,100.0,N,SITC
 SITE,"SiteOne Landscape Supply, Inc. Common Stock","SiteOne Landscape Supply, Inc. Common Stock",N,SITE,N,100.0,N,SITE
 SITX,Tradr 2X Long SITM Daily ETF,Tradr 2X Long SITM Daily ETF,Z,SITX,Y,100.0,N,SITX
 SIVR,abrdn Physical Silver Shares ETF,abrdn Physical Silver Shares ETF,P,SIVR,Y,100.0,N,SIVR
@@ -6117,6 +6115,7 @@ SJT,San Juan Basin Royalty Trust Common Stock,San Juan Basin Royalty Trust Commo
 SK,Corgi SK hynix 2x Daily ETF,Corgi SK hynix 2x Daily ETF,Z,SK,Y,100.0,N,SK
 SKE,Skeena Resources Limited Common Shares,Skeena Resources Limited Common Shares,N,SKE,N,100.0,N,SKE
 SKF,ProShares UltraShort Financials,ProShares UltraShort Financials,P,SKF,Y,100.0,N,SKF
+SKHH,Leverage Shares SK Group ETF,Leverage Shares SK Group ETF,Z,SKHH,Y,100.0,N,SKHH
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,Direxion Daily SK Hynix Bull 2X ETF,P,SKHL,Y,100.0,N,SKHL
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Leverage Shares 2X Short Sk Hynix Daily ETF,Z,SKHQ,Y,100.0,N,SKHQ
 SKHU,ProShares Ultra SK hynix,ProShares Ultra SK hynix,P,SKHU,Y,100.0,N,SKHU
@@ -6610,7 +6609,6 @@ THLV,THOR Equal Weight Low Volatility ETF,THOR Equal Weight Low Volatility ETF,N
 THM,"International Tower Hill Mines, Ltd. Ordinary Shares (Canada)","International Tower Hill Mines, Ltd. Ordinary Shares (Canada)",A,THM,N,100.0,N,THM
 THMR,THOR AdaptiveRisk Dynamic ETF,THOR AdaptiveRisk Dynamic ETF,N,THMR,Y,100.0,N,THMR
 THNQ,ROBO Global Artificial Intelligence ETF,ROBO Global Artificial Intelligence ETF,P,THNQ,Y,100.0,N,THNQ
-THNR,Amplify Weight Loss Drug & Treatment ETF,Amplify Weight Loss Drug & Treatment ETF,P,THNR,Y,100.0,N,THNR
 THO,"Thor Industries, Inc. Common Stock","Thor Industries, Inc. Common Stock",N,THO,N,100.0,N,THO
 THOR,Thornburg Premium Income Builder ETF,Thornburg Premium Income Builder ETF,P,THOR,Y,100.0,N,THOR
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,N,THQ,N,100.0,N,THQ
@@ -6889,7 +6887,6 @@ UCON,First Trust Smith Unconstrained Bond ETF,First Trust Smith Unconstrained Bo
 UCOP,ProShares Ultra Copper K,ProShares Ultra Copper K-1 Free ETF,P,UCOP,Y,100.0,N,UCOP
 UCTX,Corgi UCTT 2x Daily ETF,Corgi UCTT 2x Daily ETF,Z,UCTX,Y,100.0,N,UCTX
 UDEC,Innovator U.S. Equity Ultra Buffer ETF ,Innovator U.S. Equity Ultra Buffer ETF - December,Z,UDEC,Y,100.0,N,UDEC
-UDI,USCF Dividend Income Fund,USCF Dividend Income Fund,P,UDI,Y,100.0,N,UDI
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,Franklin U.S. Core Dividend Tilt Index ETF,P,UDIV,Y,100.0,N,UDIV
 UDN,Invesco DB USD Index Bearish ETF,Invesco DB USD Index Bearish ETF,P,UDN,Y,100.0,N,UDN
 UDOW,ProShares UltraPro Dow30,ProShares UltraPro Dow30,P,UDOW,Y,100.0,N,UDOW

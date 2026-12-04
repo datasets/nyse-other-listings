@@ -282,7 +282,6 @@ BARK,"BARK, Inc. Class A Common Stock"
 BAX,Baxter International Inc. Common Stock
 BB,BlackBerry Limited Common Stock
 BBAI,"BigBear.ai, Inc. Common Stock"
-BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share"
 BBAR,Banco BBVA Argentina S.A. ADS
 BBD,Banco Bradesco Sa American Depositary Shares
 BBDC,"Barings BDC, Inc. Common Stock"
@@ -1159,8 +1158,6 @@ GPGI,"GPGI, Inc. Class A Common Stock"
 GPI,"Group 1 Automotive, Inc. Common Stock"
 GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077"
 GPK,Graphic Packaging Holding Company
-GPMT,Granite Point Mortgage Trust Inc. Common Stock
-GPMT$A,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed
 GPN,Global Payments Inc. Common Stock
 GPOR,Gulfport Energy Corporation Common Shares
 GPRK,Geopark Ltd Common Shares
@@ -1418,9 +1415,6 @@ KB,KB Financial Group Inc
 KBDC,"Kayne Anderson BDC, Inc. Common Stock"
 KBH,KB Home Common Stock
 KBR,"KBR, Inc. Common Stock"
-KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three"
-KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one"
-KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
 KD,"Kyndryl Holdings, Inc. Common Stock"
 KEN,Kenon Holdings Ltd. Ordinary Shares
 KEP,Korea Electric Power Corporation Common Stock
@@ -1841,6 +1835,8 @@ NRUC,National Rural Utilities Cooperative Finance Corporation 5.500% Subordinate
 NSC,Norfolk Southern Corporation Common Stock
 NSP,"Insperity, Inc. Common Stock"
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares
+NTH,"Nth Cycle Holdings, Inc. Common Stock"
+NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
 NTR,Nutrien Ltd. Common Shares
 NTST,NetSTREIT Corp. Common Stock
 NU,Nu Holdings Ltd. Class A Ordinary Shares
@@ -2333,7 +2329,6 @@ SID,Companhia Siderurgica Nacional S.A. Common Stock
 SIG,Signet Jewelers Limited Common Shares
 SII,Sprott Inc. Common Shares
 SIND,Sinda Ltd. Common Stock
-SITC,SITE Centers Corp. Common Stock
 SITE,"SiteOne Landscape Supply, Inc. Common Stock"
 SJM,The J.M. Smucker Company Common Stock
 SJT,San Juan Basin Royalty Trust Common Stock
