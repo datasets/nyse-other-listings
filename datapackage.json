@@ -1,5 +1,4 @@
 {
-    "upkeep": {"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml"},
     "description": "Stock symbols and company names for securities listed on the NYSE and other U.S. exchanges (NYSE American, NYSE Arca, CBOE/BATS), sourced daily from the NASDAQ Trader FTP symbol directory.",
     "licenses": [
         {
