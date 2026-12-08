@@ -3111,6 +3111,7 @@ HESM,Hess Midstream LP Class A Representing Limited Partner Interests,Hess Midst
 HEWJ,iShares Currency Hedged MSCI Japan ETF,iShares Currency Hedged MSCI Japan ETF,P,HEWJ,Y,100.0,N,HEWJ
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,iShares Currency Hedged MSCI Eurozone ETF,P,HEZU,Y,100.0,N,HEZU
 HF,DGA Core Plus Absolute Return ETF,DGA Core Plus Absolute Return ETF,N,HF,Y,100.0,N,HF
+HFA,NAA Allocation ETF,NAA Allocation ETF,Z,HFA,Y,100.0,N,HFA
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,Unlimited HFEQ Equity Long/Short ETF,N,HFEQ,Y,100.0,N,HFEQ
 HFGM,Unlimited HFGM Global Macro ETF,Unlimited HFGM Global Macro ETF,N,HFGM,Y,100.0,N,HFGM
 HFGO,Hartford Large Cap Growth ETF,Hartford Large Cap Growth ETF,Z,HFGO,Y,100.0,N,HFGO
@@ -4576,6 +4577,7 @@ MYE,"Myers Industries, Inc. Common Stock","Myers Industries, Inc. Common Stock",
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock","Blackrock MuniYield Quality Fund III, Inc Common Stock",N,MYI,N,100.0,N,MYI
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,Cambria Micro and SmallCap Shareholder Yield ETF,Z,MYLD,Y,100.0,N,MYLD
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock","Blackrock MuniYield New York Quality Fund, Inc.Common Stock",N,MYN,N,100.0,N,MYN
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy","Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",A,MYND,N,100.0,N,MYND
 MYO,Myomo Inc. Common Stock,Myomo Inc. Common Stock,A,MYO,N,100.0,N,MYO
 MYY,ProShares Short MidCap400,ProShares Short MidCap400,P,MYY,Y,100.0,N,MYY
 MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,MOZAYYX Acquisition Corp. Class A Ordinary Shares,N,MZYX,N,100.0,N,MZYX
@@ -5922,6 +5924,7 @@ SCE$M,SCE Trust VII 7.50% Trust Preference Securities,SCE Trust VII 7.50% Trust 
 SCE$N,SCE Trust VIII 6.95% Trust Preference Securities,SCE Trust VIII 6.95% Trust Preference Securities,N,SCEpN,N,100.0,N,SCE-N
 SCEC,Sterling Capital Enhanced Core Bond ETF,Sterling Capital Enhanced Core Bond ETF,Z,SCEC,Y,100.0,N,SCEC
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,Sterling Capital Hedged Equity Premium Income ETF,Z,SCEP,Y,100.0,N,SCEP
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,Sterling Capital Large Cap Value Focused Factor ETF,Z,SCFL,Y,100.0,N,SCFL
 SCHA,Schwab U.S. Small,Schwab U.S. Small-Cap ETF,P,SCHA,Y,100.0,N,SCHA
 SCHB,Schwab U.S. Broad Market ETF,Schwab U.S. Broad Market ETF,P,SCHB,Y,100.0,N,SCHB
 SCHC,Schwab International Small,Schwab International Small-Cap Equity ETF,P,SCHC,Y,100.0,N,SCHC
@@ -5957,14 +5960,17 @@ SCM,Stellus Capital Investment Corporation Common Stock,Stellus Capital Investme
 SCMB,Schwab Municipal Bond ETF,Schwab Municipal Bond ETF,P,SCMB,Y,100.0,N,SCMB
 SCMC,Sterling Capital Multi,Sterling Capital Multi-Strategy Income ETF,Z,SCMC,Y,100.0,N,SCMC
 SCMY,Corgi U.S. Small,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,Z,SCMY,Y,100.0,N,SCMY
+SCNC,Sterling Capital North Carolina Intermediate Tax,Sterling Capital North Carolina Intermediate Tax-Free ETF,Z,SCNC,Y,100.0,N,SCNC
 SCNM,Sterling Capital National Municipal Bond ETF,Sterling Capital National Municipal Bond ETF,Z,SCNM,Y,100.0,N,SCNM
 SCO,ProShares UltraShort Bloomberg Crude Oil,ProShares UltraShort Bloomberg Crude Oil,P,SCO,Y,100.0,N,SCO
 SCOP,Sprott Physical Copper Trust Units,Sprott Physical Copper Trust Units,P,SCOP,Y,100.0,N,SCOP
 SCOW,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,Z,SCOW,Y,100.0,N,SCOW
 SCSB,Sterling Capital Short Duration Bond ETF,Sterling Capital Short Duration Bond ETF,Z,SCSB,Y,100.0,N,SCSB
 SCSE,Corgi U.S. Small,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,Z,SCSE,Y,100.0,N,SCSE
+SCSV,Sterling Capital Small Cap Value ETF,Sterling Capital Small Cap Value ETF,Z,SCSV,Y,100.0,N,SCSV
 SCUB,Sterling Capital Ultra Short Bond ETF,Sterling Capital Ultra Short Bond ETF,Z,SCUB,Y,100.0,N,SCUB
 SCUS,Schwab Ultra,Schwab Ultra-Short Income ETF,P,SCUS,Y,100.0,N,SCUS
+SCVA,Sterling Capital Virginia Intermediate Tax,Sterling Capital Virginia Intermediate Tax-Free ETF,Z,SCVA,Y,100.0,N,SCVA
 SCYB,Schwab High Yield Bond ETF,Schwab High Yield Bond ETF,P,SCYB,Y,100.0,N,SCYB
 SD,"SandRidge Energy, Inc. Common Stock","SandRidge Energy, Inc. Common Stock",N,SD,N,100.0,N,SD
 SDCI,USCF SummerHaven Dynamic Commodity Strategy No K,USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund,P,SDCI,Y,100.0,N,SDCI
@@ -6160,6 +6166,7 @@ SMCP,SMART Mid Cap ETF,SMART Mid Cap ETF,P,SMCP,Y,100.0,N,SMCP
 SMCY,YieldMax SMCI Option Income Strategy ETF,YieldMax SMCI Option Income Strategy ETF,P,SMCY,Y,100.0,N,SMCY
 SMDC,Nomura Small and Mid Cap ETF,Nomura Small and Mid Cap ETF,P,SMDC,Y,100.0,N,SMDC
 SMDD,UltraPro Short MidCap400,UltraPro Short MidCap400,P,SMDD,Y,100.0,N,SMDD
+SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares","DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",N,SMDS,N,100.0,N,SMDS
 SMDV,ProShares Russell 2000 Dividend Growers ETF,ProShares Russell 2000 Dividend Growers ETF,Z,SMDV,Y,100.0,N,SMDV
 SMDX,Intech S&P Small,Intech S&P Small-Mid Cap Diversified Alpha ETF,P,SMDX,Y,100.0,N,SMDX
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),N,SMFG,N,100.0,N,SMFG
