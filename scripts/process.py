@@ -18,12 +18,51 @@ import json
 import os
 
 PACKAGE_NAME = 'nyse-other-listings'
-PACKAGE_TITLE = 'NYSE and Other Listings'
-PACKAGE_DESCRIPTION = (
-    'Stock symbols and company names for securities listed on the NYSE and other '
-    'U.S. exchanges (NYSE American, NYSE Arca, CBOE/BATS), sourced daily from the '
-    'NASDAQ Trader FTP symbol directory.'
+PACKAGE_TITLE = 'NYSE and other U.S. stock listings'
+# The lead sentence is computed from the data on every run (see _description).
+PACKAGE_DESCRIPTION_TAIL = (
+    'Ticker symbols and names for NYSE, NYSE American, NYSE Arca and Cboe listings, '
+    'updated daily from Nasdaq\'s symbol directory.'
 )
+
+EXCHANGE_NAMES = {'N': 'NYSE', 'P': 'NYSE Arca', 'Z': 'Cboe BZX', 'A': 'NYSE American'}
+
+VIEWS = [
+    {
+        'name': 'listings-by-exchange',
+        'title': 'The NYSE lists mostly company shares; NYSE Arca and Cboe list mostly ETFs',
+        'description': 'Securities listed on each U.S. exchange outside Nasdaq, split into '
+                       'exchange-traded funds and everything else (shares, preferreds, units, warrants).',
+        'resources': ['other-listed'],
+        'specType': 'vega-lite',
+        'spec': {
+            'width': 'container',
+            'height': 220,
+            'transform': [
+                {'calculate': "{'N':'NYSE','P':'NYSE Arca','Z':'Cboe BZX','A':'NYSE American'}[datum.Exchange] || 'Other'",
+                 'as': 'Exchange name'},
+                {'calculate': "(datum.ETF === true || datum.ETF === 'Y') ? 'ETFs' : 'Shares and other securities'",
+                 'as': 'Type'},
+            ],
+            'mark': {'type': 'bar'},
+            'encoding': {
+                'y': {'field': 'Exchange name', 'type': 'nominal', 'sort': '-x',
+                      'axis': {'title': None}},
+                'x': {'aggregate': 'count', 'type': 'quantitative',
+                      'axis': {'title': 'Securities listed', 'format': ',d'}},
+                'color': {'field': 'Type', 'type': 'nominal',
+                          'scale': {'domain': ['Shares and other securities', 'ETFs'],
+                                    'range': ['#111827', '#8b929d']},
+                          'legend': {'title': None, 'orient': 'top'}},
+                'tooltip': [
+                    {'field': 'Exchange name', 'type': 'nominal', 'title': 'Exchange'},
+                    {'field': 'Type', 'type': 'nominal', 'title': 'Type'},
+                    {'aggregate': 'count', 'type': 'quantitative', 'title': 'Securities', 'format': ',d'},
+                ],
+            },
+        },
+    }
+]
 
 LICENSES = [
     {
@@ -93,7 +132,7 @@ def process():
 
         # Create datapackage.json
         with open("datapackage.json", "w") as outfile:
-            json.dump(_create_datapackage(datasets), outfile, indent=4, sort_keys=True)
+            json.dump(_create_datapackage(datasets, _description(other)), outfile, indent=4, sort_keys=True)
 
     except Exception as e:
         print(f"Error processing data: {e}")
@@ -153,7 +192,30 @@ def _create_file_schema(df, filename):
     }
 
 
-def _create_datapackage(datasets):
+def _say(n):
+    '''Round a count the way a person says it: 7,696 -> "about 7,700".'''
+    if n < 100:
+        return str(n)
+    digits = len(str(n)) - 2
+    r = int(round(n, -digits))
+    return ('about ' if r != n else '') + f'{r:,}'
+
+
+def _description(other):
+    is_etf = other['ETF'].astype(str).str.upper().isin(['Y', 'TRUE'])
+    is_nyse = other['Exchange'] == 'N'
+    total = len(other)
+    etf_pct = round(100 * is_etf.sum() / total) if total else 0
+    nyse = int(is_nyse.sum())
+    nyse_etf = int((is_nyse & is_etf).sum())
+    total_s = _say(total)
+    lead = (f'{total_s[0].upper()}{total_s[1:]} securities are listed on U.S. exchanges other than Nasdaq, '
+            f'and {etf_pct}% are exchange-traded funds. The New York Stock Exchange itself lists '
+            f'{_say(nyse)}, only {_say(nyse_etf)} of them ETFs.')
+    return lead + ' ' + PACKAGE_DESCRIPTION_TAIL
+
+
+def _create_datapackage(datasets, description):
     resources = []
     for df, filename in datasets:
         resources.append(_create_file_schema(df, filename))
@@ -161,10 +223,11 @@ def _create_datapackage(datasets):
     return {
         'name': PACKAGE_NAME,
         'title': PACKAGE_TITLE,
-        'description': PACKAGE_DESCRIPTION,
+        'description': description,
         'licenses': LICENSES,
         'sources': SOURCES,
         'resources': resources,
+        'views': VIEWS,
     }
 
 
