@@ -1363,6 +1363,7 @@ JCE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest
 JCI,Johnson Controls International plc Ordinary Share
 JEF,Jefferies Financial Group Inc. Common Stock
 JELD,JELD
+JEMP,JOHCM Emerging Markets ETF
 JENA,Jena Acquisition Corporation II Class A Ordinary Shares
 JENA.R,"Jena Acquisition Corporation II Rights, each right to acquire one"
 JENA.U,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right"
@@ -1382,6 +1383,7 @@ JNJ,Johnson & Johnson Common Stock
 JOBY,"Joby Aviation, Inc. Common Stock"
 JOE,St. Joe Company (The) Common Stock
 JOF,Japan Smaller Capitalization Fund Inc Common Stock
+JOHI,JOHCM International Opportunities ETF
 JPC,Nuveen Preferred & Income Opportunities Fund
 JPM,JP Morgan Chase & Co. Common Stock
 JPM$C,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 6.00% Non"
@@ -1395,6 +1397,7 @@ JRI,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interes
 JRS,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest
 JXN,Jackson Financial Inc. Class A Common Stock 
 JXN$A,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed"
+KACQ.U,"Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant"
 KAI,Kadant Inc Common Stock
 KB,KB Financial Group Inc
 KBDC,"Kayne Anderson BDC, Inc. Common Stock"
@@ -2438,7 +2441,7 @@ SYF,Synchrony Financial Common Stock
 SYF$A,"Synchrony Financial Depositary Shares, each Representing a 1/40th Interest in a Share of 5.625% Fixed Rate Non"
 SYF$B,Synchrony Financial Depositary Shares Each Representing a 1/40th Interest in a Share of 8.250% Fixed Rate Reset Non
 SYK,Stryker Corporation Common Stock
-SYY,Sysco Corporation Common Stock
+SYY,Sysco Holdings Corporation Common Stock
 T,AT&T Inc.
 T$A,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A"
 T$C,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.750% Perpetual Preferred Stock, Series C"
