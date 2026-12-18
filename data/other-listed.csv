@@ -370,7 +370,7 @@ AQN,Algonquin Power & Utilities Corp. Common Shares,Algonquin Power & Utilities 
 AQNB,Algonquin Power & Utilities Corp. 6.20% Fixed,"Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1, 2079",N,AQNB,N,100.0,N,AQNB
 AR,Antero Resources Corporation Common Stock,Antero Resources Corporation Common Stock,N,AR,N,100.0,N,AR
 ARB,AltShares Merger Arbitrage ETF,AltShares Merger Arbitrage ETF,P,ARB,Y,100.0,N,ARB
-ARCM,Arrow Reserve Capital Management ETF,Arrow Reserve Capital Management ETF,Z,ARCM,Y,100.0,N,ARCM
+ARCM,Arrow Reserve Capital Management ETF,Arrow Reserve Capital Management ETF,F,ARCM,Y,100.0,N,ARCM
 ARCO,Arcos Dorados Holdings Inc. Class A Shares,Arcos Dorados Holdings Inc. Class A Shares,N,ARCO,N,100.0,N,ARCO
 ARCP,Aristotle Core Plus Income ETF,Aristotle Core Plus Income ETF,P,ARCP,Y,100.0,N,ARCP
 ARCX,Tradr 2X Long ACHR Daily ETF,Tradr 2X Long ACHR Daily ETF,Z,ARCX,Y,100.0,N,ARCX
@@ -671,8 +671,6 @@ BCX,BlackRock Resources Common Shares of Beneficial Interest,BlackRock Resources
 BD,Russell Investments Core Plus Bond ETF,Russell Investments Core Plus Bond ETF,P,BD,Y,100.0,N,BD
 BDBT,Bluemonte Core Bond ETF,Bluemonte Core Bond ETF,P,BDBT,Y,100.0,N,BDBT
 BDC,Belden Inc Common Stock,Belden Inc Common Stock,N,BDC,N,100.0,N,BDC
-BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050","ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",P,BDCX,Y,100.0,N,BDCX
-BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041","ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",P,BDCZ,N,100.0,N,BDCZ
 BDEC,Innovator U.S. Equity Buffer ETF ,Innovator U.S. Equity Buffer ETF - December,Z,BDEC,Y,100.0,N,BDEC
 BDIV,AAM Brentview Dividend Growth ETF,AAM Brentview Dividend Growth ETF,P,BDIV,Y,100.0,N,BDIV
 BDJ,Blackrock Enhanced Equity Dividend Trust,Blackrock Enhanced Equity Dividend Trust,N,BDJ,N,100.0,N,BDJ
@@ -935,7 +933,7 @@ BRN,"Barnwell Industries, Inc. Common Stock","Barnwell Industries, Inc. Common S
 BRO,"Brown & Brown, Inc. Common Stock","Brown & Brown, Inc. Common Stock",N,BRO,N,100.0,N,BRO
 BROL,Baron Risk Optimized Large Cap ETF,Baron Risk Optimized Large Cap ETF,N,BROL,Y,100.0,N,BROL
 BROS,Dutch Bros Inc. Class A Common Stock,Dutch Bros Inc. Class A Common Stock,N,BROS,N,100.0,N,BROS
-BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares","Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",N,BRSL,N,100.0,N,BRSL
+BRSL,Brightstar Lottery PLC ,Brightstar Lottery PLC ,N,BRSL,N,100.0,N,BRSL
 BRSM,MFS Blended Research Small,MFS Blended Research Small-Mid Cap ETF,P,BRSM,Y,100.0,N,BRSM
 BRSP,"BrightSpire Capital, Inc. Class A Common Stock","BrightSpire Capital, Inc. Class A Common Stock",N,BRSP,N,100.0,N,BRSP
 BRSV,EA Bridgeway Select Small,EA Bridgeway Select Small-Cap Value ETF,Z,BRSV,Y,100.0,N,BRSV
@@ -1150,7 +1148,6 @@ CE,Celanese Corporation Common Stock,Celanese Corporation Common Stock,N,CE,N,10
 CECO,CECO Environmental Corp. Common Stock,CECO Environmental Corp. Common Stock,F,CECO,N,100.0,N,CECO
 CEE,"The Central and Eastern Europe Fund, Inc. (The) Common Stock","The Central and Eastern Europe Fund, Inc. (The) Common Stock",N,CEE,N,100.0,N,CEE
 CEF,Sprott Physical Gold and Silver Trust Units,Sprott Physical Gold and Silver Trust Units,P,CEF,Y,100.0,N,CEF
-CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,P,CEFD,Y,100.0,N,CEFD
 CEFS,Saba Opportunistically Hedged Closed,Saba Opportunistically Hedged Closed-End Funds ETF,Z,CEFS,Y,100.0,N,CEFS
 CEFZ,RiverNorth Active Income ETF,RiverNorth Active Income ETF,Z,CEFZ,Y,100.0,N,CEFZ
 CEGX,Tradr 2X Long CEG Daily ETF,Tradr 2X Long CEG Daily ETF,Z,CEGX,Y,100.0,N,CEGX
@@ -3390,7 +3387,6 @@ IEV,iShares Europe ETF,iShares Europe ETF,P,IEV,Y,100.0,N,IEV
 IEX,IDEX Corporation Common Stock,IDEX Corporation Common Stock,N,IEX,N,100.0,N,IEX
 IEZ,iShares U.S. Oil Equipment & Services ETF,iShares U.S. Oil Equipment & Services ETF,P,IEZ,Y,100.0,N,IEZ
 IFEB,Innovator International Developed Power Buffer ETF  February,Innovator International Developed Power Buffer ETF  February,P,IFEB,Y,100.0,N,IFEB
-IFED,ETRACS IFED Invest with the Fed TR Index ETN,ETRACS IFED Invest with the Fed TR Index ETN,P,IFED,Y,100.0,N,IFED
 IFF,"International Flavors & Fragrances, Inc. Common Stock","International Flavors & Fragrances, Inc. Common Stock",N,IFF,N,100.0,N,IFF
 IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,Invesco Bloomberg Enhanced Fallen Angels ETF,P,IFLN,Y,100.0,N,IFLN
 IFLR,Innovator International Developed Managed Floor ETF,Innovator International Developed Managed Floor ETF,P,IFLR,Y,100.0,N,IFLR
@@ -4012,7 +4008,7 @@ LCAP,Principal Capital Appreciation Select ETF,Principal Capital Appreciation Se
 LCF,Touchstone US Large Cap Focused ETF,Touchstone US Large Cap Focused ETF,Z,LCF,Y,100.0,N,LCF
 LCII,LCI Industries,LCI Industries,N,LCII,N,100.0,N,LCII
 LCIV,Logan Capital International ETF,Logan Capital International ETF,N,LCIV,Y,100.0,N,LCIV
-LCLG,Logan Capital Large Cap Growth ETF,Logan Capital Large Cap Growth ETF,P,LCLG,Y,100.0,N,LCLG
+LCLG,Logan Capital Large Cap Growth ETF,Logan Capital Large Cap Growth ETF,N,LCLG,Y,100.0,N,LCLG
 LCLN,"Lincoln International, Inc. Class A Common Stock","Lincoln International, Inc. Class A Common Stock",N,LCLN,N,100.0,N,LCLN
 LCO,LOGIQ Contrarian Opportunities ETF,LOGIQ Contrarian Opportunities ETF,P,LCO,Y,100.0,N,LCO
 LCOW,Pacer S&P 500 Quality FCF Aristocrats ETF,Pacer S&P 500 Quality FCF Aristocrats ETF,Z,LCOW,Y,100.0,N,LCOW
@@ -4383,7 +4379,6 @@ MLPA,Global X MLP ETF,Global X MLP ETF,P,MLPA,Y,100.0,N,MLPA
 MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040","ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",P,MLPB,N,100.0,N,MLPB
 MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,Global X MLP & Energy Infrastructure Covered Call ETF,P,MLPD,Y,100.0,N,MLPD
 MLPI,NEOS MLP & Energy Infrastructure High Income ETF,NEOS MLP & Energy Infrastructure High Income ETF,Z,MLPI,Y,100.0,N,MLPI
-MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,P,MLPR,Y,100.0,N,MLPR
 MLPX,Global X MLP & Energy Infrastructure ETF,Global X MLP & Energy Infrastructure ETF,P,MLPX,Y,100.0,N,MLPX
 MLR,"Miller Industries, Inc. Common Stock","Miller Industries, Inc. Common Stock",N,MLR,N,100.0,N,MLR
 MLRG,iShares MSCI USA ETF,iShares MSCI USA ETF,P,MLRG,Y,100.0,N,MLRG
@@ -4576,7 +4571,6 @@ MVFD,Monarch Volume Factor Dividend Tree Index ETF,Monarch Volume Factor Dividen
 MVFG,Monarch Volume Factor Global Unconstrained Index ETF,Monarch Volume Factor Global Unconstrained Index ETF,Z,MVFG,Y,100.0,N,MVFG
 MVPA,Miller Value Partners Appreciation ETF,Miller Value Partners Appreciation ETF,N,MVPA,Y,100.0,N,MVPA
 MVPL,Miller Value Partners Leverage ETF,Miller Value Partners Leverage ETF,P,MVPL,Y,100.0,N,MVPL
-MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,P,MVRL,Y,100.0,N,MVRL
 MVV,ProShares Ultra MidCap400,ProShares Ultra MidCap400,P,MVV,Y,100.0,N,MVV
 MWA,MUELLER WATER PRODUCTS Common Stock,MUELLER WATER PRODUCTS Common Stock,N,MWA,N,100.0,N,MWA
 MWG,Multi Ways Holdings Limited Class A Ordinary Shares,Multi Ways Holdings Limited Class A Ordinary Shares,A,MWG,N,100.0,N,MWG
@@ -5011,7 +5005,7 @@ ORCL$D,"Oracle Corporation Depositary Shares, each representing a 1/2,000th inte
 ORCZ,Tradr 2X Short ORCL Daily ETF,Tradr 2X Short ORCL Daily ETF,Z,ORCZ,Y,100.0,N,ORCZ
 ORI,Old Republic International Corporation Common Stock,Old Republic International Corporation Common Stock,N,ORI,N,100.0,N,ORI
 ORN,"Orion Group Holdings, Inc. Common","Orion Group Holdings, Inc. Common",N,ORN,N,100.0,N,ORN
-ORO,Arrow Valtoro ETF,Arrow Valtoro ETF,Z,ORO,Y,100.0,N,ORO
+ORO,Arrow Valtoro ETF,Arrow Valtoro ETF,F,ORO,Y,100.0,N,ORO
 OSCR,"Oscar Health, Inc. Class A Common Stock","Oscar Health, Inc. Class A Common Stock",N,OSCR,N,100.0,N,OSCR
 OSCV,Opus Small Cap Value ETF,Opus Small Cap Value ETF,Z,OSCV,Y,100.0,N,OSCV
 OSEA,Harbor International Compounders ETF,Harbor International Compounders ETF,P,OSEA,Y,100.0,N,OSEA
@@ -5834,7 +5828,6 @@ RVNU,Xtrackers Municipal Infrastructure Revenue Bond Active ETF,Xtrackers Munici
 RVP,"Retractable Technologies, Inc. Common Stock","Retractable Technologies, Inc. Common Stock",A,RVP,N,100.0,N,RVP
 RVT,Royce Small,"Royce Small-Cap Trust, Inc. Common Stock",N,RVT,N,100.0,N,RVT
 RVTY,"Revvity, Inc. Common Stock","Revvity, Inc. Common Stock",N,RVTY,N,100.0,N,RVTY
-RW,Rainwater Equity ETF,Rainwater Equity ETF,P,RW,Y,100.0,N,RW
 RWEM,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,P,RWEM,Y,100.0,N,RWEM
 RWJ,Invesco S&P SmallCap 600 Revenue ETF,Invesco S&P SmallCap 600 Revenue ETF,P,RWJ,Y,100.0,N,RWJ
 RWK,Invesco S&P MidCap 400 Revenue ETF,Invesco S&P MidCap 400 Revenue ETF,P,RWK,Y,100.0,N,RWK
@@ -6899,7 +6892,6 @@ UBT,ProShares Ultra 20 Year Treasury,ProShares Ultra 20 Year Treasury,P,UBT,Y,10
 UCB,"United Community Banks, Inc. Common Stock","United Community Banks, Inc. Common Stock",N,UCB,N,100.0,N,UCB
 UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,P,UCBG,Y,100.0,N,UCBG
 UCC,ProShares Ultra Consumer Discretionary,ProShares Ultra Consumer Discretionary,P,UCC,Y,100.0,N,UCC
-UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038","ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",P,UCIB,N,100.0,N,UCIB
 UCO,ProShares Ultra Bloomberg Crude Oil,ProShares Ultra Bloomberg Crude Oil,P,UCO,Y,100.0,N,UCO
 UCON,First Trust Smith Unconstrained Bond ETF,First Trust Smith Unconstrained Bond ETF,P,UCON,Y,100.0,N,UCON
 UCOP,ProShares Ultra Copper K,ProShares Ultra Copper K-1 Free ETF,P,UCOP,Y,100.0,N,UCOP
