@@ -532,9 +532,6 @@ CHD,"Church & Dwight Company, Inc. Common Stock"
 CHE,Chemed Corp
 CHGG,"Chegg, Inc. Common Stock"
 CHH,"Choice Hotels International, Inc. Common Stock"
-CHMI,Cherry Hill Mortgage Investment Corporation Common Stock
-CHMI$A,Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock
-CHMI$B,Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed
 CHPT,"ChargePoint Holdings, Inc. Common Stock"
 CHT,"Chunghwa Telecom Co., Ltd."
 CHWY,"Chewy, Inc. Class A Common Stock"
@@ -1617,6 +1614,8 @@ MITT,"TPG Mortgage Investment Trust, Inc. Common Stock"
 MITT$A,"TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock"
 MITT$B,"TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock"
 MITT$C,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed"
+MITT$D,"TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock"
+MITT$E,"TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock"
 MIY,"Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock"
 MKC,"McCormick & Company, Incorporated Common Stock"
 MKC.V,"McCormick & Company, Incorporated Common Stock"
@@ -1827,6 +1826,7 @@ NTH,"Nth Cycle Holdings, Inc. Common Stock"
 NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
 NTR,Nutrien Ltd. Common Shares
 NTST,NetSTREIT Corp. Common Stock
+NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)
 NU,Nu Holdings Ltd. Class A Ordinary Shares
 NUE,Nucor Corporation Common Stock
 NUS,"Nu Skin Enterprises, Inc. Common Stock"
@@ -2401,7 +2401,7 @@ SRG$A,Seritage Growth Properties 7.00% Series A Cumulative Redeemable Preferred 
 SRI,"Stoneridge, Inc. Common Stock"
 SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086
 SRL,Scully Royalty Ltd.
-SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest
+SRV,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest
 SSB,SouthState Bank Corporation Common Stock
 SSD,"Simpson Manufacturing Company, Inc. Common Stock"
 SSL,Sasol Ltd. American Depositary Shares
