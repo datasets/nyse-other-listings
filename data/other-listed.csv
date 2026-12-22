@@ -3076,7 +3076,6 @@ HAWX,iShares Currency Hedged MSCI ACWI ex U.S. ETF,iShares Currency Hedged MSCI 
 HAYW,"Hayward Holdings, Inc. Common Stock","Hayward Holdings, Inc. Common Stock",N,HAYW,N,100.0,N,HAYW
 HBB,Hamilton Beach Brands Holding Company Class A Common Stock ,Hamilton Beach Brands Holding Company Class A Common Stock ,N,HBB,N,100.0,N,HBB
 HBIL,Harbor Short Term Treasury ETF,Harbor Short Term Treasury ETF,P,HBIL,Y,100.0,N,HBIL
-HBIT,Hedgeye Hedged Bitcoin ETF,Hedgeye Hedged Bitcoin ETF,P,HBIT,Y,100.0,N,HBIT
 HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),Hudbay Minerals Inc. Ordinary Shares (Canada),N,HBM,N,100.0,N,HBM
 HBMX,Tuttle Capital Concentrated Memory Stack ETF,Tuttle Capital Concentrated Memory Stack ETF,Z,HBMX,Y,100.0,N,HBMX
 HBRD,Invesco U.S. Hybrid Bond ETF,Invesco U.S. Hybrid Bond ETF,P,HBRD,Y,100.0,N,HBRD
@@ -5122,7 +5121,6 @@ PCG$G,Pacific Gas & Electric Co. 4.80% 1st Preferred Stock,Pacific Gas & Electri
 PCG$H,Pacific Gas & Electric Co. 4.50% 1st Preferred Stock,Pacific Gas & Electric Co. 4.50% 1st Preferred Stock,A,PCGpH,N,100.0,N,PCG-H
 PCG$I,Pacific Gas & Electric Co. 4.36% 1st Preferred Stock,Pacific Gas & Electric Co. 4.36% 1st Preferred Stock,A,PCGpI,N,100.0,N,PCG-I
 PCG$X,PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock,PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock,N,PCGpX,N,100.0,N,PCG-X
-PCHI,Polen High Income ETF,Polen High Income ETF,P,PCHI,Y,100.0,N,PCHI
 PCI,PGIM Corporate Bond 5,PGIM Corporate Bond 5-10 Year ETF,Z,PCI,Y,100.0,N,PCI
 PCL,PGIM Corporate Bond 10+ Year ETF,PGIM Corporate Bond 10+ Year ETF,Z,PCL,Y,100.0,N,PCL
 PCLC,Polen 5Perspectives Large Growth ETF,Polen 5Perspectives Large Growth ETF,P,PCLC,Y,100.0,N,PCLC
@@ -6695,7 +6693,9 @@ TMLP,Tortoise MLP ETF,Tortoise MLP ETF,P,TMLP,Y,100.0,N,TMLP
 TMO,Thermo Fisher Scientific Inc Common Stock,Thermo Fisher Scientific Inc Common Stock,N,TMO,N,40.0,N,TMO
 TMP,Tompkins Financial Corporation Common Stock,Tompkins Financial Corporation Common Stock,A,TMP,N,100.0,N,TMP
 TMQ,Trilogy Metals Inc. Common Stock,Trilogy Metals Inc. Common Stock,A,TMQ,N,100.0,N,TMQ
+TMSD,Thornburg Short Municipal Income ETF,Thornburg Short Municipal Income ETF,P,TMSD,Y,100.0,N,TMSD
 TMSL,T. Rowe Price Small,T. Rowe Price Small-Mid Cap ETF,P,TMSL,Y,100.0,N,TMSL
+TMUN,Thornburg Municipal Income ETF,Thornburg Municipal Income ETF,P,TMUN,Y,100.0,N,TMUN
 TMV,Direxion Daily 20,Direxion Daily 20-Year Treasury Bear 3X,P,TMV,Y,100.0,N,TMV
 TMVE,Thrivent Mid Cap Value ETF,Thrivent Mid Cap Value ETF,P,TMVE,Y,100.0,N,TMVE
 TNA,Direxion Small Cap Bull 3X ETF,Direxion Small Cap Bull 3X ETF,P,TNA,Y,100.0,N,TNA
