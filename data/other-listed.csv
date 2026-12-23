@@ -1263,7 +1263,6 @@ CLDT,Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest,Chatham L
 CLDT$A,Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest,Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest,N,CLDTpA,N,100.0,N,CLDT-A
 CLF,Cleveland,Cleveland-Cliffs Inc. Common Stock,N,CLF,N,100.0,N,CLF
 CLH,"Clean Harbors, Inc. Common Stock","Clean Harbors, Inc. Common Stock",N,CLH,N,40.0,N,CLH
-CLIM,Climate Global ,Climate Global - Climate Resilient REIT Index ETF,P,CLIM,Y,100.0,N,CLIM
 CLIP,Global X 1,Global X 1-3 Month T-Bill ETF,P,CLIP,Y,100.0,N,CLIP
 CLM,"Cornerstone Strategic Investment Fund, Inc. Common Shares","Cornerstone Strategic Investment Fund, Inc. Common Shares",A,CLM,N,100.0,N,CLM
 CLNK,Common Shares of Beneficial Interest of Bitwise Chainlink ETF,Common Shares of Beneficial Interest of Bitwise Chainlink ETF,P,CLNK,Y,100.0,N,CLNK
@@ -1943,7 +1942,6 @@ EC,Ecopetrol S.A. American Depositary Shares,Ecopetrol S.A. American Depositary 
 ECAT,BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest,BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest,N,ECAT,N,100.0,N,ECAT
 ECC,Eagle Point Credit Company Common Share of Beneficial Interest,Eagle Point Credit Company Common Share of Beneficial Interest,N,ECC,N,100.0,N,ECC
 ECC$D,Eagle Point Credit Company 6.75% Series D Preferred Stock,Eagle Point Credit Company 6.75% Series D Preferred Stock,N,ECCpD,N,100.0,N,ECC-D
-ECCC,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,N,ECCC,N,100.0,N,ECCC
 ECCU,Eagle Point Credit Company 7.75% Notes due 2030,Eagle Point Credit Company 7.75% Notes due 2030,N,ECCU,N,100.0,N,ECCU
 ECCV,Eagle Point Credit Company 5.375% Notes due 2029,Eagle Point Credit Company 5.375% Notes due 2029,N,ECCV,N,100.0,N,ECCV
 ECF,Ellsworth Growth and Income Fund Ltd.,Ellsworth Growth and Income Fund Ltd.,A,ECF,N,100.0,N,ECF
@@ -5307,6 +5305,7 @@ PNW,Pinnacle West Capital Corporation Common Stock,Pinnacle West Capital Corpora
 POAS,Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares,Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares,A,POAS,N,100.0,N,POAS
 POCT,Innovator U.S. Equity Power Buffer ETF ,Innovator U.S. Equity Power Buffer ETF - October,Z,POCT,Y,100.0,N,POCT
 POEL,Defiance Daily Target 2X Long POET ETF,Defiance Daily Target 2X Long POET ETF,Z,POEL,Y,100.0,N,POEL
+POLS,Quantify Quiver Political Capital ETF,Quantify Quiver Political Capital ETF,P,POLS,Y,100.0,N,POLS
 POMG,PRIMECAP Odyssey Discovery ETF,PRIMECAP Odyssey Discovery ETF,P,POMG,Y,100.0,N,POMG
 POR,Portland General Electric Co Common Stock,Portland General Electric Co Common Stock,N,POR,N,100.0,N,POR
 PORT,Southport Acquisition Corp. II Class A Ordinary Shares,Southport Acquisition Corp. II Class A Ordinary Shares,N,PORT,N,100.0,N,PORT
@@ -6348,12 +6347,14 @@ SPXV,ProShares S&P 500 Ex,ProShares S&P 500 Ex-Health Care ETF,P,SPXV,Y,100.0,N,
 SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,Nuveen S&P 500 Dynamic Overwrite Fund,N,SPXX,N,100.0,N,SPXX
 SPY,State Street SPDR S&P 500 ETF Trust,State Street SPDR S&P 500 ETF Trust,P,SPY,Y,40.0,N,SPY
 SPYA,Twin Oak Endure ETF,Twin Oak Endure ETF,Z,SPYA,Y,100.0,N,SPYA
+SPYB,State Street S&P 500 Laddered 10% Buffer ETF,State Street S&P 500 Laddered 10% Buffer ETF,P,SPYB,Y,100.0,N,SPYB
 SPYC,Simplify US Equity PLUS Convexity ETF,Simplify US Equity PLUS Convexity ETF,P,SPYC,Y,100.0,N,SPYC
 SPYD,State Street SPDR Portfolio S&P 500 High Dividend ETF,State Street SPDR Portfolio S&P 500 High Dividend ETF,P,SPYD,Y,100.0,N,SPYD
 SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,State Street SPDR Portfolio S&P 500 Growth ETF,P,SPYG,Y,100.0,N,SPYG
 SPYH,NEOS S&P 500 Hedged Equity Income ETF,NEOS S&P 500 Hedged Equity Income ETF,Z,SPYH,Y,100.0,N,SPYH
 SPYI,NEOS S&P 500 High Income ETF,NEOS S&P 500 High Income ETF,Z,SPYI,Y,100.0,N,SPYI
 SPYM,State Street SPDR Portfolio S&P 500 ETF,State Street SPDR Portfolio S&P 500 ETF,P,SPYM,Y,100.0,N,SPYM
+SPYP,State Street US Equity Premium Yield ETF,State Street US Equity Premium Yield ETF,P,SPYP,Y,100.0,N,SPYP
 SPYT,Defiance S&P 500 Target Income ETF,Defiance S&P 500 Target Income ETF,P,SPYT,Y,100.0,N,SPYT
 SPYU,"MAX S&P 500 4X Leveraged ETNs due October 30, 2043","MAX S&P 500 4X Leveraged ETNs due October 30, 2043",P,SPYU,Y,100.0,N,SPYU
 SPYV,State Street SPDR Portfolio S&P 500 Value ETF,State Street SPDR Portfolio S&P 500 Value ETF,P,SPYV,Y,100.0,N,SPYV
@@ -6689,10 +6690,12 @@ TMFS,Motley Fool Small,Motley Fool Small-Cap Growth ETF,Z,TMFS,Y,100.0,N,TMFS
 TMFX,Motley Fool Next Index ETF,Motley Fool Next Index ETF,Z,TMFX,Y,100.0,N,TMFX
 TMGN,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,Z,TMGN,Y,100.0,N,TMGN
 TMH,Toyota Motor Corporation ADRhedged,Toyota Motor Corporation ADRhedged,P,TMH,Y,100.0,N,TMH
+TMKR,TIME Korea Active ETF,TIME Korea Active ETF,P,TMKR,Y,100.0,N,TMKR
 TMLP,Tortoise MLP ETF,Tortoise MLP ETF,P,TMLP,Y,100.0,N,TMLP
 TMO,Thermo Fisher Scientific Inc Common Stock,Thermo Fisher Scientific Inc Common Stock,N,TMO,N,40.0,N,TMO
 TMP,Tompkins Financial Corporation Common Stock,Tompkins Financial Corporation Common Stock,A,TMP,N,100.0,N,TMP
 TMQ,Trilogy Metals Inc. Common Stock,Trilogy Metals Inc. Common Stock,A,TMQ,N,100.0,N,TMQ
+TMQQ,TIME Nasdaq Active ETF,TIME Nasdaq Active ETF,P,TMQQ,Y,100.0,N,TMQQ
 TMSD,Thornburg Short Municipal Income ETF,Thornburg Short Municipal Income ETF,P,TMSD,Y,100.0,N,TMSD
 TMSL,T. Rowe Price Small,T. Rowe Price Small-Mid Cap ETF,P,TMSL,Y,100.0,N,TMSL
 TMUN,Thornburg Municipal Income ETF,Thornburg Municipal Income ETF,P,TMUN,Y,100.0,N,TMUN
