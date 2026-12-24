@@ -198,7 +198,7 @@ AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,AI Infrastructu
 AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one","AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share",N,AIIAr,N,100.0,N,AIIA^
 AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right","AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right",N,AIIA.U,N,100.0,N,AIIA=
 AIM,AIM ImmunoTech Inc. Common Stock,AIM ImmunoTech Inc. Common Stock,A,AIM,N,100.0,N,AIM
-AIN,Albany International Corporation Common Stock,Albany International Corporation Common Stock,N,AIN,N,100.0,N,AIN
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock","Albany Innovative Materials, Inc. Class A Common Stock",N,AIN,N,100.0,N,AIN
 AINP,Allspring Income Plus ETF,Allspring Income Plus ETF,P,AINP,Y,100.0,N,AINP
 AINT,FINQ DOLLAR NEUTRAL U.S. Large Cap AI,FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF,P,AINT,Y,100.0,N,AINT
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,N,AIO,N,100.0,N,AIO
@@ -275,13 +275,11 @@ AMH$H,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred S
 AMHI,American Beacon Aberdeen Municipal High Income ETF,American Beacon Aberdeen Municipal High Income ETF,P,AMHI,Y,100.0,N,AMHI
 AMIB,Direxion AMZN Defined Income Boost ETF,Direxion AMZN Defined Income Boost ETF,Z,AMIB,Y,100.0,N,AMIB
 AMJB,Alerian MLP Index ETN,Alerian MLP Index ETN,P,AMJB,Y,100.0,N,AMJB
-AMKL,Defiance Daily Target 2X Long AMKR ETF,Defiance Daily Target 2X Long AMKR ETF,Z,AMKL,Y,100.0,N,AMKL
 AMKX,Corgi AMKR 2x Daily ETF,Corgi AMKR 2x Daily ETF,Z,AMKX,Y,100.0,N,AMKX
 AMLP,Alerian MLP ETF,Alerian MLP ETF,P,AMLP,Y,100.0,N,AMLP
 AMMO,VistaShares Defense Supercycle ETF,VistaShares Defense Supercycle ETF,P,AMMO,Y,100.0,N,AMMO
 AMN,AMN Healthcare Services Inc,AMN Healthcare Services Inc,N,AMN,N,100.0,N,AMN
 AMP,"Ameriprise Financial, Inc. Common Stock","Ameriprise Financial, Inc. Common Stock",N,AMP,N,40.0,N,AMP
-AMPU,Defiance Daily Target 2X Long AMPX ETF,Defiance Daily Target 2X Long AMPX ETF,Z,AMPU,Y,100.0,N,AMPU
 AMPX,"Amprius Technologies, Inc. Common Stock","Amprius Technologies, Inc. Common Stock",N,AMPX,N,100.0,N,AMPX
 AMPX.W,"Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share","Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share",N,AMPX.WS,N,100.0,N,AMPX+
 AMPY,Amplify Energy Corp. Common Stock,Amplify Energy Corp. Common Stock,N,AMPY,N,100.0,N,AMPY
@@ -442,7 +440,6 @@ ASSX,T,T-REX 2X Long ASST Daily Target ETF,Z,ASSX,Y,100.0,N,ASSX
 ASTG,Leverage Shares 2X Long ASTS Daily ETF,Leverage Shares 2X Long ASTS Daily ETF,Z,ASTG,Y,100.0,N,ASTG
 ASTT,Corgi ASTS 2x Daily ETF,Corgi ASTS 2x Daily ETF,Z,ASTT,Y,100.0,N,ASTT
 ASTX,Tradr 2X Long ASTS Daily ETF,Tradr 2X Long ASTS Daily ETF,Z,ASTX,Y,100.0,N,ASTX
-ASTY,Defiance Daily Target 2X Long ASTS ETF,Defiance Daily Target 2X Long ASTS ETF,Z,ASTY,Y,100.0,N,ASTY
 ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ","ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ",N,ASX,N,100.0,N,ASX
 AT,Defiance Robotics Actuators ETF,Defiance Robotics Actuators ETF,Z,AT,Y,100.0,N,AT
 ATCL,REX Autocallable Income ETF,REX Autocallable Income ETF,P,ATCL,Y,100.0,N,ATCL
@@ -690,9 +687,8 @@ BEMB,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF,iShares J.P. Morgan
 BEMD,BNY Mellon Emerging Markets Debt ETF,BNY Mellon Emerging Markets Debt ETF,Z,BEMD,Y,100.0,N,BEMD
 BEN,"Franklin Templeton, Inc. Common Stock","Franklin Templeton, Inc. Common Stock",N,BEN,N,100.0,N,BEN
 BENJ,Horizon Landmark ETF,Horizon Landmark ETF,P,BENJ,Y,100.0,N,BENJ
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,Brookfield Renewable Partners L.P. Limited Partnership Units,N,BEP,N,100.0,N,BEP
-BEP$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17","Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",N,BEPpA,N,100.0,N,BEP-A
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,N,BEPC,N,100.0,N,BEPC
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,N,BEP,N,100.0,N,BEP
+BEPF$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17","Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",N,BEPFpA,N,100.0,N,BEPF-A
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,N,BEPH,N,100.0,N,BEPH
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,N,BEPI,N,100.0,N,BEPI
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,N,BEPJ,N,100.0,N,BEPJ
@@ -1046,7 +1042,6 @@ C$N,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Secur
 C$R,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II","Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II",N,CpR,N,100.0,N,C-R
 CAAA,First Trust AAA CMBS ETF,First Trust AAA CMBS ETF,P,CAAA,Y,100.0,N,CAAA
 CAAP,Corporacion America Airports SA Common Shares,Corporacion America Airports SA Common Shares,N,CAAP,N,100.0,N,CAAP
-CABO,"Cable One, Inc. Common Stock","Cable One, Inc. Common Stock",N,CABO,N,100.0,N,CABO
 CACI,"CACI International, Inc. Class A Common Stock","CACI International, Inc. Class A Common Stock",N,CACI,N,40.0,N,CACI
 CAF,Morgan Stanley China A Share Fund Inc. Common Stock,Morgan Stanley China A Share Fund Inc. Common Stock,N,CAF,N,100.0,N,CAF
 CAFX,Congress Intermediate Bond ETF,Congress Intermediate Bond ETF,P,CAFX,Y,100.0,N,CAFX
@@ -4159,7 +4154,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVHI,Franklin International Low Volatility High Dividend Index ETF,Franklin International Low Volatility High Dividend Index ETF,Z,LVHI,Y,100.0,N,LVHI
 LVLN,State Street SPDR S&P Leveraged Loan ETF,State Street SPDR S&P Leveraged Loan ETF,P,LVLN,Y,100.0,N,LVLN
 LVS,Las Vegas Sands Corp. Common Stock,Las Vegas Sands Corp. Common Stock,N,LVS,N,100.0,N,LVS
-LVWR,"LiveWire Group, Inc. Common Stock","LiveWire Group, Inc. Common Stock",N,LVWR,N,100.0,N,LVWR
 LW,"Lamb Weston Holdings, Inc. Common Stock ","Lamb Weston Holdings, Inc. Common Stock ",N,LW,N,100.0,N,LW
 LWLX,Tradr 2X Long LWLG Daily ETF,Tradr 2X Long LWLG Daily ETF,Z,LWLX,Y,100.0,N,LWLX
 LXU,"LSB Industries, Inc. Common Stock","LSB Industries, Inc. Common Stock",N,LXU,N,100.0,N,LXU
@@ -5009,7 +5003,6 @@ OSCV,Opus Small Cap Value ETF,Opus Small Cap Value ETF,Z,OSCV,Y,100.0,N,OSCV
 OSEA,Harbor International Compounders ETF,Harbor International Compounders ETF,P,OSEA,Y,100.0,N,OSEA
 OSG,"Octave Specialty Group, Inc. Common Stock","Octave Specialty Group, Inc. Common Stock",N,OSG,N,100.0,N,OSG
 OSK,Oshkosh Corporation (Holding Company)Common Stock,Oshkosh Corporation (Holding Company)Common Stock,N,OSK,N,100.0,N,OSK
-OSSL,Defiance Daily Target 2X Long OSS ETF,Defiance Daily Target 2X Long OSS ETF,Z,OSSL,Y,100.0,N,OSSL
 OSTX,OS Therapies Incorporated Common Stock,OS Therapies Incorporated Common Stock,A,OSTX,N,100.0,N,OSTX
 OTAI,Starlink AI Acquisition Corporation Ordinary Shares,Starlink AI Acquisition Corporation Ordinary Shares,N,OTAI,N,100.0,N,OTAI
 OTAI.R,"Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one","Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share",N,OTAIr,N,100.0,N,OTAI^
@@ -5836,6 +5829,7 @@ RWO,State Street SPDR Dow Jones Global Real Estate ETF,State Street SPDR Dow Jon
 RWR,State Street SPDR Dow Jones REIT ETF,State Street SPDR Dow Jones REIT ETF,P,RWR,Y,100.0,N,RWR
 RWT,"Redwood Trust, Inc. Common Stock","Redwood Trust, Inc. Common Stock",N,RWT,N,100.0,N,RWT
 RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed","Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",N,RWTpA,N,100.0,N,RWT-A
+RWT$B,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock","Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",N,RWTpB,N,100.0,N,RWT-B
 RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029","Redwood Trust, Inc. 9.125% Senior Notes Due 2029",N,RWTN,N,100.0,N,RWTN
 RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029","Redwood Trust, Inc. 9.00% Senior Notes Due 2029",N,RWTO,N,100.0,N,RWTO
 RWTP,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030","Redwood Trust, Inc. 9.125% Senior Notes Due 2030",N,RWTP,N,100.0,N,RWTP
@@ -7088,7 +7082,6 @@ VEGI,iShares MSCI Agriculture Producers ETF,iShares MSCI Agriculture Producers E
 VEGN,US Vegan Climate ETF,US Vegan Climate ETF,Z,VEGN,Y,100.0,N,VEGN
 VEGX,International Vegan Climate ETF,International Vegan Climate ETF,Z,VEGX,Y,100.0,N,VEGX
 VEL,"Velocity Financial, Inc. Common Stock","Velocity Financial, Inc. Common Stock",N,VEL,N,100.0,N,VEL
-VELL,Defiance Daily Target 2X Long VELO ETF,Defiance Daily Target 2X Long VELO ETF,Z,VELL,Y,100.0,N,VELL
 VEM,Virtus Emerging Markets Dividend ETF,Virtus Emerging Markets Dividend ETF,P,VEM,Y,100.0,N,VEM
 VEMB,Vanguard Emerging Markets Bond Active ETF,Vanguard Emerging Markets Bond Active ETF,Z,VEMB,Y,100.0,N,VEMB
 VEMY,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,P,VEMY,Y,100.0,N,VEMY
@@ -7394,7 +7387,6 @@ WWW,"Wolverine World Wide, Inc. Common Stock","Wolverine World Wide, Inc. Common
 WX,Corgi All World 2x Daily ETF,Corgi All World 2x Daily ETF,Z,WX,Y,100.0,N,WX
 WXET,Teucrium 2x Daily Wheat ETF,Teucrium 2x Daily Wheat ETF,P,WXET,Y,100.0,N,WXET
 WY,Weyerhaeuser Company Common Stock,Weyerhaeuser Company Common Stock,N,WY,N,100.0,N,WY
-WYFL,Defiance Daily Target 2X Long WYFI ETF,Defiance Daily Target 2X Long WYFI ETF,Z,WYFL,Y,100.0,N,WYFL
 WYY,WidePoint Corporation Common Stock,WidePoint Corporation Common Stock,A,WYY,N,100.0,N,WYY
 XA,Corgi AI Cybersecurity ETF,Corgi AI Cybersecurity ETF,Z,XA,Y,100.0,N,XA
 XAGG,Eaton Vance Income Opportunities ETF,Eaton Vance Income Opportunities ETF,P,XAGG,Y,100.0,N,XAGG

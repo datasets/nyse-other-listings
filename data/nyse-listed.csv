@@ -90,7 +90,7 @@ AII,"American Integrity Insurance Group, Inc. Common Stock"
 AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares
 AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one"
 AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right"
-AIN,Albany International Corporation Common Stock
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock"
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest
 AIR,AAR Corp. Common Stock
 AIT,"Applied Industrial Technologies, Inc. Common Stock"
@@ -313,9 +313,8 @@ BEBE.U,"TGE Value Creative Solutions Corp Units, each consisting of one Class A 
 BEBE.W,"TGE Value Creative Solutions Corp Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares)
 BEN,"Franklin Templeton, Inc. Common Stock"
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units
-BEP$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17"
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares
+BEPF$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17"
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes
@@ -475,7 +474,6 @@ C,"Citigroup, Inc. Common Stock"
 C$N,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Securities (TruPS)
 C$R,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II"
 CAAP,Corporacion America Airports SA Common Shares
-CABO,"Cable One, Inc. Common Stock"
 CACI,"CACI International, Inc. Class A Common Stock"
 CAF,Morgan Stanley China A Share Fund Inc. Common Stock
 CAG,"ConAgra Brands, Inc. Common Stock"
@@ -1524,7 +1522,6 @@ LUCK,Lucky Strike Entertainment Corporation Class A Common Stock
 LUV,Southwest Airlines Company Common Stock
 LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share"
 LVS,Las Vegas Sands Corp. Common Stock
-LVWR,"LiveWire Group, Inc. Common Stock"
 LW,"Lamb Weston Holdings, Inc. Common Stock "
 LXU,"LSB Industries, Inc. Common Stock"
 LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)
@@ -2217,6 +2214,7 @@ RVT,Royce Small
 RVTY,"Revvity, Inc. Common Stock"
 RWT,"Redwood Trust, Inc. Common Stock"
 RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed"
+RWT$B,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock"
 RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029"
 RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029"
 RWTP,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030"
