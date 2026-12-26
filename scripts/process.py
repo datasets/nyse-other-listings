@@ -8,7 +8,7 @@
         (nasdaq full, nasdaq just symbol/names, all other, nyse only)
     - Creates datapackage.json file w/ schema
 
-    Data Source: ftp://ftp.nasdaqtrader.com/symboldirectory/
+    Data Source: https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt
     Data Documentation: http://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs
 
     Author: Joe Hand
@@ -21,11 +21,11 @@ PACKAGE_NAME = 'nyse-other-listings'
 PACKAGE_TITLE = 'NYSE and other U.S. stock listings'
 # The lead sentence is computed from the data on every run (see _description).
 PACKAGE_DESCRIPTION_TAIL = (
-    'Ticker symbols and names for NYSE, NYSE American, NYSE Arca and Cboe listings, '
+    'Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, '
     'updated daily from Nasdaq\'s symbol directory.'
 )
 
-EXCHANGE_NAMES = {'N': 'NYSE', 'P': 'NYSE Arca', 'Z': 'Cboe BZX', 'A': 'NYSE American'}
+EXCHANGE_NAMES = {'N': 'NYSE', 'P': 'NYSE Arca', 'Z': 'Cboe BZX', 'A': 'NYSE American', 'F': 'Texas Stock Exchange'}
 
 VIEWS = [
     {
@@ -39,7 +39,7 @@ VIEWS = [
             'width': 'container',
             'height': 220,
             'transform': [
-                {'calculate': "{'N':'NYSE','P':'NYSE Arca','Z':'Cboe BZX','A':'NYSE American'}[datum.Exchange] || 'Other'",
+                {'calculate': "{'N':'NYSE','P':'NYSE Arca','Z':'Cboe BZX','A':'NYSE American','F':'Texas Stock Exchange'}[datum.Exchange] || 'Other'",
                  'as': 'Exchange name'},
                 {'calculate': "(datum.ETF === true || datum.ETF === 'Y') ? 'ETFs' : 'Shares and other securities'",
                  'as': 'Type'},
@@ -87,16 +87,16 @@ RESOURCE_DESCRIPTIONS = {
     ),
     'other-listed': (
         'All securities listed on exchanges other than NASDAQ: NYSE (N), NYSE American (A), '
-        'NYSE Arca (P), and CBOE/BATS (Z). Test issues are excluded. Company Name is derived '
-        'from Security Name by taking the text before the first hyphen.'
+        'NYSE Arca (P), Cboe BZX (Z) and Texas Stock Exchange (F). Test issues are excluded. Company Name is derived '
+        'from Security Name by taking the text before the first " - ".'
     ),
 }
 
 FIELD_DESCRIPTIONS = {
     'ACT Symbol': 'Ticker symbol used in the Automated Confirmation of Transactions (ACT) system.',
-    'Company Name': 'Company name parsed from Security Name by taking the text before the first hyphen.',
+    'Company Name': 'Company name parsed from Security Name by taking the text before the first " - ".',
     'Security Name': 'Full security name as published in the NASDAQ symbol directory.',
-    'Exchange': 'Exchange where the security is listed: N=NYSE, A=NYSE American, P=NYSE Arca, Z=CBOE/BATS.',
+    'Exchange': 'Exchange where the security is listed: N=NYSE, A=NYSE American, P=NYSE Arca, Z=Cboe BZX, F=Texas Stock Exchange.',
     'CQS Symbol': 'Consolidated Quotation System (CQS) symbol used for trade reporting.',
     'ETF': 'Indicates whether the security is an Exchange-Traded Fund (Y=yes, N=no).',
     'Round Lot Size': 'Standard trading unit (round lot) size in number of shares.',
@@ -108,13 +108,14 @@ FIELD_DESCRIPTIONS = {
 BOOLEAN_FIELDS = {'ETF', 'Test Issue'}
 
 # NYSE and other exchanges
-other_listings = 'ftp://ftp.nasdaqtrader.com/symboldirectory/otherlisted.txt'
+other_listings = 'https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt'
 
 
 def process():
     try:
         # Load the data from the provided FTP link
-        other = pd.read_csv(other_listings, sep='|')
+        other = pd.read_csv(other_listings, sep='|', keep_default_na=False,
+                            storage_options={'User-Agent': 'DataHub (datahub.io)'})
 
         other = _clean_data(other)
 
@@ -136,16 +137,18 @@ def process():
 
     except Exception as e:
         print(f"Error processing data: {e}")
+        raise
 
 
 def _clean_data(df):
     df = df.copy()
 
     # Remove test listings
-    df = df[df['Test Issue'] == 'N']
+    df = df[df['Test Issue'] == 'N'].copy()
+    df['Round Lot Size'] = df['Round Lot Size'].astype(int)
 
     # Create New Column with Just Company Name
-    df['Company Name'] = df['Security Name'].apply(lambda x: x.split('-')[0])
+    df['Company Name'] = df['Security Name'].apply(lambda x: x.split(' - ')[0].strip())
 
     # Move 'Company Name' to 2nd Column
     cols = list(df.columns)

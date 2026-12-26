@@ -1,5 +1,5 @@
 {
-    "description": "About 7,700 securities are listed on U.S. exchanges other than Nasdaq, and 60% are exchange-traded funds. The New York Stock Exchange itself lists about 2,800, only 72 of them ETFs. Ticker symbols and names for NYSE, NYSE American, NYSE Arca and Cboe listings, updated daily from Nasdaq's symbol directory.",
+    "description": "About 7,700 securities are listed on U.S. exchanges other than Nasdaq, and 60% are exchange-traded funds. The New York Stock Exchange itself lists about 2,800, only 72 of them ETFs. Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, updated daily from Nasdaq's symbol directory.",
     "licenses": [
         {
             "name": "ODC-PDDL-1.0",
@@ -23,7 +23,7 @@
                         "type": "string"
                     },
                     {
-                        "description": "Company name parsed from Security Name by taking the text before the first hyphen.",
+                        "description": "Company name parsed from Security Name by taking the text before the first \" - \".",
                         "name": "Company Name",
                         "type": "string"
                     }
@@ -31,7 +31,7 @@
             }
         },
         {
-            "description": "All securities listed on exchanges other than NASDAQ: NYSE (N), NYSE American (A), NYSE Arca (P), and CBOE/BATS (Z). Test issues are excluded. Company Name is derived from Security Name by taking the text before the first hyphen.",
+            "description": "All securities listed on exchanges other than NASDAQ: NYSE (N), NYSE American (A), NYSE Arca (P), Cboe BZX (Z) and Texas Stock Exchange (F). Test issues are excluded. Company Name is derived from Security Name by taking the text before the first \" - \".",
             "format": "csv",
             "mediatype": "text/csv",
             "name": "other-listed",
@@ -44,7 +44,7 @@
                         "type": "string"
                     },
                     {
-                        "description": "Company name parsed from Security Name by taking the text before the first hyphen.",
+                        "description": "Company name parsed from Security Name by taking the text before the first \" - \".",
                         "name": "Company Name",
                         "type": "string"
                     },
@@ -54,7 +54,7 @@
                         "type": "string"
                     },
                     {
-                        "description": "Exchange where the security is listed: N=NYSE, A=NYSE American, P=NYSE Arca, Z=CBOE/BATS.",
+                        "description": "Exchange where the security is listed: N=NYSE, A=NYSE American, P=NYSE Arca, Z=Cboe BZX, F=Texas Stock Exchange.",
                         "name": "Exchange",
                         "type": "string"
                     },
@@ -176,7 +176,7 @@
                 "transform": [
                     {
                         "as": "Exchange name",
-                        "calculate": "{'N':'NYSE','P':'NYSE Arca','Z':'Cboe BZX','A':'NYSE American'}[datum.Exchange] || 'Other'"
+                        "calculate": "{'N':'NYSE','P':'NYSE Arca','Z':'Cboe BZX','A':'NYSE American','F':'Texas Stock Exchange'}[datum.Exchange] || 'Other'"
                     },
                     {
                         "as": "Type",

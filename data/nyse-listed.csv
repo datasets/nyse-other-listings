@@ -1,8 +1,8 @@
 ACT Symbol,Company Name
 A,"Agilent Technologies, Inc. Common Stock"
-AA,Alcoa Corporation Common Stock 
+AA,Alcoa Corporation Common Stock
 AAC,Ares Acquisition Corporation III Class A Ordinary Shares
-AAC.U,"Ares Acquisition Corporation III Units, each consisting of one Class A ordinary share and one"
+AAC.U,"Ares Acquisition Corporation III Units, each consisting of one Class A ordinary share and one-tenth of one redeemable warrant"
 AAC.W,"Ares Acquisition Corporation III Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 AADX,"Applied Aerospace & Defense, Inc. Common Stock"
 AAMI,Acadian Asset Management Inc. Common Stock
@@ -18,12 +18,12 @@ ABM,ABM Industries Incorporated Common Stock
 ABR,Arbor Realty Trust Common Stock
 ABR$D,"Arbor Realty Trust 6.375% Series D Cumulative Redeemable Preferred Stock, Liquidation Preference $25.00 per Share"
 ABR$E,Arbor Realty Trust 6.25% Series E Cumulative Redeemable Preferred Stock
-ABR$F,Arbor Realty Trust 6.25% Series F Fixed
+ABR$F,"Arbor Realty Trust 6.25% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, Liquidation Preference $25.00 per share"
 ABT,Abbott Laboratories Common Stock
 ABX,"Abacus Global Management, Inc. Class A Common Stock"
 ABXL,"Abacus Global Management, Inc. 9.875% Fixed Rate Senior Notes due 2028"
 ACCO,Acco Brands Corporation Common Stock
-ACEL,"Accel Entertainment, Inc. "
+ACEL,"Accel Entertainment, Inc."
 ACHR,Archer Aviation Inc. Class A Common Stock
 ACI,"Albertsons Companies, Inc. Class A Common Stock"
 ACLO,TCW AAA CLO ETF
@@ -32,7 +32,7 @@ ACN,Accenture plc Class A Ordinary Shares (Ireland)
 ACP,abrdn Income Credit Strategies Fund Common Shares
 ACP$A,abrdn Income Credit Strategies Fund 5.250% Series A Perpetual Preferred Stock
 ACR,ACRES Commercial Realty Corp. Common Stock
-ACR$C,ACRES Commercial Realty Corp. 8.625% Fixed
+ACR$C,ACRES Commercial Realty Corp. 8.625% Fixed-to-Floating Series C Cumulative Redeemable Preferred Stock
 ACR$D,ACRES Commercial Realty Corp. 7.875% Series D Cumulative Redeemable Preferred Stock
 ACRE,Ares Commercial Real Estate Corporation Common Stock
 ACV,Virtus Diversified Income & Convertible Fund Common Shares of Beneficial Interest
@@ -41,8 +41,8 @@ ADC,Agree Realty Corporation Common Stock
 ADC$A,"Agree Realty Corporation Depositary Shares, each representing 1/1,000th of a 4.250% Series A Cumulative Redeemable Preferred Stock"
 ADCT,ADC Therapeutics SA Common Shares
 ADIG,ADI Global Distribution Inc. Common Stock
-ADM,Archer
-ADNT,Adient plc Ordinary Shares 
+ADM,Archer-Daniels-Midland Company Common Stock
+ADNT,Adient plc Ordinary Shares
 ADT,ADT Inc. Common Stock
 ADX,Adams Diversified Equity Fund Inc.
 AEE,Ameren Corporation Common Stock
@@ -68,19 +68,19 @@ AGD,abrdn Global Dynamic Dividend Fund Common Shares of Beneficial Interest
 AGI,Alamos Gold Inc. Class A Common Shares
 AGL,"agilon health, inc. Common Stock"
 AGM,Federal Agricultural Mortgage Corporation Common Stock
-AGM$D,Federal Agricultural Mortgage Corporation 5.700% Non
-AGM$E,Federal Agricultural Mortgage Corporation 5.750% Non
-AGM$F,Federal Agricultural Mortgage Corporation 5.250% Non
-AGM$G,Federal Agricultural Mortgage Corporation 4.875% Non
-AGM$H,Federal Agricultural Mortgage Corporation 6.500% Non
-AGM$I,Federal Agricultural Mortgage Corporation 6.875% Non
+AGM$D,"Federal Agricultural Mortgage Corporation 5.700% Non-Cumulative Preferred Stock, Series D"
+AGM$E,"Federal Agricultural Mortgage Corporation 5.750% Non-Cumulative Preferred Stock, Series E"
+AGM$F,"Federal Agricultural Mortgage Corporation 5.250% Non-Cumulative Preferred Stock, Series F"
+AGM$G,"Federal Agricultural Mortgage Corporation 4.875% Non-Cumulative Preferred Stock, Series G"
+AGM$H,"Federal Agricultural Mortgage Corporation 6.500% Non-Cumulative Preferred Stock, Series H"
+AGM$I,"Federal Agricultural Mortgage Corporation 6.875% Non-Cumulative Preferred Stock, Series I"
 AGM.A,Federal Agricultural Mortgage Corporation Common Stock
 AGO,Assured Guaranty Ltd. Common Stock
 AGRO,Adecoagro S.A. Common Shares
 AGX,"Argan, Inc. Common Stock"
-AHL$D,Aspen Insurance Holdings Limited 5.625% Perpetual Non
-AHL$E,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1000th interest in a share of 5.625% Perpetual Non"
-AHL$F,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1,000th Interest in a 7.00% Perpetual Non"
+AHL$D,Aspen Insurance Holdings Limited 5.625% Perpetual Non-Cumulative Preference Shares
+AHL$E,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1000th interest in a share of 5.625% Perpetual Non-Cumulative Preference Shares"
+AHL$F,"Aspen Insurance Holdings Limited Depositary Shares, each representing a 1/1,000th Interest in a 7.00% Perpetual Non-Cumulative Preference Share"
 AHR,"American Healthcare REIT, Inc. Common Stock"
 AHRT,"AH Realty Trust, Inc. Common Stock"
 AHRT$A,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock"
@@ -88,7 +88,7 @@ AI,"C3.ai, Inc. Class A Common Stock"
 AIG,"American International Group, Inc. New Common Stock"
 AII,"American Integrity Insurance Group, Inc. Common Stock"
 AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares
-AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one"
+AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share"
 AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right"
 AIN,"Albany Innovative Materials, Inc. Class A Common Stock"
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest
@@ -111,7 +111,7 @@ ALH,Alliance Laundry Holdings Inc. Common Stock
 ALIT,"Alight, Inc. Class A Common Stock"
 ALK,"Alaska Air Group, Inc. Common Stock"
 ALL,Allstate Corporation (The) Common Stock
-ALL$B,Allstate Corporation (The) 5.100% Fixed
+ALL$B,Allstate Corporation (The) 5.100% Fixed-to-Floating Rate Subordinated Debentures due 2053
 ALL$H,"Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series H"
 ALL$I,"Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series I"
 ALL$J,"Allstate Corporation (The) Depositary Shares each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series J"
@@ -121,7 +121,7 @@ ALSN,"Allison Transmission Holdings, Inc. Common Stock"
 ALTG,Alta Equipment Group Inc. Class A Common Stock
 ALTG$A,Alta Equipment Group Inc. Depositary Shares (each representing 1/1000th in a share of 10% Series A Cumulative Perpetual Preferred Stock)
 ALUB,Alussa Energy Acquisition Corp. II Class A Ordinary Shares
-ALUB.U,"Alussa Energy Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+ALUB.U,"Alussa Energy Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
 ALUB.W,"Alussa Energy Acquisition Corp. II Redeemable Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 ALV,"Autoliv, Inc. Common Stock"
 ALX,"Alexander's, Inc. Common Stock"
@@ -153,7 +153,7 @@ AN,"AutoNation, Inc. Common Stock"
 ANDG,Andersen Group Inc. Class A Common Stock
 ANET,"Arista Networks, Inc. Common Stock"
 ANF,Abercrombie & Fitch Company Common Stock
-ANG$D,"American National Group Inc. Depositary Shares, each representing a 1/1000th interest in a share of 7.375% Fixed"
+ANG$D,"American National Group Inc. Depositary Shares, each representing a 1/1000th interest in a share of 7.375% Fixed-Rate Non-Cumulative Preferred Stock, Series D"
 ANGX,"Angel Studios, Inc. Class A Common Stock"
 ANRO,"Alto Neuroscience, Inc. Common Stock"
 ANVS,"Annovis Bio, Inc. Common Stock"
@@ -164,17 +164,17 @@ AOMR,"Angel Oak Mortgage REIT, Inc. Common Stock"
 AON,Aon plc Class A Ordinary Shares (Ireland)
 AORT,"Artivion, Inc. Common Stock"
 AOS,A.O. Smith Corporation Common Stock
-AP,Ampco
+AP,Ampco-Pittsburgh Corporation Common Stock
 APAM,Artisan Partners Asset Management Inc. Class A Common Stock
 APD,"Air Products and Chemicals, Inc. Common Stock"
 APG,APi Group Corporation Common Stock
 APH,Amphenol Corporation Common Stock
 APLE,"Apple Hospitality REIT, Inc. Common Shares"
 APO,"Apollo Global Management, Inc. (New) Common Stock"
-APOS,"Apollo Global Management, Inc. 7.625% Fixed"
+APOS,"Apollo Global Management, Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053"
 APTV,Aptiv PLC Ordinary Shares
 AQN,Algonquin Power & Utilities Corp. Common Shares
-AQNB,Algonquin Power & Utilities Corp. 6.20% Fixed
+AQNB,"Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1, 2079"
 AR,Antero Resources Corporation Common Stock
 ARCO,Arcos Dorados Holdings Inc. Class A Shares
 ARDC,"Ares Dynamic Credit Allocation Fund, Inc. Common Shares"
@@ -194,27 +194,27 @@ ARX,Accelerant Holdings Class A Common Shares
 AS,"Amer Sports, Inc. Ordinary Shares"
 ASA,ASA  Gold and Precious Metals Limited
 ASAN,"Asana, Inc. Class A Common Stock"
-ASB,Associated Banc
-ASB$E,Associated Banc
-ASB$F,Associated Banc
-ASBA,Associated Banc
+ASB,Associated Banc-Corp Common Stock
+ASB$E,"Associated Banc-Corp Depositary Shares, each representing a 1/40th interest in a share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series E"
+ASB$F,"Associated Banc-Corp Depositary Shares, each representing a 1/40th interest in a share of Associated Banc-Corp 5.625% Non-Cumulative Perpetual Preferred Stock, Series F"
+ASBA,Associated Banc-Corp 6.625% Fixed-Rate Reset Subordinated Notes due 2033
 ASBH,"American Savings Bank, N.A. Common Stock"
 ASC,Ardmore Shipping Corporation Common Stock
-ASG,Liberty All
+ASG,"Liberty All-Star Growth Fund, Inc."
 ASGI,abrdn Global Infrastructure Income Fund Common Shares of Beneficial Interest
 ASH,Ashland Inc. Common Stock
 ASIC,Ategrity Specialty Insurance Company Holdings Common Stock
-ASIX,AdvanSix Inc. Common Stock 
+ASIX,AdvanSix Inc. Common Stock
 ASPN,"Aspen Aerogels, Inc. Common Stock"
 ASR,"Grupo Aeroportuario del Sureste, S.A. de C.V. Common Stock"
-ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) "
+ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares)"
 ATEN,"A10 Networks, Inc. Common Stock"
-ATH$A,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 6.35% Fixed"
-ATH$B,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 5.625% Fixed Rate Perpetual Non"
-ATH$D,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 4.875% Fixed"
-ATH$E,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 7.750% Fixed"
+ATH$A,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 6.35% Fixed-to-Floating Rate Perpetual Non-Cumulative Preference Share, Series A"
+ATH$B,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 5.625% Fixed Rate Perpetual Non- Cumulative Preference Share, Series B, par value $1.00 per share"
+ATH$D,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 4.875% Fixed-Rate Perpetual Non-Cumulative Preference Share, Series D"
+ATH$E,"Athene Holding Ltd. Depositary Shares, Each Representing a 1/1,000th Interest in a 7.750% Fixed-Rate Reset Perpetual Non-Cumulative Preference Share, Series E"
 ATHM,"Autohome Inc. American Depositary Shares, each representing four class A ordinary shares."
-ATHS,Athene Holding Ltd. 7.250% Fixed
+ATHS,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures due 2064
 ATI,ATI Inc. Common Stock
 ATMU,Atmus Filtration Technologies Inc. Common Stock
 ATO,Atmos Energy Corporation Common Stock
@@ -222,7 +222,7 @@ ATR,"AptarGroup, Inc. Common Stock"
 ATS,ATS Corporation Common Shares
 AU,AngloGold Ashanti PLC Ordinary Shares
 AUB,Atlantic Union Bankshares Corporation Common Stock
-AUB$A,Atlantic Union Bankshares Corporation Depositary Shares each representing a 1/400th ownership interest in a share of 6.875% Perpetual Non
+AUB$A,"Atlantic Union Bankshares Corporation Depositary Shares each representing a 1/400th ownership interest in a share of 6.875% Perpetual Non-Cumulative Preferred Stock, Series A"
 AUNA,Auna SA Class A Ordinary Shares
 AVA,Avista Corporation Common Stock
 AVAL,Grupo Aval Acciones y Valores S.A. ADR (Each representing 20 preferred shares)
@@ -254,23 +254,23 @@ BA,Boeing Company (The) Common Stock
 BA$A,"Boeing Company (The) Depositary Shares, each representing a 1/20th interest in a share of 6.00% Series A Mandatory Convertible Preferred Stock, par value $1.00"
 BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share
 BAC,Bank of America Corporation Common Stock
-BAC$B,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 6.000% Non"
+BAC$B,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series GG"
 BAC$E,Bank of America Corporation Depositary Sh repstg 1/1000th Perp Pfd Ser E
-BAC$K,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.875% Non"
+BAC$K,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.875% Non- Cumulative Preferred Stock, Series HH"
 BAC$L,Bank of America Corporation Non Cumulative Perpetual Conv Pfd Ser L
-BAC$M,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.375% Non"
-BAC$N,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 5.000% Non"
-BAC$O,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.375% Non"
-BAC$P,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 4.125% Non"
-BAC$Q,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.250% Non"
-BAC$S,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.750% Non"
+BAC$M,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series KK"
+BAC$N,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 5.000% Non-Cumulative Preferred Stock, Series LL"
+BAC$O,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.375% Non-Cumulative Preferred Stock, Series NN"
+BAC$P,"Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 4.125% Non-Cumulative Preferred Stock, Series PP"
+BAC$Q,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.250% Non-Cumulative Preferred Stock, Series QQ"
+BAC$S,"Bank of America Corporation Depositary shares, each representing 1/1,000th interest in a share of 4.750% Non-Cumulative Preferred Stock, Series SS"
 BAH,Booz Allen Hamilton Holding Corporation Common Stock
 BAK,Braskem SA ADR
 BALL,Ball Corporation Common Stock
 BALY,Bally's Corporation Common Stock
 BAM,Brookfield Asset Management Inc Class A Limited Voting Shares
 BANC,"Banc of California, Inc. Common Stock"
-BANC$F,"Banc of California, Inc. Depositary Shares, each representing a 1/40th interest in a share of 7.75% non"
+BANC$F,"Banc of California, Inc. Depositary Shares, each representing a 1/40th interest in a share of 7.75% non-cumulative perpetual preferred stock, Series F"
 BAP,Credicorp Ltd. Common Stock
 BARK,"BARK, Inc. Class A Common Stock"
 BAX,Baxter International Inc. Common Stock
@@ -284,7 +284,7 @@ BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest
 BBT,Beacon Financial Corporation Common stock
 BBUC,Brookfield Business Corporation Class A Subordinate Voting Shares
 BBVA,Banco Bilbao Vizcaya Argentaria S.A. Common Stock
-BBW,Build
+BBW,"Build-A-Bear Workshop, Inc. Common Stock"
 BBWI,"Bath & Body Works, Inc."
 BBY,"Best Buy Co., Inc. Common Stock"
 BC,Brunswick Corporation Common Stock
@@ -300,7 +300,7 @@ BCS,Barclays PLC Common Stock
 BCSF,"Bain Capital Specialty Finance, Inc. Common Stock"
 BCSM,Baron SMID Cap ETF
 BCSS,Bain Capital GSS Investment Corp. Class A Ordinary Shares
-BCSS.U,"Bain Capital GSS Investment Corp. Units, each consisting of one Class A Ordinary Share and one"
+BCSS.U,"Bain Capital GSS Investment Corp. Units, each consisting of one Class A Ordinary Share and one-fifth of one redeemable warrant"
 BCSS.W,"Bain Capital GSS Investment Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 BCX,BlackRock Resources Common Shares of Beneficial Interest
 BDC,Belden Inc Common Stock
@@ -309,7 +309,7 @@ BDN,Brandywine Realty Trust Common Stock
 BDX,"Becton, Dickinson and Company Common Stock"
 BE,Bloom Energy Corporation Class A Common Stock
 BEBE,TGE Value Creative Solutions Corp Class A Ordinary Shares
-BEBE.U,"TGE Value Creative Solutions Corp Units, each consisting of one Class A ordinary share and one"
+BEBE.U,"TGE Value Creative Solutions Corp Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 BEBE.W,"TGE Value Creative Solutions Corp Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares)
 BEN,"Franklin Templeton, Inc. Common Stock"
@@ -323,9 +323,9 @@ BF.A,Brown Forman Inc Class A Common Stock
 BF.B,Brown Forman Inc Class B Common Stock
 BFAM,Bright Horizons Family Solutions Inc. Common Stock
 BFH,"Bread Financial Holdings, Inc. Common Stock"
-BFH$A,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.625% Non"
-BFH$B,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.875% Fixed Rate Reset Non"
-BFH$C,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of its 9.375% Fixed Rate Reset Non"
+BFH$A,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.625% Non-Cumulative Perpetual Preferred Stock, Series A"
+BFH$B,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of 8.875% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
+BFH$C,"Bread Financial Holdings, Inc. Depositary Shares, each representing a 1/40th interest in a share of its 9.375% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series C"
 BFLY,"Butterfly Network, Inc. Class A Common Stock"
 BFS,"Saul Centers, Inc. Common Stock"
 BFS$D,"Saul Centers, Inc. Depositary Shares, each representing 1/100th of a share of 6.125% Series D Cumulative Redeemable Preferred Stock"
@@ -350,13 +350,13 @@ BHR,Braemar Hotels & Resorts Inc. Common Stock
 BHR$B,"Braemar Hotels & Resorts Inc. 5.50% Series B Cumulative Convertible Preferred Stock, par value $0.01 per share"
 BHR$D,"Braemar Hotels & Resorts Inc. 8.25% Series D Cumulative Preferred Stock,  par value $0.01 per share"
 BHV,BlackRock Virginia Municipal Bond Trust
-BHVN,Biohaven Ltd. Common Shares 
+BHVN,Biohaven Ltd. Common Shares
 BIII,Black Spade Acquisition III Co Class A Ordinary Shares
-BIII.U,"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one"
+BIII.U,"Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
 BIII.W,"Black Spade Acquisition III Co Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 BILL,"BILL Holdings, Inc. Common Stock"
-BIO,Bio
-BIO.B,Bio
+BIO,"Bio-Rad Laboratories, Inc. Class A Common Stock"
+BIO.B,"Bio-Rad Laboratories, Inc. Class B  Common Stock"
 BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares
 BIPF$A,"Brookfield Infrastructure Partners LP 5.125% Class A Preferred Limited Partnership Units, Series 13"
 BIPF$B,"Brookfield Infrastructure Partners LP 5.000% Class A Preferred Limited Partnership Units, Series 14"
@@ -364,7 +364,7 @@ BIPH,Brookfield Infrastructure Corporation 5.000% Subordinated Notes due 2081
 BIPI,BIP Bermuda Holdings I Limited 5.125% Perpetual Subordinated Notes
 BIPJ,Brookfield Infrastructure Corporation 7.250% Subordinated Notes due 2084
 BIRK,Birkenstock Holding plc Ordinary Shares
-BIT,BlackRock Multi
+BIT,BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest
 BJ,"BJ's Wholesale Club Holdings, Inc. Common Stock"
 BKD,Brookdale Senior Living Inc. Common Stock
 BKE,"Buckle, Inc. (The) Common Stock"
@@ -384,15 +384,15 @@ BMA,Banco Macro S.A.  ADR (representing Ten Class B Common Shares)
 BME,Blackrock Health Sciences Trust
 BMEZ,BlackRock Health Sciences Term Trust Common Shares of Beneficial Interest
 BMI,"Badger Meter, Inc. Common Stock"
-BML$G,Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a share of Floating Rate Non
-BML$H,Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a Share of Floating Rate Non
-BML$J,Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a Share of Floating Rate Non
-BML$L,Bank of America Corporation Depositary Shares (Each representing a 1/1200th Interest in a Share of Floating Rate Non
+BML$G,"Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a share of Floating Rate Non-Cumulative Preferred Stock , Series 1)"
+BML$H,"Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a Share of Floating Rate Non-Cumulative Preferred Stock, Series 2)"
+BML$J,"Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a Share of Floating Rate Non-Cumulative Preferred Stock, Series 4)"
+BML$L,"Bank of America Corporation Depositary Shares (Each representing a 1/1200th Interest in a Share of Floating Rate Non-Cumulative Preferred Stock, Series 5)"
 BMN,BlackRock 2037 Municipal Target Term Trust Common Shares of Beneficial Interest
 BMNP,"BitMine Immersion Technologies, Inc. 9.5% Series A Perpetual Preferred Stock"
 BMNR,"BitMine Immersion Technologies, Inc. Common Stock"
 BMO,Bank Of Montreal Common Stock
-BMY,Bristol
+BMY,Bristol-Myers Squibb Company Common Stock
 BN,Brookfield Corporation Ltd. Class A Limited Voting Shares
 BNED,"Barnes & Noble Education, Inc Common Stock"
 BNH,"Brookfield Finance Inc. 4.625% Subordinated Notes due October 16, 2080"
@@ -405,16 +405,16 @@ BOBS,"Bob's Discount Furniture, Inc. Common Stock"
 BOC,Boston Omaha Corporation Class A Common Stock
 BOE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interest
 BOH,Bank of Hawaii Corporation Common Stock
-BOH$A,Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 4.375% Fixed Rate Non
-BOH$B,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non"
-BOND,PIMCO Active Bond Exchange
+BOH$A,"Bank of Hawaii Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of 4.375% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+BOH$B,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.000% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series B"
+BOND,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund
 BOOT,"Boot Barn Holdings, Inc. Common Stock"
 BORR,Borr Drilling Limited Common Shares
 BOX,"Box, Inc. Class A Common Stock"
 BP,BP p.l.c. Common Stock
 BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest
 BR,"Broadridge Financial Solutions, Inc. Common Stock"
-BRBR,"BellRing Brands, Inc. Common Stock "
+BRBR,"BellRing Brands, Inc. Common Stock"
 BRC,Brady Corporation Common Stock
 BRCC,BRC Inc. Class A Common Stock
 BRCE,MFS Blended Research Core Equity ETF
@@ -425,12 +425,12 @@ BRK.B,Berkshire Hathaway Inc. New Common Stock
 BRO,"Brown & Brown, Inc. Common Stock"
 BROL,Baron Risk Optimized Large Cap ETF
 BROS,Dutch Bros Inc. Class A Common Stock
-BRSL,Brightstar Lottery PLC 
+BRSL,Brightstar Lottery PLC
 BRSP,"BrightSpire Capital, Inc. Class A Common Stock"
 BRT,BRT Apartments Corp. (MD) Common Stock
 BRW,Saba Capital Income & Opportunities Fund SBI
 BRX,Brixmor Property Group Inc. Common Stock
-BSAC,Banco Santander 
+BSAC,Banco Santander
 BSBR,"Banco Santander Brasil SA American Depositary Shares, each representing one unit"
 BSL,Blackstone Senior Floating Rate 2027 Term Fund Common Shares of Beneficial Interest
 BSM,"Black Stone Minerals, L.P. Common units representing limited partner interests"
@@ -443,10 +443,10 @@ BTGO,"BitGo Holdings, Inc. Class A Common Stock"
 BTI,"British American Tobacco  Industries, p.l.c. Common Stock ADR"
 BTO,John Hancock Financial Opportunities Fund Common Stock
 BTT,BlackRock Municipal 2030 Target Term Trust
-BTU,Peabody Energy Corporation Common Stock 
+BTU,Peabody Energy Corporation Common Stock
 BTX,BlackRock Technology and Private Equity Term Trust Common Shares of Beneficial Interest
 BTZ,BlackRock Credit Allocation Income Trust
-BUD,Anheuser
+BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium)
 BUI,"BlackRock Utility, Infrastructure & Power Opportunities Trust"
 BUR,Burford Capital Limited Ordinary Shares
 BURL,"Burlington Stores, Inc. Common Stock"
@@ -457,7 +457,7 @@ BW$A,"Babcock & Wilcox Enterprises, Inc. 7.75% Series A Cumulative Perpetual Pre
 BWA,BorgWarner Inc. Common Stock
 BWG,BrandywineGLOBAL Global Income Opportunities Fund Inc.
 BWIV,Blue Water Acquisition Corp. IV Class A Ordinary Shares
-BWIV.U,"Blue Water Acquisition Corp. IV Units, each consisting of one Class A ordinary share and one"
+BWIV.U,"Blue Water Acquisition Corp. IV Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 BWIV.W,Blue Water Acquisition Corp. IV Warrants entitling the holder to purchase one Class A ordinary share at a price of $11.50 per share
 BWLP,BW LPG Limited Common Shares
 BWMX,"Betterware de Mexico, S.A.P.I. de C.V. Ordinary Shares"
@@ -483,8 +483,8 @@ CALX,"Calix, Inc Common Stock"
 CALY,Callaway Golf Company Common Stock
 CANG,Cango Inc. Class A Ordinary Shares
 CAPL,CrossAmerica Partners LP Common Units representing limited partner interests
-CARR,Carrier Global Corporation Common Stock 
-CARS,Cars.com Inc. Common Stock 
+CARR,Carrier Global Corporation Common Stock
+CARS,Cars.com Inc. Common Stock
 CAT,"Caterpillar, Inc. Common Stock"
 CATO,Cato Corporation (The) Class A Common Stock
 CAVA,"CAVA Group, Inc. Common Stock"
@@ -514,13 +514,13 @@ CDR$C,"Cedar Realty Trust, Inc. 6.50% Series C Cumulative Redeemable Preferred S
 CDRE,"Cadre Holdings, Inc. Common Stock"
 CE,Celanese Corporation Common Stock
 CEE,"The Central and Eastern Europe Fund, Inc. (The) Common Stock"
-CELG.R,Bristol
+CELG.R,Bristol-Myers Squibb Company Celegne Contingent Value Rights
 CEPU,Central Puerto S.A. American Depositary Shares (each represents ten Common Shares)
 CF,"CF Industries Holdings, Inc. Common Stock"
 CFG,"Citizens Financial Group, Inc. Common Stock"
-CFG$E,"Citizens Financial Group, Inc. Depositary Shares Each Representing 1/40th Interest in a Share of 5.000% Fixed"
-CFG$H,"Citizens Financial Group, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.375% Fixed"
-CFG$I,"Citizens Financial Group, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 6.500% Fixed"
+CFG$E,"Citizens Financial Group, Inc. Depositary Shares Each Representing 1/40th Interest in a Share of 5.000% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series E"
+CFG$H,"Citizens Financial Group, Inc. Depositary Shares Each Representing a 1/40th Interest in a Share of 7.375% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series H"
+CFG$I,"Citizens Financial Group, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 6.500% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series I"
 CFND,C1 Fund Inc. Common Stock
 CFTR$A,"Cantor Fitzgerald Income Trust, Inc. 9.50% Series A Cumulative Redeemable Preferred Stock"
 CGAU,Centerra Gold Inc. Common Shares
@@ -544,22 +544,22 @@ CIG.C,Comp En De Mn Cemig ADS American Depositary Receipts
 CII,"BlackRock Enhanced Large Cap Core Fund, Inc. Common Stock"
 CIM,Chimera Investment Corporation Common Stock
 CIM$A,Chimera Investment Corporation 8.00% Series A Cumulative Redeemable Preferred Stock
-CIM$B,Chimera Investment Corporation 8.00% Series B Fixed
-CIM$C,Chimera Investment Corporation 7.75% Series C Fixed
-CIM$D,Chimera Investment Corporation 8.00% Series D Fixed
+CIM$B,Chimera Investment Corporation 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+CIM$C,Chimera Investment Corporation 7.75% Series C Fixed-to-Floating Rate  Cumulative Redeemable  Preferred Stock
+CIM$D,Chimera Investment Corporation 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
 CIMN,Chimera Investment Corporation 9.000% Senior Notes due 2029
 CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029
 CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030
 CINT,CI&T Inc Class A Common Shares
 CION,CION Investment Corporation Common Stock
-CL,Colgate
+CL,Colgate-Palmolive Company Common Stock
 CLB,Core Laboratories Inc. Common Stock
 CLBR,Colombier Acquisition Corp. III Class A Ordinary Shares
-CLBR.U,"Colombier Acquisition Corp. III Units, each consisting of one Class A ordinary share and one"
+CLBR.U,"Colombier Acquisition Corp. III Units, each consisting of one Class A ordinary share and one-eighth of one warrant"
 CLBR.W,"Colombier Acquisition Corp. III Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 CLDT,Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest
 CLDT$A,Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest
-CLF,Cleveland
+CLF,Cleveland-Cliffs Inc. Common Stock
 CLH,"Clean Harbors, Inc. Common Stock"
 CLPR,Clipper Realty Inc. Common Stock
 CLS,"Celestica, Inc. Common Stock"
@@ -603,14 +603,14 @@ CNS,Cohen & Steers Inc Common Stock
 CNX,CNX Resources Corporation Common Stock
 CODI,D/B/A Compass Diversified Holdings Shares of Beneficial Interest
 CODI$A,Compass Diversified Holdings 7.250% Series A Preferred Shares representing beneficial interest in Compass Diversified Holdings
-CODI$B,Compass Diversified Holdings 7.875% Series B Fixed
+CODI$B,Compass Diversified Holdings 7.875% Series B Fixed-to-Floating Rate Cumulative Preferred Shares representing beneficial interests in Compass Diversified Holdings
 CODI$C,Compass Diversified Holdings 7.875% Series C Cumulative Preferred Shares
 COF,Capital One Financial Corporation Common Stock
-COF$I,Capital One Financial Corporation Depositary shares each representing a 1/40th interest in a share of Fixed Rate Non
-COF$J,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non"
-COF$K,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non"
-COF$L,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non"
-COF$N,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non"
+COF$I,"Capital One Financial Corporation Depositary shares each representing a 1/40th interest in a share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I of the Issuer"
+COF$J,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non- Cumulative Perpetual Preferred Stock, Series J"
+COF$K,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series K"
+COF$L,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series L"
+COF$N,"Capital One Financial Corporation Depositary Shares, Each Representing a 1/40th Ownership Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series N"
 COHR,Coherent Corp. Common Stock
 COLD,"Americold Realty Trust, Inc. Common Stock"
 COMP,"Compass, Inc. Class A Common Stock"
@@ -618,7 +618,7 @@ CON,"Concentra Group Holdings Parent, Inc. Common Stock"
 COOK,"Traeger, Inc. Common Stock"
 COP,ConocoPhillips Common Stock
 COPL,Copley Acquisition Corp Ordinary Shares
-COPL.U,"Copley Acquisition Corp Units, each consisting of one ordinary share and one"
+COPL.U,"Copley Acquisition Corp Units, each consisting of one ordinary share and one-half warrant"
 COPL.W,"Copley Acquisition Corp Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 COR,"Cencora, Inc. Common Stock"
 COSO,"CoastalSouth Bancshares, Inc. Common Stock"
@@ -633,7 +633,7 @@ CPF,Central Pacific Financial Corp New
 CPK,Chesapeake Utilities Corporation Common Stock
 CPNG,"Coupang, Inc. Class A Common Stock"
 CPRI,Capri Holdings Limited Ordinary Shares
-CPS,Cooper
+CPS,Cooper-Standard Holdings Inc. Common Stock
 CPT,Camden Property Trust Common Stock
 CQP,"Cheniere Energy Partners, LP Common Units"
 CR,Crane Company Common Stock
@@ -666,7 +666,7 @@ CTOS,"Custom Truck One Source, Inc. Common Stock"
 CTRE,"CareTrust REIT, Inc. Common Stock"
 CTRI,"Centuri Holdings, Inc. Common Stock"
 CTS,CTS Corporation Common Stock
-CTVA,"Corteva, Inc. Common Stock "
+CTVA,"Corteva, Inc. Common Stock"
 CUBB,"Customers Bancorp, Inc 5.375% Subordinated Notes Due 2034"
 CUBE,CubeSmart Common Shares
 CUBI,"Customers Bancorp, Inc Common Stock"
@@ -681,7 +681,7 @@ CVNA,Carvana Co. Class A Common Stock
 CVS,CVS Health Corporation Common Stock
 CVSA,Covista Inc. Common Shares
 CVX,Chevron Corporation Common Stock
-CW,Curtiss
+CW,Curtiss-Wright Corporation Common Stock
 CWEN,"Clearway Energy, Inc. Class C Common Stock"
 CWH,"Camping World Holdings, Inc. Class A Common Stock"
 CWK,Cushman & Wakefield Ltd. Common Shares
@@ -695,7 +695,7 @@ CYH,"Community Health Systems, Inc. Common Stock"
 D,"Dominion Energy, Inc. Common Stock"
 DAC,Danaos Corporation Common Stock
 DAL,"Delta Air Lines, Inc. Common Stock"
-DAN,Dana Incorporated Common Stock 
+DAN,Dana Incorporated Common Stock
 DAO,"Youdao, Inc. American Depositary Shares, each representing one Class A Ordinary Share"
 DAR,Darling Ingredients Inc. Common Stock
 DAVA,Endava plc American Depositary Shares (each representing one Class A Ordinary Share)
@@ -717,14 +717,14 @@ DEA,"Easterly Government Properties, Inc. Common Stock"
 DEC,Diversified Energy Company Common Stock
 DECK,Deckers Outdoor Corporation Common Stock
 DEI,"Douglas Emmett, Inc. Common Stock"
-DELL,Dell Technologies Inc. Class C Common Stock 
+DELL,Dell Technologies Inc. Class C Common Stock
 DEO,Diageo plc Common Stock
 DFH,"Dream Finders Homes, Inc. Class A Common Stock"
-DFIN,"Donnelley Financial Solutions, Inc. Common Stock "
+DFIN,"Donnelley Financial Solutions, Inc. Common Stock"
 DFP,Flaherty & Crumrine Dynamic Preferred and Income Fund Inc. Common Stock
 DG,Dollar General Corporation Common Stock
 DGAC,Disciplined Growth Acquisition Corporation Class A Ordinary Shares
-DGAC.R,"Disciplined Growth Acquisition Corporation Rights, each right entitling the holder to receive one"
+DGAC.R,"Disciplined Growth Acquisition Corporation Rights, each right entitling the holder to receive one-fourth (1/4) of one Class A ordinary share"
 DGAC.U,"Disciplined Growth Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one Right"
 DGX,Quest Diagnostics Incorporated Common Stock
 DHF,BNY Mellon High Yield Strategies Fund Common Stock
@@ -748,7 +748,7 @@ DLR$K,"Digital Realty Trust, Inc. 5.850% Series K Cumulative Redeemable Preferre
 DLR$L,"Digital Realty Trust, Inc. 5.200% Series L Cumulative Redeemable Preferred Stock"
 DLX,Deluxe Corporation Common Stock
 DLY,DoubleLine Yield Opportunities Fund Common Shares of Beneficial Interest
-DMA,Destra Multi
+DMA,Destra Multi-Alternative Fund Common Stock
 DMB,"BNY Mellon Municipal Bond Infrastructure Fund, Inc. Common Stock"
 DMC,Del Monte Corporation Ordinary Shares
 DMO,Western Asset Mortgage Opportunity Fund Inc. Common Stock
@@ -761,7 +761,7 @@ DOCS,"Doximity, Inc. Class A Common Stock"
 DOLE,Dole plc Ordinary Shares
 DOUG,Douglas Elliman Inc. Common Stock
 DOV,Dover Corporation Common Stock
-DOW,Dow Inc. Common Stock 
+DOW,Dow Inc. Common Stock
 DPC,DPC Holdings PLC Ordinary Shares
 DPG,Duff & Phelps Utility and Infrastructure Fund Inc.
 DQ,"DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares"
@@ -777,10 +777,10 @@ DSX$B,Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands)
 DT,"Dynatrace, Inc. Common Stock"
 DTB,DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080
 DTE,DTE Energy Company Common Stock
-DTF,DTF Tax
+DTF,DTF Tax-Free Income 2028 Term Fund Inc. Common Stock
 DTG,DTE Energy Company 2021 Series E 4.375% Junior Subordinated Debentures
 DTK,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085
-DTM,"DT Midstream, Inc. Common Stock "
+DTM,"DT Midstream, Inc. Common Stock"
 DTW,DTE Energy Company 2017 Series E 5.25% Junior Subordinated Debentures due 2077
 DUK,Duke Energy Corporation (Holding Company) Common Stock
 DUK$A,"Duke Energy Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock"
@@ -789,9 +789,9 @@ DUKU,Duke Energy Corporation Corporate Units
 DVA,DaVita Inc. Common Stock
 DVN,Devon Energy Corporation Common Stock
 DX,"Dynex Capital, Inc. Common Stock"
-DX$C,"Dynex Capital, Inc. 6.900% Series C Fixed"
-DX$D,"Dynex Capital, Inc. 9.375% Series D Fixed"
-DXC,DXC Technology Company Common Stock 
+DX$C,"Dynex Capital, Inc. 6.900% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
+DX$D,"Dynex Capital, Inc. 9.375% Series D Fixed-Rate Cumulative Redeemable Preferred Stock"
+DXC,DXC Technology Company Common Stock
 DXYZ,Destiny Tech100 Inc. Common Stock
 DY,"Dycom Industries, Inc. Common Stock"
 E,ENI S.p.A. Common Stock
@@ -818,12 +818,12 @@ EDN,Empresa Distribuidora Y Comercializadora Norte S.A. (Edenor) American Deposi
 EDU,"New Oriental Education & Technology Group, Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands)"
 EE,"Excelerate Energy, Inc. Class A Common Stock"
 EEA,"The European Equity Fund, Inc. Common Stock"
-EFC,Ellington Financial Inc. Common Stock 
-EFC$B,Ellington Financial Inc. 6.250% Series B Fixed
-EFC$C,Ellington Financial Inc. 8.625% Series C Fixed
+EFC,Ellington Financial Inc. Common Stock
+EFC$B,Ellington Financial Inc. 6.250% Series B Fixed-Rate Reset Cumulative Redeemable Preferred Stock
+EFC$C,Ellington Financial Inc. 8.625% Series C Fixed-Rate Reset Cumulative Redeemable Preferred Stock
 EFC$D,Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock
 EFOR,"Everforth, Inc. Common Stock"
-EFR,Eaton Vance Senior Floating
+EFR,Eaton Vance Senior Floating-Rate Fund Common Shares of Beneficial Interest
 EFT,Eaton Vance Floating Rate Income Trust Common Shares of Beneficial Interest
 EFX,"Equifax, Inc. Common Stock"
 EFXT,Enerflex Ltd Common Shares
@@ -896,24 +896,24 @@ ESNT,Essent Group Ltd. Common Shares
 ESRT,"Empire State Realty Trust, Inc. Class A Common Stock"
 ESS,"Essex Property Trust, Inc. Common Stock"
 ESTC,Elastic N.V. Ordinary Shares
-ETB,Eaton Vance Tax
+ETB,Eaton Vance Tax-Managed Buy-Write Income Fund Eaton Vance Tax-Managed Buy-Write Income Fund Common Shares of Beneficial Interest
 ETD,Ethan Allen Interiors Inc. Common Stock
-ETG,Eaton Vance Tax
+ETG,Eaton Vance Tax-Advantaged Global Dividend Income Fund Common Shares of Beneficial Interest
 ETI$,"Entergy Texas Inc 5.375% Series A Preferred Stock, Cumulative, No Par Value"
-ETJ,Eaton Vance Risk
+ETJ,Eaton Vance Risk-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest
 ETN,"Eaton Corporation, PLC Ordinary Shares"
-ETO,Eaton Vance Tax
+ETO,Eaton Vance Tax-Advantage Global Dividend Opp Common Stock
 ETR,Entergy Corporation Common Stock
 ETSS,Energy Transition Special Opportunities Class A Ordinary Shares
-ETSS.U,"Energy Transition Special Opportunities Units, each consisting of one Class A ordinary share and one"
+ETSS.U,"Energy Transition Special Opportunities Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 ETSS.W,"Energy Transition Special Opportunities Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 ETSY,"Etsy, Inc. Common Stock"
-ETV,Eaton Vance Corporation Eaton Vance Tax
-ETW,Eaton Vance Corporation Eaton Vance Tax
+ETV,Eaton Vance Corporation Eaton Vance Tax-Managed Buy-Write Opportunities Fund Common Shares of Beneficial Interest
+ETW,Eaton Vance Corporation Eaton Vance Tax-Managed Global Buy-Write Opportunites Fund Common Shares of Beneficial Interest
 ETX,Eaton Vance Municipal Income 2028 Term Trust Common Shares of Beneficial Interest
-ETY,Eaton Vance Tax
+ETY,"Eaton Vance Tax-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest,"
 EVAC,EQV Ventures Acquisition Corp. II Class A Ordinary Shares
-EVAC.U,"EQV Ventures Acquisition Corp. II Units, each unit consists of one Class A ordinary share and one"
+EVAC.U,"EQV Ventures Acquisition Corp. II Units, each unit consists of one Class A ordinary share and one-third of one redeemable warrant"
 EVAC.W,"EQV Ventures Acquisition Corp. II Redeemable Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 EVC,Entravision Communications Corporation Common Stock
 EVEX,"Eve Holding, Inc. Common Stock"
@@ -928,7 +928,7 @@ EVTC,"Evertec, Inc. Common Stock"
 EVTL,Vertical Aerospace Ltd. Ordinary Shares
 EVTR,Eaton Vance Total Return Bond ETF
 EW,Edwards Lifesciences Corporation Common Stock
-EXG,Eaton Vance Tax
+EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Fund Common Shares of Beneficial Interest
 EXK,Endeavour Silver Corporation Ordinary Shares (Canada)
 EXP,Eagle Materials Inc Common Stock
 EXPD,"Expeditors International of Washington, Inc. Common Stock"
@@ -949,9 +949,9 @@ FCF,First Commonwealth Financial Corporation Common Stock
 FCN,"FTI Consulting, Inc. Common Stock"
 FCPT,"Four Corners Property Trust, Inc. Common Stock"
 FCRS,FutureCrest Acquisition Corp. Class A Ordinary Shares
-FCRS.U,"FutureCrest Acquisition Corp. Units, each consisting of one Class A ordinary share and one"
+FCRS.U,"FutureCrest Acquisition Corp. Units, each consisting of one Class A ordinary share and one-quarter of one redeemable warrant"
 FCRS.W,"FutureCrest Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
-FCX,Freeport
+FCX,"Freeport-McMoRan, Inc. Common Stock"
 FDS,FactSet Research Systems Inc. Common Stock
 FDX,FedEx Corporation Common Stock
 FDXF,"FedEx Freight Holding Company, Inc. Common Stock"
@@ -970,9 +970,9 @@ FGN,"F&G Annuities & Life, Inc. 7.950% Senior Notes due 2053"
 FGSN,"F&G Annuities & Life, Inc. 7.300% Junior Subordinated Notes due 2065"
 FHI,"Federated Hermes, Inc. Common Stock"
 FHN,First Horizon Corporation Common Stock
-FHN$E,"First Horizon Corporation Depositary Shares, each representing a 1/4,000th interest in a share of Non"
-FHN$F,"First Horizon Corporation Depositary Shares, each representing 1/4000th Interest in a Share of Non"
-FHN$H,"First Horizon Corporation Depositary Shares each representing a 1/4,000th interest in a share of Non"
+FHN$E,"First Horizon Corporation Depositary Shares, each representing a 1/4,000th interest in a share of Non-Cumulative Perpetual Preferred Stock, Series E"
+FHN$F,"First Horizon Corporation Depositary Shares, each representing 1/4000th Interest in a Share of Non-Cumulative Perpetual Preferred Stock, Series F"
+FHN$H,"First Horizon Corporation Depositary Shares each representing a 1/4,000th interest in a share of Non-Cumulative Perpetual Preferred Stock, Series H"
 FICO,Fair Isaac Corporation Common Stock
 FIG,"Figma, Inc. Class A Common Stock"
 FIGS,"FIGS, Inc. Class A Common Stock"
@@ -981,15 +981,15 @@ FINV,FinVolution Group American Depositary Shares
 FIRY,Firy Inc. Class A Common Stock
 FIS,"Fidelity National Information Services, Inc. Common Stock"
 FITB,Fifth Third Bancorp Common Stock
-FITB$A,Fifth Third Bancorp Depositary Shares each representing 1/40th share of Fifth Third 6.00% Non
+FITB$A,"Fifth Third Bancorp Depositary Shares each representing 1/40th share of Fifth Third 6.00% Non-Cumulative Perpetual Class B Preferred Stock, Series A"
 FITB$I,Fifth Third Bancorp Depositary Share repstg 1/1000th Ownership Interest Perp Pfd Series I
-FITB$K,Fifth Third Bancorp Depositary Shares each representing a 1/1000th ownership interest in a share of Non
-FITB$M,Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed
+FITB$K,"Fifth Third Bancorp Depositary Shares each representing a 1/1000th ownership interest in a share of Non-Cumulative Perpetual Preferred Stock, Series K"
+FITB$M,"Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series M"
 FIX,"Comfort Systems USA, Inc. Common Stock"
 FIXT,TCW Core Plus Bond ETF
 FLC,Flaherty & Crumrine Total Return Fund Inc Common Stock
 FLG,"Flagstar Bank, N.A. Common Stock"
-FLG$A,"Flagstar Bank, N.A. Depositary shares, each representing a 1/40th interest in a share of Fixed"
+FLG$A,"Flagstar Bank, N.A. Depositary shares, each representing a 1/40th interest in a share of Fixed-to-Floating Rate Series A Noncumulative Perpetual Preferred Stock"
 FLG$U,"Flagstar Bank, N.A. Bifurcated Option Note Unit SecuritiES"
 FLNG,FLEX LNG Ltd. Ordinary Shares
 FLO,"Flowers Foods, Inc. Common Stock"
@@ -1007,11 +1007,11 @@ FN,Fabrinet Ordinary Shares
 FNB,F.N.B. Corporation Common Stock
 FND,"Floor & Decor Holdings, Inc. Common Stock"
 FNF,"Fidelity National Financial, Inc. Common Stock"
-FNV,Franco
+FNV,Franco-Nevada Corporation
 FOA,Finance of America Companies Inc. Class A Common Stock
-FOF,Cohen & Steers Closed
+FOF,"Cohen & Steers Closed-End Opportunity Fund, Inc. Common Stock"
 FOIL,"Londian Wason New Energy Tech Inc. American Depositary Shares, each representing five Ordinary Shares"
-FOR,Forestar Group Inc Common Stock 
+FOR,Forestar Group Inc Common Stock
 FOUR,"Shift4 Payments, Inc. Class A Common Stock"
 FOUR$A,"Shift4 Payments, Inc. 6.00% Series A Mandatory Convertible Preferred Stock"
 FPF,First Trust Intermediate Duration Preferred & Income Fund Common Shares of Beneficial Interest
@@ -1033,10 +1033,10 @@ FTHY,First Trust High Yield Opportunities 2027 Term Fund Common Stock
 FTI,TechnipFMC plc Ordinary Share
 FTK,"Flotek Industries, Inc. Common Stock"
 FTRA,FutureCorp Space Acquisition 1 Class A Ordinary Shares
-FTRA.U,"FutureCorp Space Acquisition 1 Units, each consisting of one Class A ordinary share and one"
+FTRA.U,"FutureCorp Space Acquisition 1 Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 FTRA.W,"FutureCorp Space Acquisition 1 Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 FTS,Fortis Inc. Common Shares
-FTV,Fortive Corporation Common Stock 
+FTV,Fortive Corporation Common Stock
 FTW,Presidio Production Company Class A Common Stock
 FTW.W,"Presidio Production Company Warrants, each whole warrant exercisable for one share of Class A common stock at an exercise price of $11.50 per share"
 FUBO,FuboTV Inc. Class A Common Stock
@@ -1085,9 +1085,9 @@ GFL,"GFL Environmental Inc. Subordinate voting shares, no par value"
 GFR,Greenfire Resources Ltd. Common Shares
 GGB,Gerdau S.A. Common Stock
 GGG,Graco Inc. Common Stock
-GGT,Gabelli Multi
-GGT$E,Gabelli Multi
-GGT$G,Gabelli Multi
+GGT,"Gabelli Multi-Media Trust, Inc. (The) Common Stock"
+GGT$E,Gabelli Multi-Media Trust Inc. (The) 5.125% Series E Cumulative Preferred Stock
+GGT$G,Gabelli Multi-Media Trust Inc. (The) 5.125% Series G Cumulative Preferred Shares
 GGZ,Gabelli Global Small and Mid Cap Value Trust (The) Common Shares of Beneficial Interest
 GHC,Graham Holdings Company Common Stock
 GHG,"GreenTree Hospitality Group Ltd. American depositary shares, each representing one Class A ordinary share"
@@ -1098,18 +1098,18 @@ GIB,CGI Inc. Common Stock
 GIC,Global Industrial Company Common Stock
 GIL,"Gildan Activewear, Inc. Class A Sub. Vot. Common Stock"
 GIS,"General Mills, Inc. Common Stock"
-GJH,Synthetic Fixed
-GJO,Synthetic Fixed
-GJP,Synthetic Fixed
-GJR,Synthetic Fixed
-GJS,"Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities, Series 2006"
-GJT,Synthetic Fixed
+GJH,Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1
+GJO,"Synthetic Fixed-Income Securities, Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores, Inc. Securities, Series 2004-5"
+GJP,"Synthetic Fixed-Income Securities, Inc. on behalf of STRATS (SM) Trust for Dominion Resources, Inc. Securities, Series 2005-6, Floating Rate Structured Repackaged Asset-Backed Trust Securities (STRATS) Certificates"
+GJR,"Synthetic Fixed-Income Securities, Inc. STRATS Trust for Procter&Gamble Securities, Series 2006-1"
+GJS,"Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities, Series 2006-2"
+GJT,"Synthetic Fixed-Income Securities, Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates, Series 2006-3"
 GKOS,Glaukos Corporation Common Stock
 GL,Globe Life Inc. Common Stock
 GL$D,Globe Life Inc. 4.25% Junior Subordinated Debentures due 2061
 GLAS,Glass House Brands Inc. Subordinate Voting Shares
 GLED,GalaxyEdge Acquisition Corporation Ordinary Shares
-GLED.R,GalaxyEdge Acquisition Corporation Rights to receive one
+GLED.R,GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one ordinary share
 GLED.U,"GalaxyEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one Right entitling the holder to receive 1/4th of one ordinary share"
 GLOB,Globant S.A. Common Shares
 GLOP$A,GasLog Partners LP 8.625% Series A Cumulative Redeemable Perpetual Fixed to Floating Rate Preference Units
@@ -1147,7 +1147,7 @@ GPOR,Gulfport Energy Corporation Common Shares
 GPRK,Geopark Ltd Common Shares
 GRBK,"Green Brick Partners, Inc. Common Stock"
 GRBK$A,"Green Brick Partners, Inc. Depositary Shares (each representing a 1/1000th fractional interest in a share of 5.75% Series A Cumulative Perpetual Preferred Stock)"
-GRC,Gorman
+GRC,Gorman-Rupp Company (The) Common Stock
 GRDN,"Guardian Pharmacy Services, Inc. Class A Common Stock"
 GRMN,Garmin Ltd. Common Stock (Switzerland)
 GRND,Grindr Inc. Common Stock
@@ -1155,7 +1155,7 @@ GRNT,"Granite Ridge Resources, Inc. Common Stock"
 GROV,"Grove Collaborative Holdings, Inc. Class A Common Stock"
 GRX,The Gabelli Healthcare & Wellness Trust Common Shares of Beneficial Interest
 GS,"Goldman Sachs Group, Inc. (The) Common Stock"
-GS$A,"Goldman Sachs Group, Inc. (The) Depositary Shares each representing 1/1000th Interest in a Share of Floating Rate Non"
+GS$A,"Goldman Sachs Group, Inc. (The) Depositary Shares each representing 1/1000th Interest in a Share of Floating Rate Non-Cumulative Preferred Stock Series A"
 GS$C,"Goldman Sachs Group, Inc. (The) Depositary Share repstg 1/1000th Preferred Series C"
 GS$D,"Goldman Sachs Group, Inc. (The) Dep Shs repstg 1/1000 Pfd Ser D Fltg"
 GSBD,"Goldman Sachs BDC, Inc. Common Stock"
@@ -1172,7 +1172,7 @@ GUT$C,Gabelli Utility Trust (The) 5.375% Series C Cumulative Preferred Shares
 GVA,Granite Construction Incorporated Common Stock
 GWRE,"Guidewire Software, Inc. Common Stock"
 GWW,"W.W. Grainger, Inc. Common Stock"
-GXO,"GXO Logistics, Inc. Common Stock "
+GXO,"GXO Logistics, Inc. Common Stock"
 GYLD,Arrow Dow Jones Global Yield ETF ETF
 H,Hyatt Hotels Corporation Class A Common Stock
 HAE,Haemonetics Corporation Common Stock
@@ -1181,7 +1181,7 @@ HAL,Halliburton Company Common Stock
 HASI,"HA Sustainable Infrastructure Capital, Inc. Common Stock"
 HAWK,"HawkEye 360, Inc. Common Stock"
 HAYW,"Hayward Holdings, Inc. Common Stock"
-HBB,Hamilton Beach Brands Holding Company Class A Common Stock 
+HBB,Hamilton Beach Brands Holding Company Class A Common Stock
 HBM,Hudbay Minerals Inc. Ordinary Shares (Canada)
 HCA,"HCA Healthcare, Inc. Common Stock"
 HCC,"Warrior Met Coal, Inc. Common Stock"
@@ -1198,18 +1198,18 @@ HF,DGA Core Plus Absolute Return ETF
 HFEQ,Unlimited HFEQ Equity Long/Short ETF
 HFGM,Unlimited HFGM Global Macro ETF
 HFMF,Unlimited HFMF Managed Futures ETF
-HFND,Unlimited HFND Multi
+HFND,Unlimited HFND Multi-Strategy Return Tracker ETF
 HFRO,Highland Opportunities and Income Fund Common Shares of Beneficial Interest
 HFRO$A,Highland Opportunities and Income Fund 5.375% Series A Cumulative Preferred Shares
 HFRO$B,Highland Opportunities and Income Fund 5.375% Series B Cumulative Preferred Shares
 HG,"Hamilton Insurance Group, Ltd. Class B Common Shares"
-HGER,Harbor Commodity All
+HGER,Harbor Commodity All-Weather Strategy ETF
 HGLB,Highland Global Allocation Fund Common Stock
 HGTY,"Hagerty, Inc. Class A Common Stock"
-HGV,Hilton Grand Vacations Inc. Common Stock 
+HGV,Hilton Grand Vacations Inc. Common Stock
 HHH,Howard Hughes Holdings Inc. Common Stock
 HIG,"The Hartford Insurance Group, Inc. Common Stock"
-HIG$G,"The Hartford Insurance Group, Inc. Depositary Shares each representing a 1/1000th interest in a share of 6.000% Non"
+HIG$G,"The Hartford Insurance Group, Inc. Depositary Shares each representing a 1/1000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series G"
 HII,"Huntington Ingalls Industries, Inc. Common Stock"
 HIMS,"Hims & Hers Health, Inc. Class A Common Stock"
 HIO,"Western Asset High Income Opportunity Fund, Inc. Common Stock"
@@ -1228,7 +1228,7 @@ HMN,Horace Mann Educators Corporation Common Stock
 HMY,Harmony Gold Mining Company Limited
 HNGE,"Hinge Health, Inc. Class A Common Stock"
 HNI,HNI Corporation Common Stock
-HOG,Harley
+HOG,"Harley-Davidson, Inc. Common Stock"
 HOMB,"Home BancShares, Inc. Common Stock"
 HOS,"Hornbeck Offshore Services, Inc. Common Stock"
 HOV,"Hovnanian Enterprises, Inc. Class A Common Stock"
@@ -1245,7 +1245,7 @@ HQH,abrdn Healthcare Investors Shares of Beneficial Interest
 HQL,abrdn Life Sciences Investors Shares of Beneficial Interest
 HR,Healthcare Realty Trust Incorporated Common Stock
 HRB,"H&R Block, Inc. Common Stock"
-HRI,Herc Holdings Inc. Common Stock 
+HRI,Herc Holdings Inc. Common Stock
 HRL,Hormel Foods Corporation Common Stock
 HRTG,"Heritage Insurance Holdings, Inc. Common Stock"
 HSBC,"HSBC Holdings, plc. Common Stock"
@@ -1266,9 +1266,9 @@ HVT,"Haverty Furniture Companies, Inc. Common Stock"
 HVT.A,"Haverty Furniture Companies, Inc. Common Stock"
 HWM,Howmet Aerospace Inc. Common Stock
 HXL,Hexcel Corporation Common Stock
-HY,Hyster
+HY,"Hyster-Yale, Inc. Class A common stock"
 HYAC,Haymaker Acquisition Corp V Class A Ordinary Shares
-HYAC.U,"Haymaker Acquisition Corp V Units, each consisting of one Class A ordinary share and one"
+HYAC.U,"Haymaker Acquisition Corp V Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
 HYAC.W,"Haymaker Acquisition Corp V Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 HYBX,TCW High Yield Bond ETF
 HYI,Western Asset High Yield Opportunity Fund Inc. Common Stock
@@ -1317,37 +1317,37 @@ INN$E,"Summit Hotel Properties, Inc. 6.250% Series E Cumulative Redeemable Prefe
 INN$F,"Summit Hotel Properties, Inc. 5.875% Series F Cumulative Redeemable Preferred Stock, $0.01 par value per share"
 INR,"Infinity Natural Resources, Inc. Class A Common Stock"
 INSP,"Inspire Medical Systems, Inc. Common Stock"
-INSW,"International Seaways, Inc. Common Stock "
+INSW,"International Seaways, Inc. Common Stock"
 INVH,Invitation Homes Inc. Common Stock
 INVX,"Innovex International, Inc. Common Stock"
 IONQ,"IonQ, Inc. Common Stock"
 IOT,Samsara Inc. Class A Common Stock
 IP,International Paper Company Common Stock
-IPB,"Merrill Lynch & Co., Inc. 6.0518% Index Plus Trust Certificates Series 2003"
+IPB,"Merrill Lynch & Co., Inc. 6.0518% Index Plus Trust Certificates Series 2003-1"
 IPI,"Intrepid Potash, Inc Common Stock"
 IQI,Invesco Quality Municipal Income Trust Common Stock
 IQV,"IQVIA Holdings, Inc. Common Stock"
 IR,Ingersoll Rand Inc. Common Stock
 IRAB,Iris Acquisition Corp II Class A Ordinary Shares
-IRAB.U,"Iris Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one"
+IRAB.U,"Iris Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one-half of one redeemable Warrant"
 IRAB.W,"Iris Acquisition Corp II Redeemable Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share"
 IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT
 IRS,IRSA Inversiones Y Representaciones S.A. Global Depositary Shares (Each representing ten shares of Common Stock)
 IRT,"Independence Realty Trust, Inc. Common Stock"
 ISD,"PGIM High Yield Bond Fund, Inc."
 IT,"Gartner, Inc. Common Stock"
-ITT,ITT Inc. Common Stock 
+ITT,ITT Inc. Common Stock
 ITUB,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares)
 ITW,Illinois Tool Works Inc. Common Stock
 IVAI,Ives Ultra AI Opportunities Inc. Common Stock
 IVR,INVESCO MORTGAGE CAPITAL INC Common Stock
-IVR$C,INVESCO MORTGAGE CAPITAL INC 7.5% Fixed
+IVR$C,"INVESCO MORTGAGE CAPITAL INC 7.5% Fixed-to-Floating Series C Cumulative Redeemable Preferred Stock, Liquation Preference $25.00 per Share"
 IVT,InvenTrust Properties Corp. Common Stock
 IVZ,Invesco Ltd Common Stock
 IX,ORIX Corporation American Depositary Shares
 J,Jacobs Solutions Inc. Common Stock
-JAN,"Janus Living, Inc. Class A"
-JBGS,JBG SMITH Properties Common Shares 
+JAN,"Janus Living, Inc. Class A-1 Common Stock"
+JBGS,JBG SMITH Properties Common Shares
 JBI,"Janus International Group, Inc. Common Stock"
 JBK,Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I
 JBL,Jabil Inc. Common Stock
@@ -1356,10 +1356,10 @@ JBTM,JBT Marel Corporation Common Stock
 JCE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest
 JCI,Johnson Controls International plc Ordinary Share
 JEF,Jefferies Financial Group Inc. Common Stock
-JELD,JELD
+JELD,"JELD-WEN Holding, Inc. Common Stock"
 JEMP,JOHCM Emerging Markets ETF
 JENA,Jena Acquisition Corporation II Class A Ordinary Shares
-JENA.R,"Jena Acquisition Corporation II Rights, each right to acquire one"
+JENA.R,"Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share"
 JENA.U,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right"
 JFR,Nuveen Floating Rate Income Fund Common Stock
 JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest
@@ -1372,7 +1372,7 @@ JLL,Jones Lang LaSalle Incorporated Common Stock
 JLS,Nuveen Mortgage and Income Fund
 JMIA,"Jumia Technologies AG American Depositary Shares, each representing two Ordinary Shares"
 JMKE,Jersey Mike's Subs Inc. Class A Common Stock
-JMM,Nuveen Multi
+JMM,Nuveen Multi-Market Income Fund (MA)
 JNJ,Johnson & Johnson Common Stock
 JOBY,"Joby Aviation, Inc. Common Stock"
 JOE,St. Joe Company (The) Common Stock
@@ -1380,17 +1380,17 @@ JOF,Japan Smaller Capitalization Fund Inc Common Stock
 JOHI,JOHCM International Opportunities ETF
 JPC,Nuveen Preferred & Income Opportunities Fund
 JPM,JP Morgan Chase & Co. Common Stock
-JPM$C,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 6.00% Non"
-JPM$D,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th  interest in a share of 5.75% Non"
-JPM$J,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of JPMorgan Chase & Co. 4.75% Non"
-JPM$K,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non"
-JPM$L,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non"
-JPM$M,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non"
+JPM$C,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 6.00% Non-Cumulative  Preferred Stock, Series EE"
+JPM$D,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th  interest in a share of 5.75% Non-Cumulative  Preferred Stock, Series DD"
+JPM$J,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of JPMorgan Chase & Co. 4.75% Non-Cumulative Preferred Stock, Series GG"
+JPM$K,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non-Cumulative Preferred Stock, Series JJ"
+JPM$L,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non-Cumulative Preferred Stock, Series LL"
+JPM$M,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non-Cumulative Preferred Stock, Series MM"
 JQC,Nuveen Credit Strategies Income Fund Shares of Beneficial Interest
 JRI,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest
 JRS,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest
-JXN,Jackson Financial Inc. Class A Common Stock 
-JXN$A,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed"
+JXN,Jackson Financial Inc. Class A Common Stock
+JXN$A,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A"
 KACQ.U,"Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant"
 KAI,Kadant Inc Common Stock
 KB,KB Financial Group Inc
@@ -1402,9 +1402,9 @@ KEN,Kenon Holdings Ltd. Ordinary Shares
 KEP,Korea Electric Power Corporation Common Stock
 KEX,Kirby Corporation Common Stock
 KEY,KeyCorp Common Stock
-KEY$J,KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non
-KEY$K,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non"
-KEY$L,KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non
+KEY$J,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F"
+KEY$K,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G"
+KEY$L,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H"
 KEYS,Keysight Technologies Inc. Common Stock
 KF,"Korea Fund, Inc. (The) New Common Stock"
 KFRC,"Kforce, Inc. Common Stock"
@@ -1413,8 +1413,8 @@ KGC,Kinross Gold Corporation Common Stock
 KGS,"Kodiak Gas Services, Inc. Common Stock"
 KHC,The Kraft Heinz Company Common Stock
 KIM,Kimco Realty Corporation (HC) Common Stock
-KIM$L,"Kimco Realty Corporation Class L Depositary Shares, each of which represents a one"
-KIM$M,"Kimco Realty Corporation Class M Depositary Shares, each of which represents a one"
+KIM$L,"Kimco Realty Corporation Class L Depositary Shares, each of which represents a one-one thousandth fractional interest in a share of 5.125% Class L Cumulative Redeemable Preferred Stock, liquidation preference $25,000.00 per share"
+KIM$M,"Kimco Realty Corporation Class M Depositary Shares, each of which represents a one-one thousandth fractional interest in a share of 5.25% Class M Cumulative Redeemable Preferred Stock, liquidation preference $25,000.00 per share"
 KIM$N,"Kimco Realty Corporation Depositary Shares, each representing 1/1,000th interest in a share of 7.25% Class N Cumulative Convertible Perpetual Preferred Stock"
 KIO,KKR Income Opportunities Fund Common Shares
 KKR,KKR & Co. Inc. Common Stock
@@ -1424,7 +1424,7 @@ KKRT,KKR & Co. Inc. 6.875% Subordinated Notes due 2065
 KLAR,Klarna Group plc Ordinary Shares
 KLC,"KinderCare Learning Companies, Inc. Common Stock"
 KMI,"Kinder Morgan, Inc. Common Stock"
-KMPB,Kemper Corporation 5.875% Fixed
+KMPB,Kemper Corporation 5.875% Fixed-Rate Reset Junior Subordinated Debentures due 2062
 KMPR,Kemper Corporation
 KMT,Kennametal Inc. Common Stock
 KMX,CarMax Inc
@@ -1433,14 +1433,14 @@ KNF,Knife Riv Holding Co. Common Stock
 KNOP,KNOT Offshore Partners LP Common Units representing Limited Partner Interests
 KNSL,"Kinsale Capital Group, Inc. Common Stock"
 KNTK,Kinetik Holdings Inc. Class A Common Stock
-KNX,Knight
-KO,Coca
+KNX,Knight-Swift Transportation Holdings Inc.
+KO,Coca-Cola Company (The) Common Stock
 KODK,Eastman Kodak Company Common New
 KOF,"Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares, each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)"
 KOP,Koppers Holdings Inc. Common Stock
 KOS,Kosmos Energy Ltd. Common Shares (DE)
 KPET,KPET Ultra Paceline Corporation Class A Ordinary Shares
-KPET.U,"KPET Ultra Paceline Corporation Units, each consisting of one Class A Ordinary Share and one"
+KPET.U,"KPET Ultra Paceline Corporation Units, each consisting of one Class A Ordinary Share and one-sixth of one Warrant"
 KPET.W,"KPET Ultra Paceline Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 KR,Kroger Company (The) Common Stock
 KRC,Kilroy Realty Corporation Common Stock
@@ -1451,11 +1451,11 @@ KRMN,Karman Holdings Inc. Common Stock
 KRO,Kronos Worldwide Inc Common Stock
 KRP,Kimbell Royalty Partners Common Units Representing Limited Partner Interests
 KRSP,Rice Acquisition Corporation 3 Class A Ordinary Shares
-KRSP.U,"Rice Acquisition Corporation 3 Units, each consisting of one Class A ordinary share, and one"
+KRSP.U,"Rice Acquisition Corporation 3 Units, each consisting of one Class A ordinary share, and one-sixth of one redeemable warrant"
 KRSP.W,"Rice Acquisition Corporation 3 Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 KSS,Kohl's Corporation Common Stock
 KT,KT Corporation Common Stock
-KTB,"Kontoor Brands, Inc. Common Stock "
+KTB,"Kontoor Brands, Inc. Common Stock"
 KTH,Structures Products Cp 8% CorTS Issued by Peco Energy Cap Tr II Preferred Stock
 KTN,Structured Products Corp 8.205% CorTS 8.205% Corporate Backed Trust Securities (CorTS)
 KVYO,"Klaviyo, Inc. Series A Common Stock"
@@ -1497,20 +1497,20 @@ LLY,Eli Lilly and Company Common Stock
 LMND,"Lemonade, Inc. Common Stock"
 LMT,Lockheed Martin Corporation Common Stock
 LNC,Lincoln National Corporation Common Stock
-LNC$D,"Lincoln National Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of 9.000% Non"
+LNC$D,"Lincoln National Corporation Depositary Shares Each Representing a 1/1,000th Interest in a Share of 9.000% Non-Cumulative Preferred Stock, Series D"
 LND,Brasilagro Brazilian Agric Real Estate Co Sponsored ADR (Brazil)
 LNG,"Cheniere Energy, Inc. Common Stock"
 LNN,Lindsay Corporation Common Stock
 LOAR,Loar Holdings Inc. Common Stock
 LOB,"Live Oak Bancshares, Inc. Common Stock"
-LOB$A,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non"
-LOB$B,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non"
+LOB$A,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock"
+LOB$B,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock"
 LOCL,Local Bounti Corporation Common Stock
 LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima ADS
 LOW,"Lowe's Companies, Inc. Common Stock"
 LPG,Dorian LPG Ltd. Common Stock
 LPL,"LG Display Co, Ltd AMERICAN DEPOSITORY SHARES"
-LPX,Louisiana
+LPX,Louisiana-Pacific Corporation Common Stock
 LRN,"Stride, Inc. Common Stock"
 LSPD,Lightspeed Commerce Inc. Subordinate Voting Shares
 LTC,"LTC Properties, Inc. Common Stock"
@@ -1522,18 +1522,18 @@ LUCK,Lucky Strike Entertainment Corporation Class A Common Stock
 LUV,Southwest Airlines Company Common Stock
 LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share"
 LVS,Las Vegas Sands Corp. Common Stock
-LW,"Lamb Weston Holdings, Inc. Common Stock "
+LW,"Lamb Weston Holdings, Inc. Common Stock"
 LXU,"LSB Industries, Inc. Common Stock"
 LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)
 LYG,Lloyds Banking Group Plc American Depositary Shares
 LYNX,Lyntris Inc. Common Stock
 LYV,"Live Nation Entertainment, Inc. Common Stock"
-LZB,La
+LZB,La-Z-Boy Incorporated Common Stock
 LZM,Lifezone Metals Limited Ordinary Shares
 LZM.W,Lifezone Metals Limited Warrants
 M,Macy's Inc Common Stock
 MA,Mastercard Incorporated Common Stock
-MAA,Mid
+MAA,"Mid-America Apartment Communities, Inc. Common Stock"
 MAC,Macerich Company (The) Common Stock
 MAGN,Magnera Corporation Common Stock
 MAIN,Main Street Capital Corporation Common Stock
@@ -1569,11 +1569,11 @@ MEI,"Methode Electronics, Inc. Common Stock"
 MER$K,"Bank of America Corporation Income Capital Obligation Notes initially due December 15, 2066"
 MET,"MetLife, Inc. Common Stock"
 MET$A,"MetLife, Inc. Preferred Series A Floating Rate"
-MET$E,"MetLife, Inc. Depositary Shares "
-MET$F,"MetLife, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.75% Non"
+MET$E,"MetLife, Inc. Depositary Shares"
+MET$F,"MetLife, Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.75% Non-Cumulative Preferred Stock, Series F"
 MFA,"MFA Financial, Inc."
 MFA$B,"MFA Financial, Inc. Preferred Series B"
-MFA$C,"MFA Financial, Inc. 6.50% Series C Fixed"
+MFA$C,"MFA Financial, Inc. 6.50% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
 MFAN,"MFA Financial, Inc. 8.875% Senior Notes due 2029"
 MFAO,"MFA Financial, Inc. 9.000% Senior Notes due 2029"
 MFC,Manulife Financial Corporation Common Stock
@@ -1609,7 +1609,7 @@ MITP,"TPG Mortgage Investment Trust, Inc. 9.500% Senior Notes due 2029"
 MITT,"TPG Mortgage Investment Trust, Inc. Common Stock"
 MITT$A,"TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock"
 MITT$B,"TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock"
-MITT$C,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed"
+MITT$C,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share"
 MITT$D,"TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock"
 MITT$E,"TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock"
 MIY,"Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock"
@@ -1627,7 +1627,7 @@ MMK,State Street Prime Money Market ETF
 MMKT,Texas Capital Government Money Market ETF
 MMM,3M Company Common Stock
 MMS,"Maximus, Inc. Common Stock"
-MMT,Aberdeen Multi
+MMT,Aberdeen Multi-Market Income Fund Common Shares of Beneficial Interest
 MMU,"Western Asset Managed Municipals Fund, Inc. Common Stock"
 MNR,Mach Natural Resources LP Common Units representing Limited Partner Interests
 MNSO,"MINISO Group Holding Limited American Depositary Shares, each representing four Ordinary Shares"
@@ -1655,11 +1655,11 @@ MS$A,Morgan Stanley Dep Shs repstg 1/1000 Pfd Ser A
 MS$E,Morgan Stanley DEPOSITARY SHARES REP 1/1000TH SHARES FIXED/FLTG PREFERRED STOCK SERIES E
 MS$F,Morgan Stanley Dep Shs Rpstg 1/1000th Int Prd Ser F Fxd to Flag
 MS$I,Morgan Stanley Depository Shares Representing 1/1000th Preferred Series 1 Fixed to Floating Non (Cum)
-MS$K,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of Fixed"
-MS$L,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.875% Non"
-MS$O,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.250% Non"
-MS$P,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.500% Non"
-MS$Q,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.625% Non"
+MS$K,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of Fixed-to-Floating Rate Non-Cumulative Preferred Stock,  Series K"
+MS$L,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.875% Non-Cumulative Preferred Stock, Series L"
+MS$O,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 4.250% Non-Cumulative Preferred Stock, Series O"
+MS$P,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.500% Non-Cumulative Preferred Stock, Series P"
+MS$Q,"Morgan Stanley Depositary Shares, each representing 1/1,000th of a share of 6.625% Non-Cumulative Preferred Stock, Series Q"
 MSA,MSA Safety Incorporated Common Stock
 MSB,Mesabi Trust Common Stock
 MSC,"Studio City International Holdings Limited American depositary shares, each representing four  Class A ordinary shares"
@@ -1674,20 +1674,20 @@ MSIF,"MSC Income Fund, Inc. Common Stock"
 MSM,"MSC Industrial Direct Company, Inc. Common Stock"
 MT,Arcelor Mittal NY Registry Shares NEW
 MTAL,Metals Acquisition Corp. II Class A Ordinary Shares
-MTAL.U,"Metals Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+MTAL.U,"Metals Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
 MTAL.W,"Metals Acquisition Corp. II Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 MTB,M&T Bank Corporation Common Stock
-MTB$H,M&T Bank Corporation Perpetual Fixed
-MTB$J,M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 7.500% Non
-MTB$K,M&T Bank Corporation Depositary Shares each representing a 1/400th interest in a share of Perpetual 6.350% Non
-MTB$L,M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 6.625% Non
-MTD,Mettler
+MTB$H,"M&T Bank Corporation Perpetual Fixed-to-Floating Rate Non-Cumulative Preferred Stock, Series H"
+MTB$J,"M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 7.500% Non-Cumulative Preferred Stock, Series J"
+MTB$K,"M&T Bank Corporation Depositary Shares each representing a 1/400th interest in a share of Perpetual 6.350% Non-Cumulative Preferred Stock, Series K"
+MTB$L,"M&T Bank Corporation Depositary Shares each representing a 1/400th ownership interest in a share of Perpetual 6.625% Non-Cumulative Preferred Stock, Series L"
+MTD,"Mettler-Toledo International, Inc. Common Stock"
 MTDR,Matador Resources Company Common Stock
 MTG,MGIC Investment Corporation Common Stock
 MTH,Meritage Homes Corporation Common Stock
 MTN,"Vail Resorts, Inc. Common Stock"
 MTNE,CH4 Natural Solutions Corporation Class A Ordinary Shares
-MTNE.U,"CH4 Natural Solutions Corporation Units, each consisting of one Class A ordinary share and one"
+MTNE.U,"CH4 Natural Solutions Corporation Units, each consisting of one Class A ordinary share and one-half of one Warrant"
 MTNE.W,"CH4 Natural Solutions Corporation Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share"
 MTR,Mesa Royalty Trust Common Stock
 MTRN,Materion Corporation
@@ -1712,9 +1712,9 @@ MYE,"Myers Industries, Inc. Common Stock"
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock"
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock"
 MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares
-MZYX.U,"MOZAYYX Acquisition Corp. Units, each consisting of one Class A ordinary share and one"
+MZYX.U,"MOZAYYX Acquisition Corp. Units, each consisting of one Class A ordinary share and one-quarter of one redeemable warrant"
 MZYX.W,"MOZAYYX Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
-NABL,N
+NABL,"N-able, Inc. Common Stock"
 NAC,Nuveen California Quality Municipal Income Fund
 NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest
 NAN,Nuveen New York Quality Municipal Income Fund Common Stock
@@ -1737,7 +1737,7 @@ NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Int
 NE,Noble Corporation plc A Ordinary Shares
 NE.A,Noble Corporation plc Tranche 2 Warrants
 NE.W,Noble Corporation plc Tranche 1 Warrants
-NEA,Nuveen AMT
+NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest
 NEE,"NextEra Energy, Inc. Common Stock"
 NEE$N,"NextEra Energy Capital Holdings Inc. Series N Junior Subordinated Debentures due March 1, 2079"
 NEE$S,"NextEra Energy, Inc. 7.299% Corporate Units"
@@ -1754,11 +1754,11 @@ NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Benefici
 NG,NovaGold Corp Voting Common Stock
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares"
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests
-NGL$B,NGL ENERGY PARTNERS LP 9.00% Class B Fixed
-NGL$C,NGL ENERGY PARTNERS LP 9.625% Class C Fixed
+NGL$B,NGL ENERGY PARTNERS LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests
+NGL$C,NGL ENERGY PARTNERS LP 9.625% Class C Fixed-to-Floating Rate Cumulative  Redeemable Perpetual Preferred Units representing  limited partner interests
 NGS,"Natural Gas Services Group, Inc. Common Stock"
 NGVC,"Natural Grocers by Vitamin Cottage, Inc. Common Stock"
-NGVT,Ingevity Corporation Common Stock 
+NGVT,Ingevity Corporation Common Stock
 NHI,"National Health Investors, Inc. Common Stock"
 NI,NiSource Inc Common Stock
 NIC,Nicolet Bankshares Inc. Common Stock
@@ -1768,21 +1768,21 @@ NIO,"NIO Inc. American depositary shares, each  representing one Class A ordinar
 NIQ,NIQ Global Intelligence plc Ordinary Shares
 NJR,NewJersey Resources Corporation Common Stock
 NKE,"Nike, Inc. Common Stock"
-NKX,Nuveen California AMT
+NKX,Nuveen California AMT-Free Quality Municipal Income Fund
 NL,"NLI Holdings, Inc. Common Stock"
 NLOP,Net Lease Office Properties Common Shares of Beneficial Interest
 NLY,Annaly Capital Management Inc. Common Stock
 NLY$F,Annaly Capital Management Inc 6.95% Series F
-NLY$G,Annaly Capital Management Inc 6.50% Series G Fixed
-NLY$J,Annaly Capital Management Inc. 8.875% Series J Fixed
-NMAI,Nuveen Multi
+NLY$G,Annaly Capital Management Inc 6.50% Series G Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+NLY$J,Annaly Capital Management Inc. 8.875% Series J Fixed-Rate Cumulative Redeemable Preferred Stock
+NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest
 NMAX,"Newsmax, Inc. Class B Common Stock"
 NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares
 NMG,Nouveau Monde Graphite Inc. Common Shares
 NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock"
 NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests
 NMR,Nomura Holdings Inc ADR American Depositary Shares
-NMS,Nuveen Minnesota Quality Municipal Income Fund 
+NMS,Nuveen Minnesota Quality Municipal Income Fund
 NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock
 NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share"
 NNI,"Nelnet, Inc. Common Stock"
@@ -1811,7 +1811,7 @@ NREF,"NexPoint Real Estate Finance, Inc. Common Stock"
 NREF$A,"NexPoint Real Estate Finance, Inc. 8.50% Series A Cumulative Redeemable Preferred Stock"
 NRG,"NRG Energy, Inc. Common Stock"
 NRGV,"Energy Vault Holdings, Inc. Common Stock"
-NRK,Nuveen New York AMT
+NRK,Nuveen New York AMT-Free Quality Municipal Income Fund
 NRP,Natural Resource Partners LP Limited Partnership
 NRT,North European Oil Royality Trust Common Stock
 NRUC,National Rural Utilities Cooperative Finance Corporation 5.500% Subordinated Notes due 2064 (Subordinated Deferrable Interest Notes)
@@ -1828,17 +1828,17 @@ NUE,Nucor Corporation Common Stock
 NUS,"Nu Skin Enterprises, Inc. Common Stock"
 NUV,"Nuveen Municipal Value Fund, Inc. Common Stock"
 NUVB,Nuvation Bio Inc. Class A Common Stock
-NUW,Nuveen AMT
-NVG,Nuveen AMT
+NUW,Nuveen AMT-Free Municipal Value Fund
+NVG,Nuveen AMT-Free Municipal Credit Income Fund
 NVGS,Navigator Gas plc Ordinary Shares
 NVO,Novo Nordisk A/S Common Stock
 NVR,"NVR, Inc. Common Stock"
 NVRI,Enviri Corporation Common Stock
 NVS,Novartis AG Common Stock
 NVST,Envista Holdings Corporation Common Stock
-NVT,nVent Electric plc Ordinary Shares 
+NVT,nVent Electric plc Ordinary Shares
 NWAX,New America Acquisition I Corp. Class A Common Stock
-NWAX.U,"New America Acquisition I Corp. Units, each consisting of one share of Class A Common Stock and one"
+NWAX.U,"New America Acquisition I Corp. Units, each consisting of one share of Class A Common Stock and one-half of one redeemable warrant"
 NWAX.W,"New America Acquisition I Corp. Warrants, each whole warrant is exercisable to purchase one share of Class A common stock"
 NWG,"NatWest Group plc American Depositary Shares, (each representing two (2) Ordinary Shares)"
 NWN,Northwest Natural Holding Company Common Stock
@@ -1851,7 +1851,7 @@ NXP,Nuveen Select Tax Free Income Portfolio Common Stock
 NXRT,"NexPoint Residential Trust, Inc. Common Stock"
 NYC,American Strategic Investment Co. Class A Common Stock
 NYT,New York Times Company (The) Common Stock
-NZF,Nuveen Municipal Credit Income Fund 
+NZF,Nuveen Municipal Credit Income Fund
 O,Realty Income Corporation Common Stock
 OAK$A,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units"
 OAK$B,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units"
@@ -1861,7 +1861,7 @@ OCAC,Ocean Capital Acquisition Corporation Ordinary Shares
 OCAC.R,"Ocean Capital Acquisition Corporation Rights, each entitling the holder to receive one ordinary share"
 OCAC.U,"Ocean Capital Acquisition Corporation Units, each consisting of one Class A Ordinary Share, one redeemable Warrant and one Right"
 OCAC.W,"Ocean Capital Acquisition Corporation Warrants, each exercisable for one ordinary share"
-ODC,Oil
+ODC,Oil-Dri Corporation Of America Common Stock
 OEC,Orion S.A. Common Shares
 OFG,OFG Bancorp Common Stock
 OFRM,"Once Upon a Farm, PBC Common Stock"
@@ -1870,7 +1870,7 @@ OGE,OGE Energy Corp Common Stock
 OGG,Osisko Gold Group Inc. Common Shares
 OGS,"ONE Gas, Inc. Common Stock"
 OHI,"Omega Healthcare Investors, Inc. Common Stock"
-OI,O
+OI,"O-I Glass, Inc. Common Stock"
 OIA,Invesco Municipal Income Opportunities Trust Common Stock
 OII,"Oceaneering International, Inc. Common Stock"
 OIS,"Oil States International, Inc. Common Stock"
@@ -1904,18 +1904,18 @@ OSCR,"Oscar Health, Inc. Class A Common Stock"
 OSG,"Octave Specialty Group, Inc. Common Stock"
 OSK,Oshkosh Corporation (Holding Company)Common Stock
 OTAI,Starlink AI Acquisition Corporation Ordinary Shares
-OTAI.R,"Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one"
-OTAI.U,"Starlink AI Acquisition Corporation Units, each consisting of one Ordinary Share, and one Right to receive one"
+OTAI.R,"Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share"
+OTAI.U,"Starlink AI Acquisition Corporation Units, each consisting of one Ordinary Share, and one Right to receive one-fourth (1/4) of one ordinary share"
 OTAX,Optimal Tax Managed Equity ETF
 OTF,Blue Owl Technology Finance Corp. Common Stock
-OTIS,Otis Worldwide Corporation Common Stock 
+OTIS,Otis Worldwide Corporation Common Stock
 OUT,OUTFRONT Media Inc. Common Stock
 OVV,Ovintiv Inc. (DE)
 OWL,Blue Owl Capital Inc. Class A Common Stock
 OWLT,"Owlet, Inc. Class A Common Stock"
 OXM,"Oxford Industries, Inc. Common Stock"
 OXY,Occidental Petroleum Corporation Common Stock
-OXY.W,Occidental Petroleum Corporation Warrants 
+OXY.W,Occidental Petroleum Corporation Warrants
 P,"Everpure, Inc. Class A common stock"
 PAAS,Pan American Silver Corp. Common Stock
 PAC,"Grupo Aeroportuario Del Pacifico, S.A. B. de C.V. Grupo Aeroportuario Del Pacifico, S.A. de C.V. (each representing 10 Series B shares)"
@@ -1925,7 +1925,7 @@ PAG,"Penske Automotive Group, Inc. Common Stock"
 PAGS,PagSeguro Digital Ltd. Class A Common Shares
 PAI,Western Asset Investment Grade Income Fund Inc.
 PAII,Pyrophyte Acquisition Corp. II Class A Ordinary Shares
-PAII.U,"Pyrophyte Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+PAII.U,"Pyrophyte Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 PAII.W,"Pyrophyte Acquisition Corp. II Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share"
 PAM,Pampa Energia S.A.
 PAR,PAR Technology Corporation Common Stock
@@ -1984,7 +1984,7 @@ PG,Procter & Gamble Company (The) Common Stock
 PGP,Pimco Global StocksPlus & Income Fund Common Shares of Beneficial Interest
 PGR,Progressive Corporation (The) Common Stock
 PGZ,Principal Real Estate Income Fund Common Shares of Beneficial Interest
-PH,Parker
+PH,Parker-Hannifin Corporation Common Stock
 PHG,Koninklijke Philips N.V. NY Registry Shares
 PHI,PLDT Inc. Sponsored ADR
 PHIN,PHINIA Inc. Common Stock
@@ -1998,7 +1998,7 @@ PINE$A,"Alpine Income Property Trust, Inc. 8.00% Series A Cumulative Redeemable 
 PINS,"Pinterest, Inc. Class A Common Stock"
 PIPR,Piper Sandler Companies Common Stock
 PJT,PJT Partners Inc. Class A Common Stock
-PK,Park Hotels & Resorts Inc. Common Stock 
+PK,Park Hotels & Resorts Inc. Common Stock
 PKE,Park Aerospace Corp. Common Stock
 PKG,Packaging Corporation of America Common Stock
 PKX,POSCO HOLDINGS INC. American Depositary Shares (Each representing 1/4th of a share of Common Stock)
@@ -2008,35 +2008,35 @@ PLGO,Pelagos Insurance Capital Limited Common Shares
 PLNT,"Planet Fitness, Inc. Common Stock"
 PLOW,"Douglas Dynamics, Inc. Common Stock"
 PLUN,Plutonian Acquisition Corp II Class A Ordinary Shares
-PLUN.R,"Plutonian Acquisition Corp II Rights, each entitling the holder to receive one"
-PLUN.U,"Plutonian Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one right entitling the holder to one"
+PLUN.R,"Plutonian Acquisition Corp II Rights, each entitling the holder to receive one-fourth of one Class A Ordinary Share"
+PLUN.U,"Plutonian Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one right entitling the holder to one-fourth of one Class A Ordinary Share"
 PM,Philip Morris International Inc Common Stock
 PML,Pimco Municipal Income Fund II Common Shares of Beneficial Interest
 PMM,Franklin Managed Municipal Income Trust Shares of Beneficial Interest
 PMMF,iShares Prime Money Market ETF
 PMO,Franklin Municipal Opportunities Trust Shares of Beneficial Interest
 PMT,PennyMac Mortgage Investment Trust Common Shares of Beneficial Interest
-PMT$A,PennyMac Mortgage Investment Trust 8.125% Series A Fixed
-PMT$B,PennyMac Mortgage Investment Trust 8.00% Series B Fixed
+PMT$A,PennyMac Mortgage Investment Trust 8.125% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Shares of Beneficial Interest
+PMT$B,PennyMac Mortgage Investment Trust 8.00% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Shares of Beneficial Interest
 PMT$C,PennyMac Mortgage Investment Trust 6.75% Series C Cumulative Redeemable Preferred Shares of Beneficial Interest
 PMTU,PennyMac Mortgage Investment Trust 8.50% Senior Notes due 2028
 PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030
 PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030
 PNAQ,Pinnacle Acquisition Corporation Class A Ordinary Shares
-PNAQ.R,"Pinnacle Acquisition Corporation Rights, each right entitling the holder to receive one"
+PNAQ.R,"Pinnacle Acquisition Corporation Rights, each right entitling the holder to receive one-eighth (1/8) of one Class A ordinary share"
 PNAQ.U,"Pinnacle Acquisition Corporation Units, each consisting of one Class A ordinary share and one right"
 PNC,"PNC Financial Services Group, Inc. (The) Common Stock"
 PNFP,"Pinnacle Financial Partners, Inc. Common stock"
-PNFP$A,"Pinnacle Financial Partners, Inc. Fixed"
-PNFP$B,"Pinnacle Financial Partners, Inc. Fixed"
-PNFP$C,"Pinnacle Financial Partners, Inc. Fixed"
+PNFP$A,"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+PNFP$B,"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series B"
+PNFP$C,"Pinnacle Financial Partners, Inc. Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C"
 PNI,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest
 PNNT,PennantPark Investment Corporation Common Stock
 PNR,Pentair plc. Ordinary Share
 PNW,Pinnacle West Capital Corporation Common Stock
 POR,Portland General Electric Co Common Stock
 PORT,Southport Acquisition Corp. II Class A Ordinary Shares
-PORT.U,"Southport Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+PORT.U,"Southport Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
 PORT.W,"Southport Acquisition Corp. II Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 POST,"Post Holdings, Inc. Common Stock"
 PPG,"PPG Industries, Inc. Common Stock"
@@ -2088,7 +2088,7 @@ PSO,"Pearson, Plc Common Stock"
 PSTL,"Postal Realty Trust, Inc. Class A Common Stock"
 PSUS,"Pershing Square USA, Ltd. Common Shares"
 PSX,Phillips 66 Common Stock
-PTA,Cohen & Steers Tax
+PTA,Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund Common Shares of Beneficial Interest
 PTY,Pimco Corporate & Income Opportunity Fund
 PUK,Prudential Public Limited Company Common Stock
 PUMP,ProPetro Holding Corp. Common Stock
@@ -2096,15 +2096,15 @@ PVH,PVH Corp. Common Stock
 PVL,Permianville Royalty Trust Units of Beneficial Interest
 PWR,"Quanta Services, Inc. Common Stock"
 PXED,"Phoenix Education Partners, Inc. Common Stock"
-PYT,PPlus Tr GSC
+PYT,PPlus Tr GSC-2 Tr Ctf Fltg Rate
 Q,"Qnity Electronics, Inc. Common Stock"
 QGEN,Qiagen N.V. Common Shares
 QLEP,Quantum Leap Acquisition Corp Class A Ordinary Shares
 QLEP.W,"Quantum Leap Acquisition Corp Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share"
 QRED,QuasarEdge Acquisition Corporation Ordinary Shares
-QRED.R,QuasarEdge Acquisition Corporation Rights to receive one
-QRED.U,"QuasarEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one right entitling the holder to receive one"
-QSPC,"Quantum Space, Inc. Class A"
+QRED.R,QuasarEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one Ordinary Share
+QRED.U,"QuasarEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one right entitling the holder to receive one-fourth (1/4) of one Ordinary Share"
+QSPC,"Quantum Space, Inc. Class A-1 Common Stock"
 QSR,Restaurant Brands International Inc. Common Shares
 QTWO,"Q2 Holdings, Inc. Common Stock"
 QUAD,"Quad Graphics, Inc Class A Common Stock"
@@ -2113,7 +2113,7 @@ QXO$B,"QXO, Inc.  Depositary Shares, each representing a 1/20th interest in a sh
 R,"Ryder System, Inc. Common Stock"
 RA,Brookfield Real Assets Income Fund Inc. Common Stock
 RAC,Rithm Acquisition Corp. Class A Ordinary Shares
-RAC.U,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one
+RAC.U,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one-third of one redeemable Warrant)
 RAC.W,"Rithm Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50"
 RACE,Ferrari N.V. Common Shares
 RAL,Ralliant Corporation Common Stock
@@ -2141,11 +2141,11 @@ REX,REX American Resources Corporation
 REXR,"Rexford Industrial Realty, Inc. Common Stock"
 REXR$B,"Rexford Industrial Realty, Inc. 5.875% Series B Cumulative Redeemable Preferred Stock"
 REXR$C,"Rexford Industrial Realty, Inc. 5.625% Series C Cumulative Redeemable Preferred Stock, par value $0.01 per share"
-REZI,"Resideo Technologies, Inc. Common Stock "
+REZI,"Resideo Technologies, Inc. Common Stock"
 RF,Regions Financial Corporation Common Stock
-RF$C,"Regions Financial Corporation Depositary Shares, each Representing a 1/40th Interest in a  Share of 5.700% Fixed"
-RF$E,"Regions Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.45% Non"
-RF$F,Regions Financial Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of Non
+RF$C,"Regions Financial Corporation Depositary Shares, each Representing a 1/40th Interest in a  Share of 5.700% Fixed-to-Floating Rate Non-Cumulative  Perpetual Preferred Stock, Series C"
+RF$E,"Regions Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.45% Non-Cumulative Perpetual Preferred Stock, Series E"
+RF$F,"Regions Financial Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of Non-Cumulative Perpetual Preferred Stock, Series F"
 RFI,"Cohen & Steers Total Return Realty Fund, Inc. Common Stock"
 RFL,"Rafael Holdings, Inc. Class B Common Stock"
 RFM,"RiverNorth Flexible Municipal Income Fund, Inc. Common Stock"
@@ -2155,17 +2155,17 @@ RGR,"Sturm, Ruger & Company, Inc. Common Stock"
 RGT,"Royce Global Trust, Inc. Common Stock"
 RH,RH Common Stock
 RHI,Robert Half Inc. Common Stock
-RHLD,Resolute Holdings Management Common Stock 
+RHLD,Resolute Holdings Management Common Stock
 RHP,"Ryman Hospitality Properties, Inc. (REIT)"
 RIG,Transocean Ltd (Switzerland) Common Stock
 RIO,Rio Tinto Plc Common Stock
 RITM,Rithm Capital Corp. Common Stock
-RITM$A,Rithm Capital Corp. 7.50% Series A Fixed
-RITM$B,Rithm Capital Corp. 7.125% Series B Fixed
-RITM$C,Rithm Capital Corp. 6.375% Series C Fixed
-RITM$D,Rithm Capital Corp. 7.00% Fixed
-RITM$E,Rithm Capital Corp. 8.75% Series E Fixed
-RITM$F,Rithm Capital Corp. 8.750% Series F Fixed
+RITM$A,Rithm Capital Corp. 7.50% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RITM$B,Rithm Capital Corp. 7.125% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RITM$C,Rithm Capital Corp. 6.375% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
+RITM$D,Rithm Capital Corp. 7.00% Fixed-Rate Reset Series D Cumulative Redeemable Preferred Stock
+RITM$E,Rithm Capital Corp. 8.75% Series E Fixed-Rate Cumulative Redeemable Preferred Stock
+RITM$F,Rithm Capital Corp. 8.750% Series F Fixed-Rate Reset Cumulative Redeemable Preferred Stock
 RIV,"RiverNorth Opportunities Fund, Inc. Common Stock"
 RIV$A,"RiverNorth Opportunities Fund, Inc. 6.00% Series A Perpetual Preferred Stock"
 RJF,"Raymond James Financial, Inc. Common Stock"
@@ -2181,7 +2181,7 @@ RMD,ResMed Inc. Common Stock
 RMI,"RiverNorth Opportunistic Municipal Income Fund, Inc. Common Stock"
 RMM,"RiverNorth Managed Duration Municipal Income Fund, Inc. Common Stock"
 RMMZ,"RiverNorth Managed Duration Municipal Income Fund II, Inc. Common Stock"
-RMT,Royce Micro
+RMT,"Royce Micro-Cap Trust, Inc. Common Stock"
 RNG,"RingCentral, Inc. Class A Common Stock"
 RNGR,"Ranger Energy Services, Inc. Class A Common Stock"
 RNP,"Cohen & Steers REIT and Preferred and Income Fund, Inc. Common Shares"
@@ -2196,7 +2196,7 @@ RONB,Baron First Principles ETF
 RPC,"Ridgepost Capital, Inc. Class A Common Stock"
 RPM,RPM International Inc. Common Stock
 RPT,Rithm Property Trust Inc. Common stock
-RPT$C,Rithm Property Trust Inc. 9.875% Series C Fixed
+RPT$C,Rithm Property Trust Inc. 9.875% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock
 RQI,Cohen & Steers Quality Income Realty Fund Inc Common Shares
 RRC,Range Resources Corporation Common Stock
 RRX,Regal Rexnord Corporation Common Stock
@@ -2210,10 +2210,10 @@ RTX,RTX Corporation Common Stock
 RVI,Robinhood Ventures Fund I Common Shares of Beneficial Interest
 RVII,Robinhood Ventures Fund II Common Shares of Beneficial Interest
 RVLV,"Revolve Group, Inc. Class A Common Stock"
-RVT,Royce Small
+RVT,"Royce Small-Cap Trust, Inc. Common Stock"
 RVTY,"Revvity, Inc. Common Stock"
 RWT,"Redwood Trust, Inc. Common Stock"
-RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed"
+RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock"
 RWT$B,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock"
 RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029"
 RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029"
@@ -2226,23 +2226,23 @@ RYAM,Rayonier Advanced Materials Inc. Common Stock
 RYAN,"Ryan Specialty Holdings, Inc. Class A Common Stock"
 RYN,Rayonier Inc. REIT Common Stock
 RYZ,Ryerson Holding Corporation Common Stock
-RZC,"Reinsurance Group of America, Incorporated 7.125% Fixed"
+RZC,"Reinsurance Group of America, Incorporated 7.125% Fixed-Rate Reset Subordinated Debentures due 2052"
 S,"SentinelOne, Inc. Class A Common Stock"
 SA,"Seabridge Gold, Inc. Common Shares New"
 SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest
 SAC,Safeguard Acquisition Corp. Class A Ordinary Shares
-SAC.U,"Safeguard Acquisition Corp. Units, each consisting of one Class A ordinary share and one"
+SAC.U,"Safeguard Acquisition Corp. Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant"
 SAC.W,"Safeguard Acquisition Corp. Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
-SAFE,Safehold Inc. New Common Stock 
+SAFE,Safehold Inc. New Common Stock
 SAGU,Shreya Acquisition Group Class A Ordinary Shares
-SAGU.R,"Shreya Acquisition Group Rights, each entitling the holder to receive one"
-SAGU.U,"Shreya Acquisition Group Units, each consisting of one Class A Ordinary Share, one redeemable warrant and one right entitling the holder to one"
+SAGU.R,"Shreya Acquisition Group Rights, each entitling the holder to receive one-fourth of one Class A Ordinary Share"
+SAGU.U,"Shreya Acquisition Group Units, each consisting of one Class A Ordinary Share, one redeemable warrant and one right entitling the holder to one-fourth of one Class A Ordinary Share"
 SAGU.W,"Shreya Acquisition Group Redeemable warrants, entitling the holder to purchase one Class A Ordinary Share at $11.50 per share"
 SAH,"Sonic Automotive, Inc. Common Stock"
 SAJ,Saratoga Investment Corp 8.00% Notes due 2027
 SAM,"Boston Beer Company, Inc. (The) Common Stock"
 SAMO,Samos Energy Acquisition Corporation Class A Ordinary Shares
-SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one"
+SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant"
 SAMO.W,"Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share"
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)"
 SAP,SAP  SE ADS
@@ -2258,11 +2258,11 @@ SB$D,"Safe Bulkers, Inc Perpetual Preferred Series D (Marshall Islands)"
 SBH,"Sally Beauty Holdings, Inc. (Name to be changed from Sally Holdings, Inc.) Common Stock"
 SBI,Western Asset Intermediate Muni Fund Inc Common Stock
 SBR,Sabine Royalty Trust Common Stock
-SBS,Companhia de saneamento Basico Do Estado De Sao Paulo 
+SBS,Companhia de saneamento Basico Do Estado De Sao Paulo
 SBSI,"Southside Bancshares, Inc. Common Stock"
-SBSW,D/B/A Sibanye
+SBSW,D/B/A Sibanye-Stillwater Limited ADS
 SBXE,SilverBox Corp V Class A Ordinary Shares
-SBXE.U,"SilverBox Corp V Units, each consisting of one Class A Ordinary Share and one"
+SBXE.U,"SilverBox Corp V Units, each consisting of one Class A Ordinary Share and one-third of one redeemable warrant"
 SBXE.W,"SilverBox Corp V Redeemable warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50"
 SCCO,Southern Copper Corporation Common Stock
 SCD,LMP Capital and Income Fund Inc. Common Stock
@@ -2271,8 +2271,8 @@ SCE$L,SCE TRUST VI
 SCE$M,SCE Trust VII 7.50% Trust Preference Securities
 SCE$N,SCE Trust VIII 6.95% Trust Preference Securities
 SCHW,Charles Schwab Corporation (The) Common Stock
-SCHW$D,The Charles Schwab Corporation Depositary Shares each representing 1/40th interest in a share of 5.95% Non
-SCHW$J,"The Charles Schwab Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.450% Non"
+SCHW$D,"The Charles Schwab Corporation Depositary Shares each representing 1/40th interest in a share of 5.95% Non-Cumulative Perpetual Preferred Stock, Series D"
+SCHW$J,"The Charles Schwab Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.450% Non-Cumulative Perpetual Preferred Stock, Series J"
 SCI,Service Corporation International Common Stock
 SCL,Stepan Company Common Stock
 SCM,Stellus Capital Investment Corporation Common Stock
@@ -2282,31 +2282,31 @@ SDHY,PGIM Short Duration High Yield Opportunities Fund Common Shares
 SDRL,Seadrill Limited Common Shares
 SE,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share"
 SEAL$A,Seapeak LLC 9.00% Series A Cumulative Redeemable Perpetual Preferred Units
-SEAL$B,Seapeak LLC 8.50% Series B Fixed
+SEAL$B,Seapeak LLC 8.50% Series B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units
 SECZ,Securitize Corp. Common Stock
 SEG,Seaport Entertainment Group Inc. Common Stock
 SEI,"Solaris Energy Infrastructure, Inc. Class A Common Stock"
 SES,SES AI Corporation Class A Common Stock
 SF,Stifel Financial Corporation Common Stock
-SF$B,"Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th  Interest in a Share of 6.25% Non"
+SF$B,"Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th  Interest in a Share of 6.25% Non-Cumulative  Preferred Stock, Series B"
 SF$C,"Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th Interest in a Share of 6.125% Non Cumulative Preferred Stock, Series C"
-SF$D,"Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th Interest in a Share of 4.50% Non"
+SF$D,"Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th Interest in a Share of 4.50% Non-Cumulative Preferred Stock, Series D"
 SFB,Stifel Financial Corporation 5.20% Senior Notes due 2047
 SFBS,"ServisFirst Bancshares, Inc. Common Stock"
 SFL,SFL Corporation Ltd
 SG,"Sweetgreen, Inc. Class A Common Stock"
 SGHC,Super Group (SGHC) Limited Ordinary Shares
 SGI,Somnigroup International Inc. Common Stock
-SGOV,iShares 0
+SGOV,iShares 0-3 Month Treasury Bond ETF
 SGU,Star Group L.P. Common Stock
 SHAK,"Shake Shack, Inc. Class A Common Stock"
-SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) 
+SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares)
 SHG,Shinhan Financial Group Co Ltd American Depositary Shares
 SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. Common Shares"
 SHO$H,"Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock"
 SHO$I,"Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock"
-SHV,iShares 0
-SHW,Sherwin
+SHV,iShares 0-1 Year Treasury Bond ETF
+SHW,Sherwin-Williams Company (The) Common Stock
 SI,"Shoulder Innovations, Inc. Common Stock"
 SID,Companhia Siderurgica Nacional S.A. Common Stock
 SIG,Signet Jewelers Limited Common Shares
@@ -2338,14 +2338,14 @@ SMBK,"SmartFinancial, Inc. Common Stock"
 SMC,Summit Midstream Corporation Common Stock
 SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares"
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)
-SMG,Scotts Miracle
-SMHI,SEACOR Marine Holdings Inc. Common Stock 
+SMG,Scotts Miracle-Gro Company (The) Common Stock
+SMHI,SEACOR Marine Holdings Inc. Common Stock
 SMP,"Standard Motor Products, Inc. Common Stock"
 SMR,NuScale Power Corporation Class A Common Stock
 SMRT,"SmartRent, Inc. Class A Common Stock"
 SMWB,Similarweb Ltd. Ordinary Shares
 SN,"SharkNinja, Inc. Ordinary Shares"
-SNA,Snap
+SNA,Snap-On Incorporated Common Stock
 SNAP,Snap Inc. Class A Common Stock
 SNDA,"Sonida Senior Living, Inc. Common Stock"
 SNDR,"Schneider National, Inc. Common Stock"
@@ -2363,11 +2363,11 @@ SOLV,Solventum Corporation Common Stock
 SOMN,Southern Company (The) 2025 Series A Corporate Units
 SON,Sonoco Products Company Common Stock
 SONN,Southern Company (The) 2026 Series A Corporate Units
-SONY,Sony Group Corporation American Depositary Shares 
+SONY,Sony Group Corporation American Depositary Shares
 SOR,"Source Capital, Inc. Cmn Shs of BI"
 SOS,SOS Limited Class A Ordinary Shares
 SOUL,Soulpower Acquisition Corporation Class A Ordinary Shares
-SOUL.R,"Soulpower Acquisition Corporation Rights, each right entitling the holder to receive one"
+SOUL.R,"Soulpower Acquisition Corporation Rights, each right entitling the holder to receive one-tenth (1/10) of one Class A Ordinary Share"
 SOUL.U,"Soulpower Acquisition Corporation Units, each consisting of one Class A ordinary share and one right"
 SPB,"Spectrum Brands Holdings, Inc. Common Stock"
 SPCE,"Virgin Galactic Holdings, Inc. Common Stock"
@@ -2417,7 +2417,7 @@ STM,STMicroelectronics N.V. Common Stock
 STN,Stantec Inc Common Stock
 STNG,Scorpio Tankers Inc. Common Shares
 STT,State Street Corporation Common Stock
-STT$G,"State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed"
+STT$G,"State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative"
 STUB,"StubHub Holdings, Inc. Class A Common Stock"
 STVN,Stevanato Group S.p.A. Ordinary Shares
 STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc."
@@ -2436,8 +2436,8 @@ SXC,"SunCoke Energy, Inc. Common Stock"
 SXI,Standex International Corporation Common Stock
 SXT,Sensient Technologies Corporation Common Stock
 SYF,Synchrony Financial Common Stock
-SYF$A,"Synchrony Financial Depositary Shares, each Representing a 1/40th Interest in a Share of 5.625% Fixed Rate Non"
-SYF$B,Synchrony Financial Depositary Shares Each Representing a 1/40th Interest in a Share of 8.250% Fixed Rate Reset Non
+SYF$A,"Synchrony Financial Depositary Shares, each Representing a 1/40th Interest in a Share of 5.625% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A"
+SYF$B,"Synchrony Financial Depositary Shares Each Representing a 1/40th Interest in a Share of 8.250% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
 SYK,Stryker Corporation Common Stock
 SYY,Sysco Holdings Corporation Common Stock
 T,AT&T Inc.
@@ -2474,18 +2474,18 @@ TECK,Teck Resources Ltd Ordinary Shares
 TEI,"Templeton Emerging Markets Income Fund, Inc. Common Stock"
 TEL,TE Connectivity plc Ordinary Shares
 TEN,Tsakos Energy Navigation Ltd Common Shares
-TEN$E,Tsakos Energy Navigation Ltd Series E Fixed
-TEN$F,Tsakos Energy Navigation Ltd Series F Fixed
+TEN$E,"Tsakos Energy Navigation Ltd Series E Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Shares, par value $1.00"
+TEN$F,"Tsakos Energy Navigation Ltd Series F Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Shares, par value $1.00"
 TEO,Telecom Argentina SA
 TEVA,Teva Pharmaceutical Industries Limited Ordinary Shares
 TEX,Terex Corporation Common Stock
 TFC,Truist Financial Corporation Common Stock
 TFC$I,Truist Financial Corporation Depositary Shares
-TFC$O,"Truist Financial Corporation Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series O Non"
-TFC$R,"Truist Financial Corporation Depositary Shares, each representing 1/1,000th interest in a share of Series R Non"
+TFC$O,"Truist Financial Corporation Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series O Non-Cumulative Perpetual Preferred Stock"
+TFC$R,"Truist Financial Corporation Depositary Shares, each representing 1/1,000th interest in a share of Series R Non-Cumulative Perpetual Preferred Stock"
 TFII,TFI International Inc. Common Shares
 TFIN,"Triumph Financial, Inc. Common Stock"
-TFIN$,"Triumph Financial, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 7.125% Series C Fixed"
+TFIN$,"Triumph Financial, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 7.125% Series C Fixed-Rate Non-Cumulative Perpetual Preferred Stock"
 TFPM,Triple Flag Precious Metals Corp. Common Shares
 TFX,Teleflex Incorporated Common Stock
 TG,Tredegar Corporation Common Stock
@@ -2503,7 +2503,7 @@ THO,"Thor Industries, Inc. Common Stock"
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest
 THW,abrdn World Healthcare Fund Shares of Beneficial Interest
 TIC,"TIC Solutions, Inc. Common Stock"
-TIMB,TIM S.A. American Depositary Shares (Each representing 5 Common Shares) 
+TIMB,TIM S.A. American Depositary Shares (Each representing 5 Common Shares)
 TISI,"Team, Inc. Common Stock"
 TJX,"TJX Companies, Inc. (The) Common Stock"
 TK,Teekay Corporation Ltd. Common Stock
@@ -2532,7 +2532,7 @@ TPYP,Tortoise North American Pipeline ETF
 TPZ,Tortoise Electrification Infrastructure ETF
 TR,"Tootsie Roll Industries, Inc. Common Stock"
 TRAD,APEX Tech Acquisition Inc. Ordinary Shares
-TRAD.R,"APEX Tech Acquisition Inc. Rights, each entitling the holder to receive one"
+TRAD.R,"APEX Tech Acquisition Inc. Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share"
 TRAD.U,"APEX Tech Acquisition Inc. Units, each consisting of one Class A ordinary share and one right to receive one sixth (1/6) of a Class A ordinary share"
 TRAK,"ReposiTrak, Inc. Common Stock"
 TRC,Tejon Ranch Co Common Stock
@@ -2598,8 +2598,8 @@ UE,Urban Edge Properties Common Shares of Beneficial Interest
 UFI,"Unifi, Inc. New Common Stock"
 UGI,UGI Corporation Common Stock
 UGP,Ultrapar Participacoes S.A. (New) American Depositary Shares (Each representing one Common Share)
-UHAL,U
-UHAL.B,U
+UHAL,U-Haul Holding Company Common Stock
+UHAL.B,U-Haul Holding Company Series N Non-Voting Common Stock
 UHS,"Universal Health Services, Inc. Common Stock"
 UHT,Universal Health Realty Income Trust Common Stock
 UI,Ubiquiti Inc. Common Stock
@@ -2618,14 +2618,14 @@ UNP,Union Pacific Corporation Common Stock
 UP,Wheels Up Experience Inc. Class A Common Stock
 UPS,"United Parcel Service, Inc. Common Stock"
 URI,"United Rentals, Inc. Common Stock"
-USA,Liberty All
+USA,Liberty All-Star Equity Fund Common Stock
 USB,U.S. Bancorp Common Stock
-USB$A,"U.S. Bancorp Depositary Shares, Each representing a 1/100th interest in a share of Series A Non"
+USB$A,"U.S. Bancorp Depositary Shares, Each representing a 1/100th interest in a share of Series A Non-CumulativePerpetual Pfd Stock"
 USB$H,U.S. Bancorp Depositary Shares repstg 1/1000th Pfd Ser B
-USB$P,"U.S. Bancorp Depositary Shares each representing a 1/1,000th interest in a share of Series K Non"
-USB$Q,"U.S. Bancorp Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series L Non"
-USB$R,"U.S. Bancorp Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series M Non"
-USB$S,"U.S. Bancorp Depositary Shares, each representing a 1/1,000th interest in a share of Series O Non"
+USB$P,"U.S. Bancorp Depositary Shares each representing a 1/1,000th interest in a share of Series K Non-Cumulative Perpetual Preferred Stock"
+USB$Q,"U.S. Bancorp Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series L Non-Cumulative Perpetual Preferred Stock"
+USB$R,"U.S. Bancorp Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Series M Non-Cumulative Perpetual Preferred Stock"
+USB$S,"U.S. Bancorp Depositary Shares, each representing a 1/1,000th interest in a share of Series O Non-Cumulative Perpetual Preferred Stock"
 USFD,US Foods Holding Corp. Common Stock
 USNA,"USANA Health Sciences, Inc. Common Stock"
 USPH,"U.S. Physical Therapy, Inc. Common Stock"
@@ -2646,21 +2646,21 @@ VBF,Invesco Bond Fund Common Stock
 VCV,Invesco California Value Municipal Income Trust Common Stock
 VCX,"Fundrise Innovation Fund, LLC Common Shares of Limited Liability Company Interests"
 VECA,Vernal Capital Acquisition Corp. Ordinary Shares
-VECA.R,"Vernal Capital Acquisition Corp. Rights, each right entitling the holder to receive one"
+VECA.R,"Vernal Capital Acquisition Corp. Rights, each right entitling the holder to receive one-fourth (1/4) of one Ordinary Share"
 VECA.U,"Vernal Capital Acquisition Corp. Units, each consisting of one ordinary share and one right"
 VEEV,Veeva Systems Inc. Class A Common Stock
 VEL,"Velocity Financial, Inc. Common Stock"
 VET,Vermilion Energy Inc. Common (Canada)
 VFC,V.F. Corporation Common Stock
 VG,"Venture Global, Inc. Class A common stock"
-VGI,Virtus Global Multi
+VGI,Virtus Global Multi-Sector Income Fund Common Shares of Beneficial Interest
 VGM,Invesco Trust for Investment Grade Municipals Common Stock (DE)
 VGNT,Versigent PLC Ordinary Shares
 VHI,"Valhi, Inc. Common Stock"
 VIA,"Via Transportation, Inc. Class A Common Stock"
 VICI,VICI Properties Inc. Common Stock
 VII,Viking Acquisition Corp. II Class A Ordinary Shares
-VII.U,"Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+VII.U,"Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one Warrant"
 VII.W,Viking Acquisition Corp. II Warrants to purchase one Class A Ordinary Share
 VIK,Viking Holdings Ltd Ordinary Shares
 VIPS,"Vipshop Holdings Limited American Depositary Shares, each representing two ordinary shares"
@@ -2672,7 +2672,7 @@ VLN,Valens Semiconductor Ltd. Ordinary Shares
 VLO,Valero Energy Corporation Common Stock
 VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates"
 VLT,Invesco High Income Trust II
-VLTO,Veralto Corp Common Stock 
+VLTO,Veralto Corp Common Stock
 VMC,Vulcan Materials Company (Holding Company) Common Stock
 VMI,"Valmont Industries, Inc. Common Stock"
 VMO,Invesco Municipal Opportunity Trust Common Stock
@@ -2682,10 +2682,10 @@ VNO$L,Vornado Realty Trust Pfd Ser L %
 VNO$M,"Vornado Realty Trust 5.25% Series M Cumulative Redeemable Preferred Shares of Beneficial Interest, liquidation preference $25.00 per share, no par value per share"
 VNO$N,"Vornado Realty Trust 5.25% Series N Cumulative Redeemable Preferred Shares of Beneficial Interest, liquidation preference $25.00 per share"
 VNO$O,"Vornado Realty Trust 4.45% Series O Cumulative Redeemable Preferred Shares, Liquidation Preference $25.00 Per Share"
-VNT,Vontier Corporation Common Stock 
+VNT,Vontier Corporation Common Stock
 VOC,VOC Energy Trust Units of Beneficial Interest
 VOYA,"Voya Financial, Inc. Common Stock"
-VOYA$B,"Voya Financial, Inc. Depositary Shares, each representing a 1/40th interest in a share of 5.35% Fixed"
+VOYA$B,"Voya Financial, Inc. Depositary Shares, each representing a 1/40th interest in a share of 5.35% Fixed-Rate Reset Non-Cumulative Preferred Stock, Series B"
 VOYG,"Voyager Technologies, Inc. Class A Common Stock"
 VPG,"Vishay Precision Group, Inc. Common Stock"
 VPV,Invesco Pennsylvania Value Municipal Income Trust Common Stock (DE)
@@ -2694,7 +2694,7 @@ VRTS,"Virtus Investment Partners, Inc. Common Stock"
 VSH,"Vishay Intertechnology, Inc. Common Stock"
 VST,Vistra Corp. Common Stock
 VSTS,Vestis Corporation Common Stock
-VSXY,Victorias Secret & Co. Common Stock 
+VSXY,Victorias Secret & Co. Common Stock
 VTEX,VTEX Class A Common Shares
 VTMX,"Corporacion Inmobiliaria Vesta, S.A.B de C.V. American Depositary Shares, each representing ten (10) Common Shares"
 VTN,Invesco Trust for Investment Grade New York Municipals Common Stock
@@ -2711,7 +2711,7 @@ VZ,Verizon Communications Inc. Common Stock
 W,Wayfair Inc. Class A Common Stock
 WAB,Westinghouse Air Brake Technologies Corporation Common Stock
 WAL,Western Alliance Bancorporation Common Stock (DE)
-WAL$A,"Western Alliance Bancorporation Depositary Shares, Each Representing a 1/400th Interest in a Share of 4.250% Fixed"
+WAL$A,"Western Alliance Bancorporation Depositary Shares, Each Representing a 1/400th Interest in a Share of 4.250% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series A"
 WAT,Waters Corporation Common Stock
 WBI,WaterBridge Infrastructure LLC Class A Shares Representing Limited Liability Company Interests
 WBIY,WBI Power Factor High Dividend ETF
@@ -2726,30 +2726,30 @@ WEA,Western Asset Bond Fund Share of Beneficial Interest
 WEC,"WEC Energy Group, Inc. Common Stock"
 WELL,Welltower Inc. Common Stock
 WENC,West Enclave Merger Corp. Ordinary Shares
-WENC.R,"West Enclave Merger Corp. Rights, each Right to acquire one"
-WENC.U,"West Enclave Merger Corp. Units, each consisting of one Ordinary Share and one Right to acquire one"
+WENC.R,"West Enclave Merger Corp. Rights, each Right to acquire one-tenth (1/10) of one Ordinary Share"
+WENC.U,"West Enclave Merger Corp. Units, each consisting of one Ordinary Share and one Right to acquire one-tenth (1/10) of one Ordinary Share"
 WES,"Western Midstream Partners, LP Common Units Representing Limited Partner Interests"
 WEX,WEX Inc. common stock
 WF,Woori Financial Group Inc. American Depositary Shares (each representing three (3) shares of Common Stock)
 WFC,Wells Fargo & Company Common Stock
-WFC$A,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non"
-WFC$C,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non"
-WFC$D,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in  a share of Non"
-WFC$L,Wells Fargo & Company 7.50% Non
-WFC$Y,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non"
-WFC$Z,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non"
+WFC$A,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series AA"
+WFC$C,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series CC"
+WFC$D,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in  a share of Non-Cumulative Perpetual Class A Preferred Stock, Series DD"
+WFC$L,"Wells Fargo & Company 7.50% Non-Cumulative Perpetual Convertible Class A Preferred Stock, Series L"
+WFC$Y,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Y"
+WFC$Z,"Wells Fargo & Company Depositary Shares, each representing a 1/1,000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Z"
 WFG,West Fraser Timber Co. Ltd Common stock
 WGO,"Winnebago Industries, Inc. Common Stock"
-WH,"Wyndham Hotels & Resorts, Inc. Common Stock "
+WH,"Wyndham Hotels & Resorts, Inc. Common Stock"
 WHD,"Cactus, Inc. Class A Common Stock"
 WHG,Westwood Holdings Group Inc Common Stock
 WHK,WhiteHawk Minerals Corp Class A Common Stock
 WHR,Whirlpool Corporation Common Stock
 WHR$A,"Whirlpool Corporation Depositary Shares, each representing a 1/20th interest in a share of 8.50% Series A Mandatory Convertible Preferred Stock"
-WIA,Western Asset Inflation
-WINN,Harbor Long
+WIA,Western Asset Inflation-Linked Income Fund
+WINN,Harbor Long-Term Growers ETF
 WIT,Wipro Limited Common Stock
-WIW,Western Asset Inflation
+WIW,Western Asset Inflation-Linked Opportunities & Income Fund
 WK,Workiva Inc. Class A Common Stock
 WKC,World Kinect Corporation Common Stock
 WLK,Westlake Corporation Common Stock
@@ -2765,8 +2765,8 @@ WNC,Wabash National Corporation Common Stock
 WOLF,"Wolfspeed, Inc. Common Stock New"
 WOR,"Worthington Enterprises, Inc. Common Shares"
 WPAC,White Pearl Acquisition Corp. Class A Ordinary Shares
-WPAC.R,"White Pearl Acquisition Corp. Rights, each right entitles the holder to receive one"
-WPAC.U,"White Pearl Acquisition Corp. Units, each consisting of one Class A ordinary share and one right to receive one"
+WPAC.R,"White Pearl Acquisition Corp. Rights, each right entitles the holder to receive one-fifth of one Class A ordinary share upon consummation of the initial business combination"
+WPAC.U,"White Pearl Acquisition Corp. Units, each consisting of one Class A ordinary share and one right to receive one-fifth (1/5) of one Class A ordinary share"
 WPC,W. P. Carey Inc. REIT
 WPM,Wheaton Precious Metals Corp Common Shares (Canada)
 WPP,WPP plc American Depositary Shares
@@ -2777,7 +2777,7 @@ WRB$G,W.R. Berkley Corporation 4.25% Subordinated Debentures due 2060
 WRB$H,W.R. Berkley Corporation 4.125% Subordinated Debentures due 2061
 WRBY,Warby Parker Inc. Class A Common Stock
 WS,"Worthington Steel, Inc. Common Shares"
-WSM,Williams
+WSM,"Williams-Sonoma, Inc. Common Stock (DE)"
 WSO,"Watsco, Inc. Common Stock"
 WSO.B,"Watsco, Inc. Class B Common Stock"
 WST,"West Pharmaceutical Services, Inc. Common Stock"
@@ -2791,13 +2791,13 @@ WU,Western Union Company (The) Common Stock
 WWW,"Wolverine World Wide, Inc. Common Stock"
 WY,Weyerhaeuser Company Common Stock
 XFLH,XFLH Capital Corporation Ordinary Shares
-XFLH.R,XFLH Capital Corporation Rights to receive one
+XFLH.R,XFLH Capital Corporation Rights to receive one-seventh (1/7) of one Ordinary Share
 XFLH.U,"XFLH Capital Corporation Units, each consisting of one Ordinary Share and one Right"
 XFLT,XAI Floating Rate & Alternative Income Trust Common Shares of Beneficial Interest
 XHR,"Xenia Hotels & Resorts, Inc. Common Stock"
 XIFR,"XPLR Infrastructure, LP Common Units representing limited partner interests"
 XOM,ExxonMobil Holdings Corporation Common Stock
-XPER,Xperi Inc. Common Stock 
+XPER,Xperi Inc. Common Stock
 XPEV,"XPeng Inc. American depositary shares, each representing two Class A ordinary shares"
 XPO,"XPO, Inc. Common Stock"
 XPOF,"Xponential Fitness, Inc. Class A Common Stock"
@@ -2813,7 +2813,7 @@ XYZ,"Block, Inc. Class A Common Stock,"
 XZO,"Exzeo Group, Inc. Common Stock"
 YALA,"Yalla Group Limited American Depositary Shares, each representing one Class A Ordinary Share"
 YCY,AA Mission Acquisition Corp. II Class A Ordinary Shares
-YCY.U,"AA Mission Acquisition Corp. II Units, each consisting of one Class A ordinary share and one"
+YCY.U,"AA Mission Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-half of one warrant"
 YCY.W,"AA Mission Acquisition Corp. II Warrants, each whole warrant entitles to purchase one Class A ordinary share at a price of $11.50 per share"
 YELP,Yelp Inc. Common Stock
 YETI,"YETI Holdings, Inc. Common Stock"
@@ -2833,7 +2833,7 @@ ZGN,Ermenegildo Zegna N.V. Ordinary Shares
 ZH,"Zhihu Inc. American Depositary Shares, each representing three (3) Class A Ordinary Shares"
 ZIM,ZIM Integrated Shipping Services Ltd. Ordinary Shares
 ZIP,"ZipRecruiter, Inc. Class A Common Stock"
-ZKH,"ZKH Group Limited American Depositary Shares, each representing thirty"
+ZKH,"ZKH Group Limited American Depositary Shares, each representing thirty-five (35) Class A Ordinary Shares"
 ZTO,"ZTO Express (Cayman) Inc. American Depositary Shares, each representing one Class A ordinary share."
 ZTR,Virtus Total Return Fund Inc.
 ZTS,Zoetis Inc. Class A Common Stock

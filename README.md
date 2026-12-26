@@ -1,17 +1,17 @@
 <a className="gh-badge" href="https://datahub.io/core/nyse-other-listings"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Ticker symbols and names of every security listed on the New York Stock Exchange and the other U.S. exchanges outside Nasdaq (NYSE American, NYSE Arca, Cboe), updated daily from Nasdaq's symbol directory. About three in five are exchange-traded funds; the NYSE itself lists mostly company shares.
+Ticker symbols and names of every security listed on the New York Stock Exchange and the other U.S. exchanges outside Nasdaq (NYSE American, NYSE Arca, Cboe and the Texas Stock Exchange), updated daily from Nasdaq's symbol directory. About three in five are exchange-traded funds; the NYSE itself lists mostly company shares.
 
 ## Data
 
-Data and documentation are available on [NASDAQ's official webpage](http://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs). Data is updated regularly on the FTP site.
+Data and documentation are available on [NASDAQ's official webpage](http://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs).
 
 The file used in this repository:
-* [Other Exchanges Listed Securities](ftp://ftp.nasdaqtrader.com/symboldirectory/otherlisted.txt)
+* [Other Exchanges Listed Securities](https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt)
 
 Notes:
 
-* Company Name is a parsed field using the Security Name field.
+* Company Name is the part of Security Name before the first " - ". Most NYSE names have no such break, so they keep the type of share ("Common Stock").
 * Test Listings are excluded in the final dataset
 
 ## Preparation
