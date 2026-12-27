@@ -212,7 +212,7 @@ def _description(other):
     nyse_etf = int((is_nyse & is_etf).sum())
     arca = int(is_arca.sum())
     arca_other = int((is_arca & ~is_etf).sum())
-    lead = (f'NYSE Arca lists {_say(arca)} securities, and all but {_say(arca_other)} are funds. '
+    lead = (f'NYSE Arca lists {_say(arca)} securities, and all but {_say(arca_other)} are ETFs. '
             f'The New York Stock Exchange itself lists {_say(nyse)}, and only {_say(nyse_etf)} are.')
     return lead + ' ' + PACKAGE_DESCRIPTION_TAIL
 

@@ -1,5 +1,5 @@
 {
-    "description": "NYSE Arca lists about 2,800 securities, and all but 13 are funds. The New York Stock Exchange itself lists about 2,800, and only 72 are. Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, updated daily from Nasdaq's symbol directory.",
+    "description": "NYSE Arca lists about 2,800 securities, and all but 13 are ETFs. The New York Stock Exchange itself lists about 2,800, and only 72 are. Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, updated daily from Nasdaq's symbol directory.",
     "licenses": [
         {
             "name": "ODC-PDDL-1.0",

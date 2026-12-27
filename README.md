@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/nyse-other-listings"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-In December 2026 NYSE Arca listed about 2,800 securities, and all but 13 were funds. The New York Stock Exchange itself listed about as many, and only 72 were.
+In December 2026 NYSE Arca listed about 2,800 securities, and all but 13 were ETFs. The New York Stock Exchange itself listed about as many, and only 72 were.
 
 Ticker symbols and names of every security listed on the New York Stock Exchange and the other U.S. exchanges outside Nasdaq (NYSE American, NYSE Arca, Cboe and the Texas Stock Exchange), updated daily from Nasdaq's symbol directory. About three in five are exchange-traded funds; the NYSE itself lists mostly company shares.
 
