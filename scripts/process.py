@@ -207,14 +207,13 @@ def _say(n):
 def _description(other):
     is_etf = other['ETF'].astype(str).str.upper().isin(['Y', 'TRUE'])
     is_nyse = other['Exchange'] == 'N'
-    total = len(other)
-    etf_pct = round(100 * is_etf.sum() / total) if total else 0
+    is_arca = other['Exchange'] == 'P'
     nyse = int(is_nyse.sum())
     nyse_etf = int((is_nyse & is_etf).sum())
-    total_s = _say(total)
-    lead = (f'{total_s[0].upper()}{total_s[1:]} securities are listed on U.S. exchanges other than Nasdaq, '
-            f'and {etf_pct}% are exchange-traded funds. The New York Stock Exchange itself lists '
-            f'{_say(nyse)}, only {_say(nyse_etf)} of them ETFs.')
+    arca = int(is_arca.sum())
+    arca_other = int((is_arca & ~is_etf).sum())
+    lead = (f'NYSE Arca lists {_say(arca)} securities, and all but {_say(arca_other)} are funds. '
+            f'The New York Stock Exchange itself lists {_say(nyse)}, and only {_say(nyse_etf)} are.')
     return lead + ' ' + PACKAGE_DESCRIPTION_TAIL
 
 
