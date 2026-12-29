@@ -1082,6 +1082,7 @@ CAVA,"CAVA Group, Inc. Common Stock","CAVA Group, Inc. Common Stock",N,CAVA,N,10
 CAYN,Calamos Least-Of Autocallable Income ETF,Calamos Least-Of Autocallable Income ETF,P,CAYN,Y,100,N,CAYN
 CB,Chubb Limited  Common Stock,Chubb Limited  Common Stock,N,CB,N,40,N,CB
 CBAN,"Colony Bankcorp, Inc. Common Stock","Colony Bankcorp, Inc. Common Stock",N,CBAN,N,100,N,CBAN
+CBIF,Manning & Napier Callodine BDC Income ETF,Manning & Napier Callodine BDC Income ETF,P,CBIF,Y,100,N,CBIF
 CBIL,Corgi 3-12 Month T-Bill ETF,Corgi 3-12 Month T-Bill ETF,Z,CBIL,Y,100,N,CBIL
 CBL,"CBL & Associates Properties, Inc. Common Stock","CBL & Associates Properties, Inc. Common Stock",N,CBL,N,100,N,CBL
 CBLS,Clough Hedged Equity ETF,Clough Hedged Equity ETF,P,CBLS,Y,100,N,CBLS
@@ -3832,6 +3833,7 @@ KBE,State Street SPDR S&P Bank ETF,State Street SPDR S&P Bank ETF,P,KBE,Y,100,N,
 KBFR,Innovator U.S. Small Cap Managed 10 Buffer ETF,Innovator U.S. Small Cap Managed 10 Buffer ETF,P,KBFR,Y,100,N,KBFR
 KBH,KB Home Common Stock,KB Home Common Stock,N,KBH,N,100,N,KBH
 KBR,"KBR, Inc. Common Stock","KBR, Inc. Common Stock",N,KBR,N,100,N,KBR
+KBR.V,"KBR, Inc. Common Stock When-Issued","KBR, Inc. Common Stock When-Issued",N,KBRw,N,100,N,KBR#
 KBTY,Guinness Atkinson K-Beauty ETF,Guinness Atkinson K-Beauty ETF,P,KBTY,Y,100,N,KBTY
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,P,KBUF,Y,100,N,KBUF
 KCCA,KraneShares California Carbon Allowance Strategy ETF,KraneShares California Carbon Allowance Strategy ETF,P,KCCA,Y,100,N,KCCA
@@ -5803,7 +5805,6 @@ RSSL,Global X Russell 2000 ETF,Global X Russell 2000 ETF,P,RSSL,Y,100,N,RSSL
 RSST,Return Stacked U.S. Stocks & Managed Futures ETF,Return Stacked U.S. Stocks & Managed Futures ETF,Z,RSST,Y,100,N,RSST
 RSSX,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,Z,RSSX,Y,100,N,RSSX
 RSSY,Return Stacked U.S. Stocks & Futures Yield ETF,Return Stacked U.S. Stocks & Futures Yield ETF,Z,RSSY,Y,100,N,RSSY
-RTAI,Rareview Tax Advantaged Income ETF,Rareview Tax Advantaged Income ETF,Z,RTAI,Y,100,N,RTAI
 RTO,Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares),Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares),N,RTO,N,100,N,RTO
 RTOO,VistaShares Robotics Supercycle ETF,VistaShares Robotics Supercycle ETF,P,RTOO,Y,100,N,RTOO
 RTRE,Rareview Total Return Bond ETF,Rareview Total Return Bond ETF,Z,RTRE,Y,100,N,RTRE
@@ -6139,7 +6140,6 @@ SLGN,Silgan Holdings Inc. Common Stock,Silgan Holdings Inc. Common Stock,N,SLGN,
 SLI,Standard Lithium Ltd. Common Shares,Standard Lithium Ltd. Common Shares,A,SLI,N,100,N,SLI
 SLJY,Amplify SILJ Junior Silver Miners Covered Call ETF,Amplify SILJ Junior Silver Miners Covered Call ETF,P,SLJY,Y,100,N,SLJY
 SLND,"Southland Holdings, Inc. Common Stock","Southland Holdings, Inc. Common Stock",A,SLND,N,100,N,SLND
-SLND.W,"Southland Holdings, Inc. Warrants","Southland Holdings, Inc. Warrants",A,SLND.WS,N,100,N,SLND+
 SLNZ,TCW Senior Loan ETF,TCW Senior Loan ETF,N,SLNZ,Y,100,N,SLNZ
 SLON,ProShares Ultra Solana ETF,ProShares Ultra Solana ETF,P,SLON,Y,100,N,SLON
 SLQT,"SelectQuote, Inc. Common Stock","SelectQuote, Inc. Common Stock",N,SLQT,N,100,N,SLQT
@@ -6274,6 +6274,7 @@ SPCU,Defiance Daily Target 2X Long SPCX ETF,Defiance Daily Target 2X Long SPCX E
 SPD,Simplify US Equity PLUS Downside Convexity ETF,Simplify US Equity PLUS Downside Convexity ETF,P,SPD,Y,100,N,SPD
 SPDF,Defender Risk Adaptive 500 ETF,Defender Risk Adaptive 500 ETF,Z,SPDF,Y,100,N,SPDF
 SPDG,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,P,SPDG,Y,100,N,SPDG
+SPDI,SP Funds Equity Income ETF,SP Funds Equity Income ETF,P,SPDI,Y,100,N,SPDI
 SPDN,Direxion Daily S&P 500 Bear 1X ETF,Direxion Daily S&P 500 Bear 1X ETF,P,SPDN,Y,100,N,SPDN
 SPDV,AAM S&P 500 High Dividend Value ETF,AAM S&P 500 High Dividend Value ETF,P,SPDV,Y,100,N,SPDV
 SPDW,State Street SPDR Portfolio Developed World ex-US ETF,State Street SPDR Portfolio Developed World ex-US ETF,P,SPDW,Y,100,N,SPDW
@@ -6322,6 +6323,7 @@ SPTM,State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF,State Stree
 SPTS,State Street SPDR Portfolio Short Term Treasury Index ETF,State Street SPDR Portfolio Short Term Treasury Index ETF,P,SPTS,Y,100,N,SPTS
 SPTU,State Street SPDR Portfolio Ultra Short T-Bill Index ETF,State Street SPDR Portfolio Ultra Short T-Bill Index ETF,P,SPTU,Y,100,N,SPTU
 SPUC,Simplify US Equity Income ETF,Simplify US Equity Income ETF,P,SPUC,Y,100,N,SPUC
+SPUR,SP Funds S&P U.S. Small Cap ETF,SP Funds S&P U.S. Small Cap ETF,P,SPUR,Y,100,N,SPUR
 SPUS,SP Funds S&P 500 Sharia Industry Exclusions ETF,SP Funds S&P 500 Sharia Industry Exclusions ETF,P,SPUS,Y,100,N,SPUS
 SPUT,Innovator Equity Premium Income,Innovator Equity Premium Income - Daily PutWrite ETF,P,SPUT,Y,100,N,SPUT
 SPUU,Direxion Daily S&P 500 Bull 2X ETF,Direxion Daily S&P 500 Bull 2X ETF,P,SPUU,Y,100,N,SPUU
@@ -6868,6 +6870,7 @@ TYLD,Cambria Tactical Yield ETF,Cambria Tactical Yield ETF,Z,TYLD,Y,100,N,TYLD
 TYLG,Global X Information Technology Covered Call & Growth ETF,Global X Information Technology Covered Call & Growth ETF,P,TYLG,Y,100,N,TYLG
 TYO,Direxion Daily 10-Yr Treasury Bear 3x Shrs,Direxion Daily 10-Yr Treasury Bear 3x Shrs,P,TYO,Y,100,N,TYO
 TZA,Direxion Small Cap Bear 3X ETF,Direxion Small Cap Bear 3X ETF,P,TZA,Y,100,N,TZA
+TZIC.V,"Trinzic, Inc. Common Stock When-Issued","Trinzic, Inc. Common Stock When-Issued",N,TZICw,N,100,N,TZIC#
 U,Unity Software Inc. Common Stock,Unity Software Inc. Common Stock,N,U,N,100,N,U
 UA,"Under Armour, Inc. Class C Common Stock","Under Armour, Inc. Class C Common Stock",N,UA,N,100,N,UA
 UAA,"Under Armour, Inc. Class A Common Stock","Under Armour, Inc. Class A Common Stock",N,UAA,N,100,N,UAA
