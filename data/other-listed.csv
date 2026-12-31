@@ -189,6 +189,7 @@ AIBE,FINQ CORE U.S. Large Cap AI-Managed Equity ETF,FINQ CORE U.S. Large Cap AI-
 AIBF,iShares Future AI Beneficiaries ETF,iShares Future AI Beneficiaries ETF,P,AIBF,Y,100,N,AIBF
 AIBN,Defiance AI Infrastructure Bond ETF,Defiance AI Infrastructure Bond ETF,P,AIBN,Y,100,N,AIBN
 AIBU,Direxion Daily AI and Big Data Bull 2X ETF,Direxion Daily AI and Big Data Bull 2X ETF,P,AIBU,Y,100,N,AIBU
+AIDI,Vident International Equity Strategy ETF,Vident International Equity Strategy ETF,P,AIDI,Y,100,N,AIDI
 AIED,Defiance LLM Catalyst Momentum ETF,Defiance LLM Catalyst Momentum ETF,P,AIED,Y,100,N,AIED
 AIEQ,Amplify AI Powered Equity ETF,Amplify AI Powered Equity ETF,P,AIEQ,Y,100,N,AIEQ
 AIG,"American International Group, Inc. New Common Stock","American International Group, Inc. New Common Stock",N,AIG,N,100,N,AIG
@@ -383,6 +384,7 @@ ARKD,ARK DIET Q1 Buffer ETF,ARK DIET Q1 Buffer ETF,Z,ARKD,Y,100,N,ARKD
 ARKE,ARK DIET Q3 Buffer ETF,ARK DIET Q3 Buffer ETF,Z,ARKE,Y,100,N,ARKE
 ARKF,ARK Blockchain & Fintech Innovation ETF,ARK Blockchain & Fintech Innovation ETF,Z,ARKF,Y,100,N,ARKF
 ARKG,ARK Genomic Revolution ETF,ARK Genomic Revolution ETF,Z,ARKG,Y,100,N,ARKG
+ARKH,ARK Biotech Innovation ETF,ARK Biotech Innovation ETF,Z,ARKH,Y,100,N,ARKH
 ARKI,ARK DIET Q2 Buffer ETF,ARK DIET Q2 Buffer ETF,Z,ARKI,Y,100,N,ARKI
 ARKK,ARK Innovation ETF,ARK Innovation ETF,Z,ARKK,Y,100,N,ARKK
 ARKQ,ARK Autonomous Technology & Robotics ETF,ARK Autonomous Technology & Robotics ETF,Z,ARKQ,Y,100,N,ARKQ
@@ -471,6 +473,8 @@ AUGU,AllianzIM U.S. Equity Buffer15 Uncapped Aug ETF,AllianzIM U.S. Equity Buffe
 AUGW,AllianzIM U.S. Large Cap Buffer20 Aug ETF,AllianzIM U.S. Large Cap Buffer20 Aug ETF,Z,AUGW,Y,100,N,AUGW
 AUGZ,TrueShares Structured Outcome (August) ETF,TrueShares Structured Outcome (August) ETF,Z,AUGZ,Y,100,N,AUGZ
 AUNA,Auna SA Class A Ordinary Shares,Auna SA Class A Ordinary Shares,N,AUNA,N,100,N,AUNA
+AUSB,Vident U.S. Bond Strategy ETF,Vident U.S. Bond Strategy ETF,P,AUSB,Y,100,N,AUSB
+AUSE,Vident U.S. Equity Strategy ETF,Vident U.S. Equity Strategy ETF,P,AUSE,Y,100,N,AUSE
 AUSF,Global X Adaptive U.S. Factor ETF,Global X Adaptive U.S. Factor ETF,P,AUSF,Y,100,N,AUSF
 AUSM,Allspring Ultra Short Municipal ETF,Allspring Ultra Short Municipal ETF,P,AUSM,Y,100,N,AUSM
 AUST,Austin Gold Corp. Common Shares,Austin Gold Corp. Common Shares,A,AUST,N,100,N,AUST
@@ -4036,7 +4040,6 @@ LFEQ,VanEck Long/Flat Trend ETF,VanEck Long/Flat Trend ETF,P,LFEQ,Y,100,N,LFEQ
 LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,P,LFGY,Y,100,N,LFGY
 LFT,"Lument Finance Trust, Inc. Common Stock","Lument Finance Trust, Inc. Common Stock",N,LFT,N,100,N,LFT
 LFT$A,"Lument Finance Trust, Inc. 7.875% Series A Cumulative Redeemable Preferred Stock","Lument Finance Trust, Inc. 7.875% Series A Cumulative Redeemable Preferred Stock",N,LFTpA,N,100,N,LFT-A
-LGCY,Legacy Education Inc. Common Stock,Legacy Education Inc. Common Stock,A,LGCY,N,100,N,LGCY
 LGDX,Intech S&P Large Cap Diversified Alpha ETF,Intech S&P Large Cap Diversified Alpha ETF,P,LGDX,Y,100,N,LGDX
 LGH,HCM Defender 500 Index ETF,HCM Defender 500 Index ETF,P,LGH,Y,100,N,LGH
 LGI,Lazard Global Total Return and Income Fund Common Stock,Lazard Global Total Return and Income Fund Common Stock,N,LGI,N,100,N,LGI
@@ -4782,7 +4785,6 @@ NSRX,Nasus Pharma Ltd. Ordinary Shares,Nasus Pharma Ltd. Ordinary Shares,A,NSRX,
 NSTR,"NorthStar Earth & Space Enterprises, Inc. Common Shares","NorthStar Earth & Space Enterprises, Inc. Common Shares",A,NSTR,N,100,N,NSTR
 NSTR.W,"NorthStar Earth & Space Enterprises, Inc. Warrants","NorthStar Earth & Space Enterprises, Inc. Warrants",A,NSTR.WS,N,100,N,NSTR+
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,N,NTB,N,100,N,NTB
-NTEN,ALPS N10 Growth Momentum & Profitability ETF,ALPS N10 Growth Momentum & Profitability ETF,P,NTEN,Y,100,N,NTEN
 NTH,"Nth Cycle Holdings, Inc. Common Stock","Nth Cycle Holdings, Inc. Common Stock",N,NTH,N,100,N,NTH
 NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50","Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",N,NTH.WS,N,100,N,NTH+
 NTIP,"Network-1 Technologies, Inc. Common Stock","Network-1 Technologies, Inc. Common Stock",A,NTIP,N,100,N,NTIP
@@ -7056,7 +7058,6 @@ VAW,Vanguard Materials ETF,Vanguard Materials ETF,P,VAW,Y,100,N,VAW
 VB,Vanguard Morningstar Small-Cap ETF,Vanguard Morningstar Small-Cap ETF,P,VB,Y,40,N,VB
 VBF,Invesco Bond Fund Common Stock,Invesco Bond Fund Common Stock,N,VBF,N,100,N,VBF
 VBK,Vanguard Morningstar Small-Cap Growth ETF,Vanguard Morningstar Small-Cap Growth ETF,P,VBK,Y,40,N,VBK
-VBND,Vident U.S. Bond Strategy ETF,Vident U.S. Bond Strategy ETF,P,VBND,Y,100,N,VBND
 VBR,Vanguard Morningstar Small-Cap Value ETF,Vanguard Morningstar Small-Cap Value ETF,P,VBR,Y,100,N,VBR
 VCEB,Vanguard ESG U.S. Corporate Bond ETF,Vanguard ESG U.S. Corporate Bond ETF,Z,VCEB,Y,100,N,VCEB
 VCHY,Vanguard U.S. High-Yield Corporate Bond Index ETF,Vanguard U.S. High-Yield Corporate Bond Index ETF,Z,VCHY,Y,100,N,VCHY
@@ -7116,7 +7117,6 @@ VIA,"Via Transportation, Inc. Class A Common Stock","Via Transportation, Inc. Cl
 VIAG,Leverage Shares 2X Long VIAV Daily ETF,Leverage Shares 2X Long VIAV Daily ETF,Z,VIAG,Y,100,N,VIAG
 VICI,VICI Properties Inc. Common Stock,VICI Properties Inc. Common Stock,N,VICI,N,100,N,VICI
 VIDA,VIDA Global Inc. Class A Common Stock,VIDA Global Inc. Class A Common Stock,A,VIDA,N,100,N,VIDA
-VIDI,Vident International Equity Strategy ETF,Vident International Equity Strategy ETF,P,VIDI,Y,100,N,VIDI
 VIG,Vanguard Div Appreciation ETF,Vanguard Div Appreciation ETF,P,VIG,Y,100,N,VIG
 VII,Viking Acquisition Corp. II Class A Ordinary Shares,Viking Acquisition Corp. II Class A Ordinary Shares,N,VII,N,100,N,VII
 VII.U,"Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one Warrant","Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one Warrant",N,VII.U,N,100,N,VII=
@@ -7217,7 +7217,6 @@ VTVX,XFUNDS Value Income ETF,XFUNDS Value Income ETF,P,VTVX,Y,100,N,VTVX
 VUG,Vanguard Morningstar Growth ETF,Vanguard Morningstar Growth ETF,P,VUG,Y,100,N,VUG
 VUS,Virtus US Dividend ETF,Virtus US Dividend ETF,P,VUS,Y,100,N,VUS
 VUSB,Vanguard Ultra-Short Bond ETF,Vanguard Ultra-Short Bond ETF,Z,VUSB,Y,100,N,VUSB
-VUSE,Vident U.S. Equity Strategy ETF,Vident U.S. Equity Strategy ETF,P,VUSE,Y,100,N,VUSE
 VUSG,Vanguard Wellington U.S. Growth Active ETF,Vanguard Wellington U.S. Growth Active ETF,Z,VUSG,Y,100,N,VUSG
 VUSI,Voya Ultra Short Income ETF,Voya Ultra Short Income ETF,P,VUSI,Y,100,N,VUSI
 VUSM,Vanguard U.S. Small-Mid Cap Active ETF,Vanguard U.S. Small-Mid Cap Active ETF,P,VUSM,Y,100,N,VUSM
