@@ -18,13 +18,7 @@ import json
 import os
 
 PACKAGE_NAME = 'nyse-other-listings'
-PACKAGE_TITLE = 'NYSE and other U.S. stock listings'
-# The lead sentence is computed from the data on every run (see _description).
-PACKAGE_DESCRIPTION_TAIL = (
-    'Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, '
-    'updated daily from Nasdaq\'s symbol directory.'
-)
-
+PACKAGE_TITLE = 'NYSE stock tickers list, with NYSE Arca and other US exchanges'
 EXCHANGE_NAMES = {'N': 'NYSE', 'P': 'NYSE Arca', 'Z': 'Cboe BZX', 'A': 'NYSE American', 'F': 'Texas Stock Exchange'}
 
 VIEWS = [
@@ -195,26 +189,13 @@ def _create_file_schema(df, filename):
     }
 
 
-def _say(n):
-    '''Round a count the way a person says it: 7,696 -> "about 7,700".'''
-    if n < 100:
-        return str(n)
-    digits = len(str(n)) - 2
-    r = int(round(n, -digits))
-    return ('about ' if r != n else '') + f'{r:,}'
-
-
 def _description(other):
-    is_etf = other['ETF'].astype(str).str.upper().isin(['Y', 'TRUE'])
-    is_nyse = other['Exchange'] == 'N'
-    is_arca = other['Exchange'] == 'P'
-    nyse = int(is_nyse.sum())
-    nyse_etf = int((is_nyse & is_etf).sum())
-    arca = int(is_arca.sum())
-    arca_other = int((is_arca & ~is_etf).sum())
-    lead = (f'NYSE Arca lists {_say(arca)} securities, and all but {_say(arca_other)} are ETFs. '
-            f'The New York Stock Exchange itself lists {_say(nyse)}, and only {_say(nyse_etf)} are.')
-    return lead + ' ' + PACKAGE_DESCRIPTION_TAIL
+    """What the page opens with. The counts are computed from the data on every run."""
+    nyse = int((other['Exchange'] == 'N').sum())
+    rest = len(other) - nyse
+    return (f'Ticker symbols and names for every security on the New York Stock Exchange (about {round(nyse, -2):,}) '
+            f'and on NYSE Arca, NYSE American, Cboe and the Texas Stock Exchange (about {round(rest, -2):,} more), as CSV, '
+            "updated daily. Nearly all of NYSE Arca's are ETFs. For Nasdaq, see nasdaq-listings.")
 
 
 def _create_datapackage(datasets, description):

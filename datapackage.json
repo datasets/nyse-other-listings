@@ -1,5 +1,5 @@
 {
-    "description": "NYSE Arca lists about 2,800 securities, and all but 13 are ETFs. The New York Stock Exchange itself lists about 2,800, and only 71 are. Ticker symbols and names for NYSE, NYSE American, NYSE Arca, Cboe and Texas Stock Exchange listings, updated daily from Nasdaq's symbol directory.",
+    "description": "Ticker symbols and names for every security on the New York Stock Exchange (about 2,800) and on NYSE Arca, NYSE American, Cboe and the Texas Stock Exchange (about 4,800 more), as CSV, updated daily. Nearly all of NYSE Arca's are ETFs. For Nasdaq, see nasdaq-listings.",
     "licenses": [
         {
             "name": "ODC-PDDL-1.0",
@@ -106,7 +106,7 @@
             "title": "NASDAQ Trader Symbol Directory Definitions"
         }
     ],
-    "title": "NYSE and other U.S. stock listings",
+    "title": "NYSE stock tickers list, with NYSE Arca and other US exchanges",
     "views": [
         {
             "description": "Securities listed on each U.S. exchange outside Nasdaq, split into exchange-traded funds and everything else (shares, preferreds, units, warrants).",
